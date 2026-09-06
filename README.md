@@ -8,23 +8,27 @@ The test for anything in this wiki: *does producing this material give something
 
 ### Concepts
 Broad frameworks and worldviews. The "why".
-→ [[Permaculture]]
+- [[Permaculture]] — whole-system design method; strong soil and biodiversity evidence, unremarkable yields
 
 ### Practices
 Specific, describable techniques. The "how".
-→ [[Coppicing]]
+- [[Coppicing]] — cutting broadleaves on rotation for perpetual small-diameter roundwood
 
 ### Materials
 What actually comes out, and whether you can specify it in a project.
-→ *(empty — first entries to come from the practices above)*
+- *(empty — the first entries should be pulled out of the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
 Companies, cooperatives and institutions doing this now.
-→ [[Plockhugget]]
+- [[Plockhugget]] — Swedish clear-cut-free timber supplier and certificate scheme
 
 ### Projects
 Built and proposed work.
-→ [[+POOL]]
+- [[+POOL]] — self-filtering floating pool, New York; unbuilt after sixteen years
+
+### Wanted pages
+Unresolved links already pointing somewhere useful:
+[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]]
 
 ## Conventions
 

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.md text eol=lf diff=markdown
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.webp binary
+*.pdf binary
