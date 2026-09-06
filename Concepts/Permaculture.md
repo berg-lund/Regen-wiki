@@ -14,7 +14,7 @@ updated: 2026-09-06
 > [!abstract] In one sentence
 > A whole-system design method, formulated in 1970s Tasmania, that arranges perennial plants, animals, water and structures into self-maintaining assemblies — and which, as a by-product of feeding people, yields timber, coppice wood, fibre and earth for building.
 
-![Suburban permaculture garden in Sheffield, UK — stacked perennial and annual layers on a domestic plot.](attachments/images/permaculture-garden-sheffield.jpg)
+![Suburban permaculture garden in Sheffield, UK — stacked perennial and annual layers on a domestic plot.](../attachments/images/permaculture-garden-sheffield.jpg)
 *Photo: Claire Gregory, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claire_Gregorys_Permaculture_garden.jpg).*
 
 ## What it is

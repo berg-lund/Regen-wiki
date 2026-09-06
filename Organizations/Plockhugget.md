@@ -17,7 +17,7 @@ updated: 2026-09-06
 > [!abstract] In one sentence
 > A Swedish limited company and supplier network that links forest owners practising clear-cut-free (*hyggesfritt*) forestry with buyers of timber, selling both physically traceable sawn wood and a paper "certificate" that funds the practice without delivering the wood.
 
-![Norway spruce forest in Ångermanland, Sweden — the stand type that continuous cover forestry works with. Illustrative only; not a Plockhugget supply forest.](attachments/images/swedish-spruce-forest-angermanland.jpg)
+![Norway spruce forest in Ångermanland, Sweden — the stand type that continuous cover forestry works with. Illustrative only; not a Plockhugget supply forest.](../attachments/images/swedish-spruce-forest-angermanland.jpg)
 *Photo: Edwardnr17, released into the public domain. [Commons file page](https://commons.wikimedia.org/wiki/File:Gran_skog_(%C3%85ngermanland,_Sverige)_(04-07-2009).jpg)*
 
 ## What they do

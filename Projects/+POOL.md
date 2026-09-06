@@ -18,7 +18,7 @@ updated: 2026-09-06
 > [!abstract] In one sentence
 > A plus-shaped floating pool that filters East River water through its own walls instead of dosing it with chlorine — proposed in 2010, funded, permitted, and as of September 2026 still unbuilt, with public swimming now targeted at 2027.
 
-![Floating salt-water baths in New York Bay, photographed by William England in 1859 — a historical precedent, not the project itself.](attachments/images/william-england-floating-baths-new-york-1859.jpg)
+![Floating salt-water baths in New York Bay, photographed by William England in 1859 — a historical precedent, not the project itself.](../attachments/images/william-england-floating-baths-new-york-1859.jpg)
 *William England, 1859. Public domain (published before 1930), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:42_William_England_-_Floating_baths,_New_York.jpg).* New York ran municipal floating baths from 1870 — fifteen of them at peak, serving millions of bathers a year — until harbour water quality collapsed and they closed. + POOL is a proposal to reverse that closure. For the project's own renderings and technical diagrams (copyrighted), see [pluspool.com](https://pluspool.com/).
 
 ## The project

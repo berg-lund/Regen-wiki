@@ -15,7 +15,7 @@ updated: 2026-09-06
 > [!abstract] In one sentence
 > Cutting broadleaf trees to ground level on a repeating rotation so they regrow multiple straight stems from the stool, yielding small-diameter roundwood indefinitely from a permanently living root system — while the cycle of light and shade sustains a woodland flora and fauna that closed-canopy forest loses.
 
-![Sweet chestnut coppice stool with bluebells and ferns, Flexham Park, West Sussex](attachments/images/sweet-chestnut-coppice-stool-flexham-park.jpg)
+![Sweet chestnut coppice stool with bluebells and ferns, Flexham Park, West Sussex](../attachments/images/sweet-chestnut-coppice-stool-flexham-park.jpg)
 *Charlesdrakew, public domain — [File:Flexham coppice stool.JPG](https://commons.wikimedia.org/wiki/File:Flexham_coppice_stool.JPG)*
 
 ## How it works

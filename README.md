@@ -38,7 +38,8 @@ Unresolved links already pointing somewhere useful:
 - **`status`**: `stub` → `draft` → `developed`. Most pages start and stay stubs, and that's fine.
 - **Link generously**, including to pages that don't exist yet. An unresolved `[[link]]` is a to-do list entry, not an error.
 - **Sources are not optional.** Every page ends with a numbered source list: author, title, publication, year, full URL, access date. A claim without a source is a claim the wiki can't defend.
-- **Images** go in `attachments/images/`. Only use images whose licence you have verified — public domain or Creative Commons. Record author, licence and source URL directly under every image. Copyrighted press and company photos are linked, never copied in.
+- **Images** go in `attachments/images/`, embedded as `![Caption](../attachments/images/file.jpg)`. The `../` matters: note-relative markdown paths render both in Obsidian and on GitHub, whereas `![[wikilink]]` embeds render only in Obsidian.
+- **Only use images whose licence you have verified** — public domain or Creative Commons. Record author, licence and source URL directly under every image. Copyrighted press and company photos are linked, never copied in, so the repo stays safe to make public.
 - **Be honest about weak evidence.** Every page has room for limits and critique. Use it — a wiki that only records claims is a brochure.
 
 ## Suggested Obsidian plugins
