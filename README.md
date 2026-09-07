@@ -16,19 +16,37 @@ Specific, describable techniques. The "how".
 
 ### Materials
 What actually comes out, and whether you can specify it in a project.
-- *(empty — the first entries should be pulled out of the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
+- [[Regenerative natural rubber]] — Thai agroforestry latex; shipping in Timberland, Vans and North Face outsoles, but no outcome data published
+- [[Climate Beneficial wool]] — US wool from ranches implementing a Carbon Farm Plan; concrete mechanism, modelled carbon, uncertain funding
+- [[Haitian regenerative cotton]] — smallholder agroforestry cotton; strong social record, verification in name only
+- *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
 Companies, cooperatives and institutions doing this now.
 - [[Plockhugget]] — Swedish clear-cut-free timber supplier and certificate scheme
+- [[Fibershed]] — invented the regional fibreshed idea and the Climate Beneficial mark; verifies plans, not outcomes
+- [[Savory Institute]] — Ecological Outcome Verification: measures the land, but the grazing science behind it is contested
 
 ### Projects
 Built and proposed work.
 - [[+POOL]] — self-filtering floating pool, New York; unbuilt after sixteen years
+- [[Ecuadorian cacao (Ethos ROV 2.0)]] — where the verification method behind the rubber was built, and what it still doesn't publish
 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
-[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]]
+[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]]
+
+## A note on verification
+
+Three of the pages here turn on the same distinction, and it is the most useful thing in this wiki so far:
+
+| | What it certifies | Example |
+| --- | --- | --- |
+| **Practice-based** | That a named practice was followed | Most organic and sustainability certification |
+| **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
+| **Outcome-based** | That someone went back and measured the land | [[Savory Institute]] EOV; [[Ethos ROV]] — in principle |
+
+Outcome-based is the standard this wiki cares about. But note that every scheme recorded here so far is **first-party**: the body that designs the verification also performs it, and in two cases also sells the material. None is accredited by a public standards body. When reading any of these pages, ask the two questions separately — *did anyone measure it?* and *who was that someone?*
 
 ## Conventions
 
