@@ -31,11 +31,12 @@ Companies, cooperatives and institutions doing this now.
 ### Projects
 Built and proposed work.
 - [[+POOL]] — self-filtering floating pool, New York; unbuilt after sixteen years
+- [[Havskoloni Helsingborg]] — *havskolonilotter*: residents farming mussels in a city harbour; delivered, tiny, and oversold on climate
 - [[Ecuadorian cacao (Ethos ROV 2.0)]] — where the verification method behind the rubber was built, and what it still doesn't publish
 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
-[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Hyggesfritt skogsbruk]] · [[Process protection]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Naturland]] · [[FSC]]
+[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Hyggesfritt skogsbruk]] · [[Process protection]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Naturland]] · [[FSC]] · [[Havskolonilott]] · [[Extractive aquaculture]] · [[Mussel shell]] · [[Seaweed]] · [[Eelgrass]]
 
 ## A note on verification
 
