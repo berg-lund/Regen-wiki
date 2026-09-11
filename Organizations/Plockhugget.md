@@ -8,7 +8,7 @@ country: Sweden
 founded: 2017
 website: https://www.plockhugget.se
 materials: [Sawn softwood, Traceable timber]
-related: ["[[Continuous cover forestry]]", "[[Hyggesfritt skogsbruk]]", "[[Traceable timber]]", "[[Sawn softwood]]", "[[Coppicing]]", "[[Permaculture]]"]
+related: ["[[Continuous cover forestry]]", "[[Hyggesfritt skogsbruk]]", "[[Lübeck Model]]", "[[Traceable timber]]", "[[Sawn softwood]]", "[[Coppicing]]", "[[Permaculture]]"]
 updated: 2026-09-06
 ---
 
@@ -44,7 +44,7 @@ updated: 2026-09-06
 
 **What backs it up.** The general direction is supported by independent research: continuous cover forestry retains structural habitat that around 1,400 Swedish red-listed species lose to clear-felling, and Peura et al. (2018) found it a cost-efficient way to raise multifunctionality in boreal production forests. Skogsstyrelsen accepts hyggesfritt as legitimate management but notes it is used on under 5% of Swedish forest land and judges yield and economics to still favour rotation forestry on current knowledge. Since 2024, Bureau Veritas performs sample-based third-party audits of Plockhugget's chain and forests — real verification, but of Plockhugget's own standard, which is not accredited or endorsed by FSC, PEFC or a public body.
 
-**Where it is marketing.** The certificate is an offset, not a supply: NCC's Habitat Masthuggskajen (Krook & Tjäder, 2025) is described as the first office building using Plockhugget certificates, but as a compensating measure under NollCO₂ — the building's own timber is not necessarily theirs. Site claims on soil carbon losses after clear-felling and Lübeck bark-beetle resilience are reproduced from external sources without per-figure citation. Actual delivered volumes, hectares under the standard and number of affiliated owners are unverified.
+**Where it is marketing.** The certificate is an offset, not a supply: NCC's Habitat Masthuggskajen (Krook & Tjäder, 2025) is described as the first office building using Plockhugget certificates, but as a compensating measure under NollCO₂ — the building's own timber is not necessarily theirs. Site claims on soil carbon losses after clear-felling and Lübeck bark-beetle resilience are reproduced from external sources without per-figure citation — on the latter, see [[Lübeck Model]], where the observation is real but rests on one German lowland broadleaf property. Actual delivered volumes, hectares under the standard and number of affiliated owners are unverified.
 
 ## Relevance for designers
 
@@ -53,6 +53,7 @@ Specifiable in Sweden today: Malmö stadsfastigheter has required, since 5 May 2
 ## Related
 - [[Continuous cover forestry]] · [[Hyggesfritt skogsbruk]] · [[Traceable timber]] · [[Sawn softwood]]
 - [[Coppicing]] — the other main way of taking wood without ending the stand
+- [[Lübeck Model]] — the German municipal precedent Plockhugget cites
 
 ## Sources
 

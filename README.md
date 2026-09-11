@@ -13,6 +13,7 @@ Broad frameworks and worldviews. The "why".
 ### Practices
 Specific, describable techniques. The "how".
 - [[Coppicing]] — cutting broadleaves on rotation for perpetual small-diameter roundwood
+- [[Lübeck Model]] — German minimum-intervention forestry, 30 years in; the ecology holds up better than the economics
 
 ### Materials
 What actually comes out, and whether you can specify it in a project.
@@ -34,19 +35,21 @@ Built and proposed work.
 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
-[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]]
+[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Hyggesfritt skogsbruk]] · [[Process protection]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Naturland]] · [[FSC]]
 
 ## A note on verification
 
-Three of the pages here turn on the same distinction, and it is the most useful thing in this wiki so far:
+Four of the pages here turn on the same distinction, and it is the most useful thing in this wiki so far:
 
 | | What it certifies | Example |
 | --- | --- | --- |
-| **Practice-based** | That a named practice was followed | Most organic and sustainability certification |
+| **Practice-based** | That a named practice was followed | Most organic and sustainability certification; [[Lübeck Model]] — FSC and Naturland |
 | **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
 | **Outcome-based** | That someone went back and measured the land | [[Savory Institute]] EOV; [[Ethos ROV]] — in principle |
 
-Outcome-based is the standard this wiki cares about. But note that every scheme recorded here so far is **first-party**: the body that designs the verification also performs it, and in two cases also sells the material. None is accredited by a public standards body. When reading any of these pages, ask the two questions separately — *did anyone measure it?* and *who was that someone?*
+Outcome-based is the standard this wiki cares about. But note that most schemes recorded here are **first-party**: the body that designs the verification also performs it, and in two cases also sells the material. When reading any of these pages, ask the two questions separately — *did anyone measure it?* and *who was that someone?*
+
+The [[Lübeck Model]] is the first entry with genuinely independent, accredited certification — and it comes with its own twist on the same question. Lübeck was the first German forest certified by Naturland (1997) and among the first by FSC (1998), but both standards were *written from Lübeck's own concept*. The auditor is independent; the rulebook it audits against started life as the audited party's. That is a better arrangement than self-certification, and still not the same as an outside body setting the bar.
 
 ## Conventions
 
