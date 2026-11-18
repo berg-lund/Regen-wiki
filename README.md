@@ -1,24 +1,52 @@
 # Regen
 
-A knowledge base on **regenerative practices for material production** — practices that don't merely harm ecosystems less, but leave them measurably better — and on how the materials they yield can be used in **architecture and industrial design**.
+A knowledge base on **regenerative practices for materials** — practices that don't merely harm ecosystems less, but leave them measurably better — and on how the materials they yield can be used in **architecture and industrial design**.
 
-The test for anything in this wiki: *does producing this material give something back to the ecosystem it came from?* If the honest answer is "it's just less bad", the page should say so.
+The test for anything in this wiki: *does this give something back to the ecosystem it came from?* If the honest answer is "it's just less bad", the page should say so.
+
+The wiki covers both ends of the lifecycle. The **front end** — how the fibre was grown, how the forest was cut — is where most of the literature is. The **back end** is [[Regenerative end of life]]: the idea that an artefact's disposal can be the moment it does its ecological work.
 
 ## Map of content
 
 ### Concepts
 Broad frameworks and worldviews. The "why".
 - [[Permaculture]] — whole-system design method; strong soil and biodiversity evidence, unremarkable yields
+- [[Regenerative end of life]] — the other end of the lifecycle: five distinct modes by which an artefact's disposal can benefit an ecosystem, and how to tell them apart
+- [[Terra preta]] — the Amazonian dark earths the whole biochar industry is named after, and why they prove less than they are said to
+- [[Durable carbon removal]] — the carbon market biochar now supplies almost single-handedly, and the argument inside it about how to measure permanence
+- **[[Soil carbon verification]]** — the spine page for every soil claim in this wiki: why the change is nearly impossible to detect, and the trial where sampling the top 30 cm reverses the sign of the answer
+- [[Soil organic carbon]] — what is actually being measured, two fractions not one, and how full soils really are
+- [[Rangeland soil carbon]] — whether managed grazing stores carbon; small, inconsistent, and smaller than the animals' own emissions
+- [[Peatland carbon and reversal]] — the store that held for millennia and emptied in decades, and what that says about "durable"
+- [[Continuous cover forestry]] — taking wood without clearfelling, and the finding that cover is not stock
+- [[Indigenous forest gardens]] — diversity still measurable 150 years after the gardeners were removed; the most durable result in this wiki
+- [[Food forest]] — the modern design practice, kept deliberately separate from the above
+- [[Woody plant encroachment]] — trees spreading into grassland, fought since the 1940s, and why clearing buys under seven years
 
 ### Practices
 Specific, describable techniques. The "how".
 - [[Coppicing]] — cutting broadleaves on rotation for perpetual small-diameter roundwood
+- [[Deadwood retention]] — high stumps, veteranisation and dead hedges; the practice whose product is the forgone product, and the best-evidenced thing in this wiki
+- [[Pyrolysis]] — how biochar is made, why the yield is 10% and not 25%, and why the feed screw defeats more plants than the furnace does
+- [[Cascading biochar use]] — running one tonne of char through feed, bedding, slurry and compost before it reaches the soil
+- **[[Cultural burning for basketry hazel]]** — low-intensity fire that makes hazel resprout with 7–10× more usable basketry stems; one of the few practices here with a measured material yield
+- [[Clam gardens]] — intertidal rock walls that flatten a shore into the band clams prefer; a structure whose benefit depends on being tended, not on its material
+- [[Moss Layer Transfer Technique]] — the standard method for restoring a cut-over peat bog; works about half the time, and the carbon evidence rests on one site
+- [[Restoration thinning]] — thinning a plantation toward old-growth structure, where the trees removed are deliberately not taken away
+- [[Conservation grazing]] — cattle run to save a butterfly, where the mechanism is nitrogen pollution and the butterfly is still disappearing
 
 ### Materials
 What actually comes out, and whether you can specify it in a project.
 - [[Regenerative natural rubber]] — Thai agroforestry latex; shipping in Timberland, Vans and North Face outsoles, but no outcome data published
 - [[Climate Beneficial wool]] — US wool from ranches implementing a Carbon Farm Plan; concrete mechanism, modelled carbon, uncertain funding
 - [[Haitian regenerative cotton]] — smallholder agroforestry cotton; strong social record, verification in name only
+- [[Mycelium composite]] — grown agricultural waste; genuinely certified home-compostable, soil-improvement claim never tested
+- [[Climatex Lifecycle]] — the 1990s compostable upholstery that started all of this, and what happened to it afterwards
+- **[[Biochar]]** — hub page: what it is, where it came from, what it does, and the gap between its gigatonne potential and its half-million-tonne reality
+- [[Biochar concrete]] — small doses make concrete *stronger*; fifteen years in, still no durability data and no standard
+- [[Biochar clay plaster]] — a render that is half charcoal, stores carbon in the wall, washes off again, and fails in a damp cellar
+- **[[Peat]]** — dead Sphagnum, millennia to accumulate, oxidised within years of use; the clearest anti-case in this wiki, with the most interesting argument attached
+- [[Mesquite hardwood]] — a dense desert hardwood in short crooked pieces, bulldozed across millions of acres, where the trees worth clearing and the trees worth milling are not the same trees
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
@@ -26,31 +54,115 @@ Companies, cooperatives and institutions doing this now.
 - [[Plockhugget]] — Swedish clear-cut-free timber supplier and certificate scheme
 - [[Fibershed]] — invented the regional fibreshed idea and the Climate Beneficial mark; verifies plans, not outcomes
 - [[Savory Institute]] — Ecological Outcome Verification: measures the land, but the grazing science behind it is contested
+- [[Billion Oyster Project]] — restaurant shell waste returned to New York Harbor as reef substrate; a working municipal reverse-logistics loop
+- [[Recompose]] — human composting; the soil goes to conservation land, and the emotional claim outruns the data
+- [[Ithaka Institute]] — the Swiss research outfit that wrote the biochar standard, published an open-source kiln and gave most of it away
+- [[European Biochar Certificate]] — the de facto European biochar standard; the best-separated verification structure in this wiki, owned by a company that sells carbon credits for complying with it
+- [[Made of Air]] — biochar as a mouldable thermoplastic; one Munich façade, no published performance data
+- **[[Peatland Ecology Research Group]]** — the university group that invented peatland restoration, measures it properly, publishes inconvenient findings, and has been funded by the peat producers for thirty years
+- [[Cultural Fire Management Council]] — Yurok-led; holds the permits, plans and liability so families can legally burn their own land
+- [[Borderlands Restoration Network]] — Arizona dryland restoration at $3.2M a year, publishing outputs and no outcomes
+- [[Saguaro Juniper]] — a forty-year covenant community whose ecological record is three unpublished transects and photographs that predate its arrival
 
 ### Projects
 Built and proposed work.
 - [[+POOL]] — self-filtering floating pool, New York; unbuilt after sixteen years
 - [[Ecuadorian cacao (Ethos ROV 2.0)]] — where the verification method behind the rubber was built, and what it still doesn't publish
+- [[Stockholm Biochar Project]] — garden waste to biochar to street-tree planting beds; the planting beds work, and the famous pyrolysis plant quietly closed
+- [[Swedish municipal biochar plants]] — six municipal waste companies, one closure, two cancellations, and the only honest account of why
+- [[Redbird Reef]] — 714 New York subway cars on the Delaware seabed; the success story, with its caveats restored
+- [[Osborne Reef]] — up to two million tyres off Fort Lauderdale, under removal since 2007; what a good idea costs when the fasteners fail
+- [[Louisiana Christmas tree marsh cribs]] — thirty years of kerbside trees dropped into eroding marsh, and not one published measurement
+- [[Burns Bog]] — the largest raised bog on the west coast of the Americas, rewetted by hand with 479 dams, and still warming the climate on a century horizon because of methane
+- [[Sea Garden Restoration Project]] — Parks Canada and two Nations bringing sea gardens back into cultivation, and an argument about whether half a beach should be left as a control
+- [[Galiano Conservancy DL 63 restoration]] — the forestry cluster's only measured site, where a decade of monitoring found differences "relatively small and in most cases not statistically significant"
+
+### People
+Recorded only where someone's work recurs across these topics *and* naming them explains something the topic pages cannot. See `Templates/Person.md` for the test.
+- [[Dana Lepofsky]] — the only person here connecting two separate material-yielding Indigenous traditions, marine and terrestrial
+- [[Chelsey Geralda Armstrong]] — leads the forest garden work; the gap between her papers and her interviews is instructive
+- [[Line Rochefort]] — invented peatland restoration, measures it, and is funded by the peat industry
+- [[Lynn Huntsinger]] — argues grazing conserves biodiversity; co-wrote the strongest case against selling rangeland carbon
 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
-[[Agroforestry]] · [[Food forest]] · [[Continuous cover forestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Billion Oyster Project]] · [[Living shorelines]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]]
+
+*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]]
+
+> [!note] [[Holistic management]] is deliberately still empty
+> It is the most-linked gap in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
+
+*Back end:* [[Living shorelines]] · [[Oyster reef restoration]] · [[Artificial reef]] · [[Rigs-to-reefs]] · [[Attraction versus production]] · [[Cradle to Cradle]] · [[Design for disassembly]] · [[Green burial]] · [[Burial forest]] · [[Promession]] · [[Veteranisation]] · [[Dead hedge]] · [[Saproxylic species]] · [[Mycoremediation]] · [[Fascine]]
+
+*Biochar cluster:* [[Kon-Tiki kiln]] · [[Gasification]] · [[BECCS]] · [[Direct air capture]] · [[Enhanced weathering]] · [[Low-carbon concrete]] · [[Clay plaster]] · [[Composting]] · [[Urban forestry]] · [[Stormwater]] · [[District heating]]
+
+*Also unresolved, and previously missing from this list:* [[Amazonian dark earth]] · [[Biocomposite]] · [[Brushwood groyne]] · [[Circular economy]] · [[Coastal restoration]] · [[Hazel]] · [[Hyggesfritt skogsbruk]] · [[Marine debris]] · [[Sawn softwood]] · [[Traceable timber]] · [[Water filtration]] · [[Willow]]
 
 ## A note on verification
 
-Three of the pages here turn on the same distinction, and it is the most useful thing in this wiki so far:
+Several pages here turn on the same distinction, and it is the most useful thing in this wiki so far:
 
 | | What it certifies | Example |
 | --- | --- | --- |
 | **Practice-based** | That a named practice was followed | Most organic and sustainability certification |
 | **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
+| **Threshold-based** | That the physical product meets measured limits — composition, not consequence | [[European Biochar Certificate]]; [[Durable carbon removal]] credits |
+| **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]] |
 | **Outcome-based** | That someone went back and measured the land | [[Savory Institute]] EOV; [[Ethos ROV]] — in principle |
 
-Outcome-based is the standard this wiki cares about. But note that every scheme recorded here so far is **first-party**: the body that designs the verification also performs it, and in two cases also sells the material. None is accredited by a public standards body. When reading any of these pages, ask the two questions separately — *did anyone measure it?* and *who was that someone?*
+Outcome-based is the standard this wiki cares about. Two things have been added to this section since it was written, both forced by evidence rather than chosen.
+
+**Independence is not a switch.** The original note said every scheme here is **first-party** — the body that designs the verification also performs it, or owns the company that does, and in several cases profits from the material. That remains true of most of them, but there are at least three distinct positions:
+
+| | Who measures | Example |
+| --- | --- | --- |
+| **First-party** | The body that designs the scheme, or its franchisees | [[Savory Institute]] EOV; [[European Biochar Certificate]] |
+| **Independent verifier, paid by the seller** | A third-party body appointed and paid by the party being verified | Soil carbon credit protocols |
+| **Independent researcher, funded by the industry** | A university group, peer-reviewed, financed in partnership with the producers | [[Peatland Ecology Research Group]] |
+
+The third is the most interesting and the easiest to misjudge. That group publishes findings that hurt its funders, states its funding openly, and reports modest success rates — yet no one outside the relationship has ever checked its central claim. **Honesty inside the loop is not independence of the loop.**
+
+**Measuring is not detecting.** A scheme can send people back to the land with a soil probe and still be incapable of detecting the change it certifies. Detecting a real soil-carbon change can take 11 to 71 years; single-field estimates routinely show gains and losses that are not there; and in one long-term trial, sampling to the 30 cm depth that credit protocols require **reversed the sign** of the result. See [[Soil carbon verification]].
+
+None of these schemes is accredited by a public standards body — the EU's CRCF, in force from May 2026, is the first public framework in the set, and as of late 2026 it had recognised no scheme at all.
+
+So when reading any page here, ask **three** questions separately:
+
+1. *Did anyone measure it?*
+2. *Who was that someone — and who paid them?*
+3. *Could that measurement have detected the change being claimed?*
+
+## A note on end of life
+
+The second useful distinction in this wiki, from [[Regenerative end of life]]. "Biodegradable" is not one of these — it is the absence of all of them.
+
+| Mode | The artefact becomes | Example here |
+| --- | --- | --- |
+| **1. Return to soil** | Soil carbon, nutrients, structure | [[Stockholm Biochar Project]], [[Mycelium composite]] |
+| **2. Become substrate** | Hard surface for life to colonise | [[Redbird Reef]], [[Deadwood retention]] |
+| **3. Become landform** | A sediment trap that then rots away | [[Louisiana Christmas tree marsh cribs]] |
+| **4. Close a specific loop** | A material the ecosystem is short of | [[Billion Oyster Project]] |
+| **5. Fund or trigger protection** | A conservation agreement | [[Recompose]] |
+
+Modes 1 and 2 are opposites: one wants the object gone in weeks, the other wants it intact for decades. Any product claiming both is claiming something no material does. And note the pattern across all five — [[Osborne Reef]] is in here because the failure mode of a plausible, well-intentioned, consensus idea is the most useful page in the group.
+
+## Where to start with biochar
+
+It is the largest cluster in the wiki and the pages are deliberately non-overlapping, so the order matters.
+
+1. **[[Biochar]]** — the hub. What it is, what it does, and the gap between potential and production.
+2. **[[Terra preta]]** — where the idea comes from, and what the industry's version of that story leaves out.
+3. **[[Pyrolysis]]** — how it's made. Read this before believing any plant's output figure.
+4. **[[Durable carbon removal]]** — the money, and why it pushes producers toward char that works less well.
+5. **[[Swedish municipal biochar plants]]** — what happened when six Swedish cities tried it. Start here if you only read one.
+6. Then the applications: [[Cascading biochar use]], [[Biochar concrete]], [[Biochar clay plaster]], [[Stockholm Biochar Project]].
+7. And the institutions: [[Ithaka Institute]], [[European Biochar Certificate]], [[Made of Air]].
 
 ## Conventions
 
 - **One idea per page.** Broad framing goes in `Concepts/`, a technique you could actually carry out goes in `Practices/`.
+- **People are recorded sparingly.** `People/` is not a directory of everyone interviewed. A person gets a page only when their work recurs across the wiki's topics *and* naming them explains something the topic pages cannot — the researcher whose funding arrangement is the verification story, the expert who reaches opposite conclusions about two claims usually bundled together. The template's "Why they are here" section is a gate; if the page would only repeat a practice page, it should not exist.
+- **Record corrections rather than making them silently.** When evidence shows an existing page is wrong, fix it *and* leave a dated sentence saying what it previously said and why it changed. A wiki that edits its mistakes invisibly is asking to be trusted on exactly the question it is dodging.
 - **Templates** live in `Templates/` — one per page type. In Obsidian: Settings → Templates → set the folder to `Templates`, then insert with the Templates command.
 - **Frontmatter** drives everything. Keep `type`, `tags`, `status` and `updated` accurate — they're what make Dataview queries possible later.
 - **`status`**: `stub` → `draft` → `developed`. Most pages start and stay stubs, and that's fine.
