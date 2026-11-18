@@ -12,7 +12,7 @@ show it in the vault.
 | `scripts/harvest.ps1` | Paginates a Squarespace collection JSON endpoint and writes every item's body to disk. |
 | `scripts/convert.js` | HTML → text; splits notes from transcript, extracts links, emits the triage and deep-dive views. |
 | `scripts/harvest-wordpress.js` | **Pulls an entire WordPress site to disk** — REST, sitemap census, HTML fallback for page-builder pages, boilerplate stripping, link and PDF indexes, and a per-type shape check. `node harvest-wordpress.js <base-url> <out-dir>`. |
-| `dossiers/` | Evidence dossiers behind the pages: the eight from PR #2 (podcast mining); `climate-beneficial-agriculture.md` (single-organisation deep dive); and seven from the fibershed.org site sweep, 2026-11-18 — `prescribed-grazing`, `bast-fibres`, `regional-manufacturing`, `end-of-life`, `affiliate-network`, `carbon-farm-timeseries`, `natural-dyes`. Every claim graded `[PRIMARY]` / `[FIRST-PARTY]` / `[ATTRIBUTED]` / `[UNSUPPORTED]`, with limits and full references. |
+| `dossiers/` | Evidence dossiers behind the pages: the eight from PR #2 (podcast mining); `climate-beneficial-agriculture.md` (single-organisation deep dive); seven from the fibershed.org site sweep, 2026-11-18 — `prescribed-grazing`, `bast-fibres`, `regional-manufacturing`, `end-of-life`, `affiliate-network`, `carbon-farm-timeseries`, `natural-dyes`; and `reed.md` (2026-11-18, single-session research from three user-supplied sources, no subagents). Every claim graded `[PRIMARY]` / `[FIRST-PARTY]` / `[ATTRIBUTED]` / `[UNSUPPORTED]`, with limits and full references. |
 | `triage/` | Raw relevance scoring for all 94 items, plus the per-item index of 205 scholarly links. |
 
 **The dossiers are the audit trail.** If a page's claim is ever challenged, the
