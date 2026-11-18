@@ -8,7 +8,7 @@ country: Sweden
 founded: 2017
 website: https://www.plockhugget.se
 materials: [Sawn softwood, Traceable timber]
-related: ["[[Continuous cover forestry]]", "[[Hyggesfritt skogsbruk]]", "[[Traceable timber]]", "[[Sawn softwood]]", "[[Coppicing]]", "[[Permaculture]]"]
+related: ["[[Continuous cover forestry]]", "[[Hyggesfritt skogsbruk]]", "[[Lübeck Model]]", "[[Traceable timber]]", "[[Sawn softwood]]", "[[Coppicing]]", "[[Permaculture]]"]
 updated: 2026-11-18
 ---
 
@@ -46,7 +46,7 @@ updated: 2026-11-18
 
 **Where the carbon half of the claim is weaker than the rest.** "Keeps its cover, its carbon, its soil and its species" is four claims, and the second does not follow from the first — **cover is not stock**. Thinning studies in Pacific coastal forest found live-plus-dead carbon 16–39% lower in thinned than unthinned stands at age 40, with the deficit persisting across a 100-year window, and simulation work found most fuel-reduction treatments lowered mean stand carbon. Two caveats run in Plockhugget's favour and should be stated with the finding: those studies removed 47–73% of basal area, far more than Plockhugget's 25%-per-decade cap, and they assumed cut stems were left to decay, so they say nothing about harvested wood products or substitution. Nothing located tests a Nordic selection system of this intensity directly. The honest position is that the habitat and species case is reasonably supported and **the carbon case is unestablished** — see [[Continuous cover forestry]].
 
-**Where it is marketing.** The certificate is an offset, not a supply: NCC's Habitat Masthuggskajen (Krook & Tjäder, 2025) is described as the first office building using Plockhugget certificates, but as a compensating measure under NollCO₂ — the building's own timber is not necessarily theirs. Site claims on soil carbon losses after clear-felling and Lübeck bark-beetle resilience are reproduced from external sources without per-figure citation. Actual delivered volumes, hectares under the standard and number of affiliated owners are unverified.
+**Where it is marketing.** The certificate is an offset, not a supply: NCC's Habitat Masthuggskajen (Krook & Tjäder, 2025) is described as the first office building using Plockhugget certificates, but as a compensating measure under NollCO₂ — the building's own timber is not necessarily theirs. Site claims on soil carbon losses after clear-felling and Lübeck bark-beetle resilience are reproduced from external sources without per-figure citation — on the latter, see [[Lübeck Model]], where the observation is real but rests on one German lowland broadleaf property. Actual delivered volumes, hectares under the standard and number of affiliated owners are unverified.
 
 ## Relevance for designers
 
@@ -55,6 +55,7 @@ Specifiable in Sweden today: Malmö stadsfastigheter has required, since 5 May 2
 ## Related
 - [[Continuous cover forestry]] · [[Hyggesfritt skogsbruk]] · [[Traceable timber]] · [[Sawn softwood]]
 - [[Coppicing]] — the other main way of taking wood without ending the stand
+- [[Lübeck Model]] — the German municipal precedent Plockhugget cites
 
 ## Sources
 

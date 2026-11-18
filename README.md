@@ -27,6 +27,7 @@ Broad frameworks and worldviews. The "why".
 Specific, describable techniques. The "how".
 - [[Coppicing]] — cutting broadleaves on rotation for perpetual small-diameter roundwood
 - [[Deadwood retention]] — high stumps, veteranisation and dead hedges; the practice whose product is the forgone product, and the best-evidenced thing in this wiki
+- [[Lübeck Model]] — German minimum-intervention forestry, 30 years in; the ecology holds up better than the economics
 - [[Pyrolysis]] — how biochar is made, why the yield is 10% and not 25%, and why the feed screw defeats more plants than the furnace does
 - [[Cascading biochar use]] — running one tonne of char through feed, bedding, slurry and compost before it reaches the soil
 - **[[Cultural burning for basketry hazel]]** — low-intensity fire that makes hazel resprout with 7–10× more usable basketry stems; one of the few practices here with a measured material yield
@@ -67,6 +68,7 @@ Companies, cooperatives and institutions doing this now.
 ### Projects
 Built and proposed work.
 - [[+POOL]] — self-filtering floating pool, New York; unbuilt after sixteen years
+- [[Havskoloni Helsingborg]] — *havskolonilotter*: residents farming mussels in a city harbour; delivered, tiny, and oversold on climate
 - [[Ecuadorian cacao (Ethos ROV 2.0)]] — where the verification method behind the rubber was built, and what it still doesn't publish
 - [[Stockholm Biochar Project]] — garden waste to biochar to street-tree planting beds; the planting beds work, and the famous pyrolysis plant quietly closed
 - [[Swedish municipal biochar plants]] — six municipal waste companies, one closure, two cancellations, and the only honest account of why
@@ -87,12 +89,16 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]]
+*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
 > It is the most-linked gap in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
 
 *Back end:* [[Living shorelines]] · [[Oyster reef restoration]] · [[Artificial reef]] · [[Rigs-to-reefs]] · [[Attraction versus production]] · [[Cradle to Cradle]] · [[Design for disassembly]] · [[Green burial]] · [[Burial forest]] · [[Promession]] · [[Veteranisation]] · [[Dead hedge]] · [[Saproxylic species]] · [[Mycoremediation]] · [[Fascine]]
+
+*Marine and aquaculture:* [[Havskolonilott]] · [[Extractive aquaculture]] · [[Mussel shell]] · [[Seaweed]] · [[Eelgrass]]
+
+*Verification schemes:* [[Naturland]] · [[FSC]]
 
 *Biochar cluster:* [[Kon-Tiki kiln]] · [[Gasification]] · [[BECCS]] · [[Direct air capture]] · [[Enhanced weathering]] · [[Low-carbon concrete]] · [[Clay plaster]] · [[Composting]] · [[Urban forestry]] · [[Stormwater]] · [[District heating]]
 
@@ -104,7 +110,7 @@ Several pages here turn on the same distinction, and it is the most useful thing
 
 | | What it certifies | Example |
 | --- | --- | --- |
-| **Practice-based** | That a named practice was followed | Most organic and sustainability certification |
+| **Practice-based** | That a named practice was followed | Most organic and sustainability certification; [[Lübeck Model]] — FSC and Naturland |
 | **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
 | **Threshold-based** | That the physical product meets measured limits — composition, not consequence | [[European Biochar Certificate]]; [[Durable carbon removal]] credits |
 | **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]] |
@@ -119,12 +125,15 @@ Outcome-based is the standard this wiki cares about. Two things have been added 
 | **First-party** | The body that designs the scheme, or its franchisees | [[Savory Institute]] EOV; [[European Biochar Certificate]] |
 | **Independent verifier, paid by the seller** | A third-party body appointed and paid by the party being verified | Soil carbon credit protocols |
 | **Independent researcher, funded by the industry** | A university group, peer-reviewed, financed in partnership with the producers | [[Peatland Ecology Research Group]] |
+| **Independent accredited auditor, against the audited party's own rulebook** | A genuinely external certifier — applying a standard that was written from the certified party's concept | [[Lübeck Model]] — FSC and Naturland |
 
 The third is the most interesting and the easiest to misjudge. That group publishes findings that hurt its funders, states its funding openly, and reports modest success rates — yet no one outside the relationship has ever checked its central claim. **Honesty inside the loop is not independence of the loop.**
 
+The fourth is the closest thing in this wiki to real external certification, and it still has a twist. Lübeck was the first German forest certified by Naturland (1997) and among the first by FSC (1998) — but both standards were *written from Lübeck's own concept*. The auditor is independent; the rulebook it audits against started life as the audited party's. Better than self-certification, and still not an outside body setting the bar.
+
 **Measuring is not detecting.** A scheme can send people back to the land with a soil probe and still be incapable of detecting the change it certifies. Detecting a real soil-carbon change can take 11 to 71 years; single-field estimates routinely show gains and losses that are not there; and in one long-term trial, sampling to the 30 cm depth that credit protocols require **reversed the sign** of the result. See [[Soil carbon verification]].
 
-None of these schemes is accredited by a public standards body — the EU's CRCF, in force from May 2026, is the first public framework in the set, and as of late 2026 it had recognised no scheme at all.
+With the partial exception of the fourth row, none of these schemes is accredited by a public standards body — FSC and Naturland are independent but private. The EU's CRCF, in force from May 2026, is the first genuinely public framework in the set, and as of late 2026 it had recognised no scheme at all.
 
 So when reading any page here, ask **three** questions separately:
 

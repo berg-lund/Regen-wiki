@@ -9,7 +9,7 @@ started: 2010
 completed: 
 actors: [Family New York, PlayLab, Friends of + POOL, Arup, Bollinger Shipyard, NYS Department of Health, NYC Department of Health and Mental Hygiene, DASNY]
 materials: [steel, filtration membranes, UV disinfection]
-related: ["[[Water filtration]]", "[[Living shorelines]]", "[[Oyster reef restoration]]", "[[Billion Oyster Project]]"]
+related: ["[[Water filtration]]", "[[Living shorelines]]", "[[Oyster reef restoration]]", "[[Billion Oyster Project]]", "[[Havskoloni Helsingborg]]"]
 updated: 2026-09-06
 ---
 
@@ -58,6 +58,7 @@ A useful test case for how far a materials-and-systems idea can be pushed inside
 - [[Oyster reef restoration]]
 - [[Billion Oyster Project]]
 - [[Living shorelines]]
+- [[Havskoloni Helsingborg]] — the modest, delivered counterpart: residents farming mussels in a working harbour
 
 ## Sources
 1. Friends of + POOL, "About + POOL", pluspool.com, 2026. https://pluspool.com/pool/ — accessed 2026-09-06
