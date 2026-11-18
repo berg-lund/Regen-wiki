@@ -9,7 +9,7 @@ founded: 2017
 website: https://www.plockhugget.se
 materials: [Sawn softwood, Traceable timber]
 related: ["[[Continuous cover forestry]]", "[[Hyggesfritt skogsbruk]]", "[[Lübeck Model]]", "[[Traceable timber]]", "[[Sawn softwood]]", "[[Coppicing]]", "[[Permaculture]]"]
-updated: 2026-09-06
+updated: 2026-11-18
 ---
 
 # Plockhugget
@@ -44,6 +44,8 @@ updated: 2026-09-06
 
 **What backs it up.** The general direction is supported by independent research: continuous cover forestry retains structural habitat that around 1,400 Swedish red-listed species lose to clear-felling, and Peura et al. (2018) found it a cost-efficient way to raise multifunctionality in boreal production forests. Skogsstyrelsen accepts hyggesfritt as legitimate management but notes it is used on under 5% of Swedish forest land and judges yield and economics to still favour rotation forestry on current knowledge. Since 2024, Bureau Veritas performs sample-based third-party audits of Plockhugget's chain and forests — real verification, but of Plockhugget's own standard, which is not accredited or endorsed by FSC, PEFC or a public body.
 
+**Where the carbon half of the claim is weaker than the rest.** "Keeps its cover, its carbon, its soil and its species" is four claims, and the second does not follow from the first — **cover is not stock**. Thinning studies in Pacific coastal forest found live-plus-dead carbon 16–39% lower in thinned than unthinned stands at age 40, with the deficit persisting across a 100-year window, and simulation work found most fuel-reduction treatments lowered mean stand carbon. Two caveats run in Plockhugget's favour and should be stated with the finding: those studies removed 47–73% of basal area, far more than Plockhugget's 25%-per-decade cap, and they assumed cut stems were left to decay, so they say nothing about harvested wood products or substitution. Nothing located tests a Nordic selection system of this intensity directly. The honest position is that the habitat and species case is reasonably supported and **the carbon case is unestablished** — see [[Continuous cover forestry]].
+
 **Where it is marketing.** The certificate is an offset, not a supply: NCC's Habitat Masthuggskajen (Krook & Tjäder, 2025) is described as the first office building using Plockhugget certificates, but as a compensating measure under NollCO₂ — the building's own timber is not necessarily theirs. Site claims on soil carbon losses after clear-felling and Lübeck bark-beetle resilience are reproduced from external sources without per-figure citation — on the latter, see [[Lübeck Model]], where the observation is real but rests on one German lowland broadleaf property. Actual delivered volumes, hectares under the standard and number of affiliated owners are unverified.
 
 ## Relevance for designers
@@ -66,3 +68,5 @@ Specifiable in Sweden today: Malmö stadsfastigheter has required, since 5 May 2
 7. Skogsstyrelsen, "Hyggesfritt skogsbruk" and "Definition av hyggesfritt skogsbruk", skogsstyrelsen.se, undated. https://www.skogsstyrelsen.se/bruka-skog/olika-satt-att-skota-din-skog/hyggesfritt-skogsbruk/ — accessed 2026-09-06
 8. Peura, M., Burgas, D., Eyvindson, K., Repo, A. & Mönkkönen, M., "Continuous cover forestry is a cost-efficient tool to increase multifunctionality of boreal production forests in Fennoscandia", *Biological Conservation* 217, 2018, pp. 104–112. https://doi.org/10.1016/j.biocon.2017.10.018 — accessed 2026-09-06
 9. Sunda Byggvaror, "Plockhugget virkescertifikat" (product page), sundabyggvaror.se, undated. *(retailer material)* https://sundabyggvaror.se/produkt/travaror/plockhugget-virkescertifikat/ — accessed 2026-09-06
+10. D'Amore, D.V., Oken, K.L., Herendeen, P.A., Steel, E.A. & Hennon, P.E., "Carbon accretion in unthinned and thinned young-growth forest stands of the Alaskan perhumid coastal temperate rainforest", *Carbon Balance and Management* 10: 25, 2015. *(Pacific coastal forest, heavier removals than Plockhugget's standard; cited here for the cover-versus-stock distinction)* https://doi.org/10.1186/s13021-015-0035-4 — accessed 2026-11-18
+11. Mitchell, S.R., Harmon, M.E. & O'Connell, K.E.B., "Forest fuel reduction alters fire severity and long-term carbon storage in three Pacific Northwest ecosystems", *Ecological Applications* 19(3): 643–655, 2009. https://doi.org/10.1890/08-0501.1 — *abstract only* — accessed 2026-11-18

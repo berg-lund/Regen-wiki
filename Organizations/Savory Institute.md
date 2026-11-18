@@ -9,7 +9,7 @@ founded: 2009
 website: https://savory.global
 materials: ["Wool", "Leather", "Meat", "Dairy"]
 related: ["[[Climate Beneficial wool]]", "[[Fibershed]]", "[[Regenerative natural rubber]]", "[[Holistic management]]", "[[Silvopasture]]"]
-updated: 2026-09-07
+updated: 2026-11-18
 ---
 
 # Savory Institute
@@ -58,13 +58,30 @@ Land to Market has passed 50 member brands, including Timberland, Eileen Fisher,
 
 **What backs it up.** EOV is a genuine methodological advance. Measuring indicators on the ground, against an ecoregion-matched reference area, on a repeat cycle, is a materially stronger evidentiary basis than any practice-based certification — including [[Climate Beneficial wool]]'s Carbon Farm Plans. Adoption is real: 50+ brands, products on shelves, and the programme survives commercial scrutiny by companies with legal exposure to greenwashing claims.
 
+> [!warning] "Materially stronger" is this wiki's judgement, not a finding
+> No independent evaluation of EOV was located. Everything describing how it works is Savory's own material, and the public manual names no external accreditor and states no numeric pass threshold. The assessment above is a judgement about **design**, untested by anyone outside the organisation.
+>
+> There is also a structural limit the design cannot escape: EOV measures **trend** on the land and against a reference area, and on arid rangeland carbon uptake "varies primarily with precipitation". A positive trend through a wet decade verifies equally well whatever the management did. Trend monitoring cannot separate management effect from rainfall — see [[Rangeland soil carbon]].
+>
+> Note also that when the Integrity Council for the Voluntary Carbon Market approved the first soil-carbon credit methodologies in October 2025, it approved the main one **only for practices excluding rotational and intensive grazing**, citing uncertainty in animal numbers. The crediting side has declined to model this practice at all.
+
 **Where the evidence is genuinely disputed.** The underlying grazing claims have taken sustained academic criticism:
 
 - **Nordborg & Röös (2016)**, a critical review of Savory's method, found the scientific support for the carbon and productivity claims lacking.
 - **Garnett et al., *Grazed and Confused?* (2017)**, Food Climate Research Network, University of Oxford — the standard reference. It concludes that grazing can boost soil carbon sequestration in some locally specific circumstances, but that the effect is **time-limited, reversible, and at global level substantially outweighed by the greenhouse gas emissions the animals generate**. Garnett characterised Savory's claims as generally anecdotal, based on surveys and testimonies rather than on-site measurement.
 - Savory has published rebuttals to both, arguing that Nordborg relied on an outdated portfolio of studies and that academic support and scientific support are not the same thing.
 
-**Read the dispute precisely.** The contested claim is *grazing as a climate solution* — the carbon arithmetic, and the "reverse desertification globally" framing. The claim that these practices improve ground cover, water infiltration, soil structure and species diversity on degraded rangeland is far better supported. A designer citing this material should make the ecosystem case, not the carbon case.
+**Read the dispute precisely.** The contested claim is *grazing as a climate solution* — the carbon arithmetic, and the "reverse desertification globally" framing.
+
+This page previously went on to say that the claim that "these practices improve ground cover, water infiltration, soil structure and species diversity on degraded rangeland is far better supported". **Revised 2026-11-18: that was overstated, and it ran two different claims together.** What the literature supports well is the older and less specific proposition that *reducing stocking rate and avoiding heavy continuous grazing* improves range condition. What it does not establish is that **Holistic Planned Grazing as a method** outperforms conventional grazing at equivalent stocking rate:
+
+- The strongest pro-method field study found total soil carbon **no different** between adaptive multi-paddock grazing and *light* continuous grazing; the gain was against *heavy* continuous grazing. That is a stocking-rate result wearing a method's clothes.
+- Controlled experiments isolating rotation itself have generally not found an advantage over continuous grazing.
+- The result is region-dependent. The best-evidenced ecosystem benefit from grazing is a specific Californian case where grazing substitutes for a missing disturbance on nitrogen-polluted ground — see [[Conservation grazing]]. In arid sagebrush country the biocrust and cheatgrass literature points the other way.
+
+Full evidence, with the confounds on both sides, is on [[Rangeland soil carbon]].
+
+**For a designer:** make the ecosystem case rather than the carbon case — but state the region and the stocking rate, because the ecosystem case is not general either. "Sourced from land verified as ecologically improving under EOV" remains the defensible phrasing; "regenerative grazing restores soil" does not.
 
 > [!note] Structural limitations of EOV
 > - **It is Savory's own protocol, deployed by Savory's own hub network.** Verification is not carried out by an independent accredited certifier. The hubs are privately owned franchises with a commercial interest in the outcome.
@@ -101,3 +118,7 @@ How to use it honestly in a spec or a report:
 8. "Grazed and confused? New report evaluates the climate impact of grazing livestock", Oxford Martin School, 2017. https://www.oxfordmartin.ox.ac.uk/news/2017-news-grazed-and-confused — accessed 2026-09-07
 9. "HD Wool and Savory Institute's Land to Market Program Partner to Bring Verified Regenerative Wool to the Fashion and Outdoor Industries", landtomarket.com, undated. *(programme's own material)* https://www.landtomarket.com/blog-posts/hd-wool — accessed 2026-09-07
 10. Food Planet Prize, "The Savory Institute – Re-greening grasslands through grazing", foodplanetprize.org, undated. https://foodplanetprize.org/initiatives/the-savory-institute-re-greening-grasslands-through-grazing/ — accessed 2026-09-07
+11. Hillenbrand, M., Thompson, R., Wang, F., Apfelbaum, S. & Teague, R., "Impacts of holistic planned grazing with bison compared to continuous grazing with cattle in South Dakota shortgrass prairie", *Agriculture, Ecosystems & Environment* 279: 156–168, 2019. *(the studied ranch is an author affiliation; total carbon did not differ from light continuous grazing)* https://doi.org/10.1016/j.agee.2019.02.005 — accessed 2026-11-18
+12. Booker, K., Huntsinger, L., Bartolome, J.W., Sayre, N.F. & Stewart, W., "What can ecological science tell us about opportunities for carbon sequestration on arid rangelands in the United States?", *Global Environmental Change* 23(1): 240–251, 2013. https://doi.org/10.1016/j.gloenvcha.2012.10.001 — *abstract only* — accessed 2026-11-18
+13. Savory Institute, "Ecological Outcome Verification (EOV)" manual (public). *(first-party material; names no external accreditor and states no pass threshold)* https://savory-institute.gitbook.io/eov-manual-public — accessed 2026-11-18
+14. Integrity Council for the Voluntary Carbon Market, "Observations in relation to category assessment: Sustainable Agriculture", October 2025. https://icvcm.org/wp-content/uploads/2025/10/Board-Observations_Sustainable_Agriculture.pdf — accessed 2026-11-18

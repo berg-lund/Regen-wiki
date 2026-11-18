@@ -8,7 +8,7 @@ produced-by: ["[[Fibershed]]", "Carbon Cycle Institute", "NCAT Climate Beneficia
 availability: Commercial but small; yarn, fabric and finished garments from a short list of US suppliers
 end-of-life: Biodegradable protein fibre; compostable if undyed and unblended
 related: ["[[Fibershed]]", "[[Savory Institute]]", "[[Regenerative natural rubber]]", "[[Carbon farming]]", "[[Silvopasture]]", "[[Permaculture]]"]
-updated: 2026-09-07
+updated: 2026-11-18
 ---
 
 # Climate Beneficial wool
@@ -86,7 +86,9 @@ Untreated wool is a biodegradable protein fibre and will compost. This holds onl
 
 - **Modelled versus measured is the central weakness.** This programme certifies a plan and its implementation; the [[Savory Institute]]'s EOV, by contrast, goes back and measures the ground. Neither is fully satisfactory — but they fail in opposite directions, and the difference is worth understanding before citing either.
 - **Rangeland soil-carbon sequestration is genuinely contested.** The biodiversity, water-infiltration, riparian and erosion outcomes of these practices hold up far better in the literature than the carbon numbers. Framing this material by its tonnes of CO2 puts the weight on its weakest leg.
-- **Soil carbon saturates and is reversible.** Gains stop after a period and can be lost by a change of management, drought or fire. A per-garment CO2 figure implies a permanence that rangeland carbon does not have.
+- **Soil carbon is reversible — and that, not saturation, is the objection that bites.** Gains can be lost by a change of management, drought or fire, so a per-garment CO₂ figure implies a permanence that rangeland carbon does not have. *Revised 2026-11-18: this page previously led with saturation. Saturation is real but mostly remote — mineral-associated carbon sits at roughly 42% of capacity in topsoil and 21% in subsoil globally — and what it limits in practice is the accrual **rate**, which falls as a soil fills. The useful form of the saturation point is therefore the opposite of a ceiling argument: a high per-hectare accrual rate claimed for land already in good condition should be treated as a red flag, because that is where accrual should be slowest. See [[Soil organic carbon]] and [[Soil carbon verification]].*
+- **On arid rangeland, additionality may not be achievable at all.** Carbon uptake there "is most often controlled by abiotic factors not easily changed by management", and additionality "may be impossible to achieve consistently" at the drier end. That is a published reason — not merely a modelling caveat — to treat any per-ranch carbon figure from high desert country as unreliable. See [[Rangeland soil carbon]].
+- **Compost applied to rangeland moves carbon; it does not create it.** Where a Carbon Farm Plan's gains come from imported compost or manure, a credible figure needs boundary accounting for where that material came from. No source consulted for this page tests compost application on rangeland specifically.
 - **The mark is not accredited by any public body**, unlike organic certification. It is a private verification run by the same network that promotes the fibre — see [[Fibershed]] for the governance detail.
 - **US-only.** There is no European equivalent supply.
 
@@ -109,3 +111,6 @@ Untreated wool is a biodegradable protein fibre and will compost. This holds onl
 8. "Carbon Farming Works. Can It Scale up in Time to Make a Difference?", Civil Eats, 2018-06-12. https://civileats.com/2018/06/12/carbon-farming-works-can-it-scale-up-in-time/ — accessed 2026-09-07
 9. Imperial Yarn, "Proudly Doing Our Part — Climate Beneficial Wool", imperialyarn.com, undated. *(supplier's own material)* https://www.imperialyarn.com/about/proudly-doing-our-part-climate-beneficial-wool/ — accessed 2026-09-07
 10. "From Farm to Factory, Fibershed Pushes the Industry Toward Responsible Fiber Sourcing", California Apparel News, 2019-09-26. https://www.apparelnews.net/news/2019/sep/26/farm-factory-fibershed-pushes-industry-toward-resp/ — accessed 2026-09-07
+11. Georgiou, K., Jackson, R.B., Vindušková, O., Abramoff, R.Z., et al., "Global stocks and capacity of mineral-associated soil organic carbon", *Nature Communications* 13: 3797, 2022. https://doi.org/10.1038/s41467-022-31540-9 — accessed 2026-11-18
+12. Booker, K., Huntsinger, L., Bartolome, J.W., Sayre, N.F. & Stewart, W., "What can ecological science tell us about opportunities for carbon sequestration on arid rangelands in the United States?", *Global Environmental Change* 23(1): 240–251, 2013. https://doi.org/10.1016/j.gloenvcha.2012.10.001 — *abstract only* — accessed 2026-11-18
+13. Tautges, N.E., Chiartas, J.L., Gaudin, A.C.M., O'Geen, A.T., Herrera, I. & Scow, K.M., "Deep soil inventories reveal that impacts of cover crops and compost on soil carbon sequestration differ in surface and subsurface soils", *Global Change Biology* 25(11): 3753–3766, 2019. https://doi.org/10.1111/gcb.14762 — *abstract only; cropland, not rangeland* — accessed 2026-11-18
