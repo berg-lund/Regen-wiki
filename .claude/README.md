@@ -5,7 +5,7 @@ show it in the vault.
 
 | | |
 | --- | --- |
-| `RESEARCH-METHODOLOGY.md` | **Start here.** How the large-scale source mining was done, what it cost, what worked, and the mistakes worth not repeating. **§8 covers mining an organisation's own website** and is where the token savings are — read it before §2 if the corpus is a site rather than transcripts. |
+| `RESEARCH-METHODOLOGY.md` | **Start here.** How the large-scale source mining was done, what it cost, what worked, and the mistakes worth not repeating. **§8 covers mining an organisation's own website** and is where the token savings are — read it before §2 if the corpus is a site rather than transcripts. **§9 covers a handful of supplied sources with no subagents** — if there is no corpus, read it and skip the rest. |
 | `prompts/RUBRIC.md` | The triage contract given to the cheap-model agents (scoring scale, output format, hard rules). Reusable as-is — but see §8.2: a website usually needs no triage agents at all. |
 | `prompts/DEEPDIVE.md` | The dossier contract given to the mid-model agents (source discipline, claim grading, dossier skeleton). For a podcast or transcript corpus. |
 | `prompts/SWEEP.md` | The same contract adapted for **an organisation's own website**: adds the `[FIRST-PARTY]` claim grade, a "watch for numbers that move" instruction, a "can a designer specify this?" section, and a ban on re-crawling a corpus already on disk. Reusable as-is. |
