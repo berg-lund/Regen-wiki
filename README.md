@@ -40,6 +40,7 @@ Specific, describable techniques. The "how".
 - [[Conservation grazing]] — cattle run to save a butterfly, where the mechanism is nitrogen pollution and the butterfly is still disappearing
 - [[Targeted grazing for fuel reduction]] — sheep and goats eating what a wildfire would burn; a funding statute, almost no measurement, and a wool clip sold at fifteen cents a pound
 - **[[Textile composting]]** — the cloth demonstrably disappears; nobody has measured whether the soil gained anything
+- **[[Reed harvesting]]** — cutting *Phragmites* off a eutrophic Baltic shore; the harvest that removes the most nutrients and the harvest that yields a building material are six months apart
 
 ### Materials
 What actually comes out, and whether you can specify it in a project.
@@ -55,6 +56,7 @@ What actually comes out, and whether you can specify it in a project.
 - [[Biochar clay plaster]] — a render that is half charcoal, stores carbon in the wall, washes off again, and fails in a damp cellar
 - **[[Peat]]** — dead Sphagnum, millennia to accumulate, oxidised within years of use; the clearest anti-case in this wiki, with the most interesting argument attached
 - [[Mesquite hardwood]] — a dense desert hardwood in short crooked pieces, bulldozed across millions of acres, where the trees worth clearing and the trees worth milling are not the same trees
+- **[[Reed]]** — thatch, panels and boards from winter-cut *Phragmites*; the nutrient-removal case that sells it belongs to the summer cut, which cannot be built with
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
@@ -86,6 +88,7 @@ Built and proposed work.
 - [[Burns Bog]] — the largest raised bog on the west coast of the Americas, rewetted by hand with 479 dams, and still warming the climate on a century horizon because of methane
 - [[Sea Garden Restoration Project]] — Parks Canada and two Nations bringing sea gardens back into cultivation, and an argument about whether half a beach should be left as a control
 - [[Galiano Conservancy DL 63 restoration]] — the forestry cluster's only measured site, where a decade of monitoring found differences "relatively small and in most cases not statistically significant"
+- [[BalticReed]] — three years of Interreg work to make Baltic reed pay for its own harvest; thirteen product chains, ten named barriers, and economics published as "fictional and only for illustration"
 
 ### People
 Recorded only where someone's work recurs across these topics *and* naming them explains something the topic pages cannot. See `Templates/Person.md` for the test.
@@ -97,7 +100,7 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
+*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
 > It is the most-linked gap in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.

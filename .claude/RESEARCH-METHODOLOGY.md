@@ -7,6 +7,10 @@ organisation's own website rather than a podcast back-catalogue. That run cost
 difference is almost entirely one change to Phase 1. If you are mining a website
 rather than a transcript corpus, **read §8 before §2.**
 
+**Extended again on 2026-11-18 (§9) after a three-source run with no subagents.**
+If someone handed you a short list of sources rather than a corpus, none of §2
+applies: **read §9 and skip the rest.**
+
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
 This is a working note for future sessions, not a style guide. For how pages should
@@ -191,6 +195,8 @@ they confirmed.** That asymmetry is the method working, not failing.
 
 ## 6. Reusable checklist
 
+0. **First, is this a corpus at all?** A handful of supplied sources is not, and none
+   of the steps below apply to one. Go to **§9**.
 1. Find the bulk endpoint. Harvest everything to disk. **Zero model tokens.**
 2. Convert to text with a script. Emit a cheap triage view, a full view, and a
    citation index. Run a shape check on the output.
@@ -391,3 +397,128 @@ Board of Forestry prescribed-herbivory white paper (HTTP 403 on every attempt, a
 SB 707 (403 from the legislature, two trackers, the regulator and a legal database);
 *Agronomy* 12(5):1210 on wool pellets (403); and the RFMI ecosystem maps, which are
 behind a password on Fibershed's own site.
+
+---
+
+## 9. Third run: a handful of supplied sources (reed, 2026-11-18)
+
+**Corpus:** three sources handed over in the request — an SLU project page, a Lund
+University conference paper (full PDF attached), and a ResearchGate record.
+**Result:** 3 pages, 1 dossier, 2 link updates, 0 corrections to existing pages.
+
+Sections 2 and 8 are both about corpora. This run had no corpus, and the useful
+thing to record is what replaces the pipeline when there is nothing to mine.
+
+### 9.1 There is no pipeline, and that is the finding
+
+Phases 0–3 do not apply. No harvest, no triage, no clustering, **no subagents**. The
+orchestrator reads everything itself, because there is nothing to delegate: with
+three sources there is no relevance question, and §8.2's rule — spend model tokens
+on triage only when relevance cannot be read off metadata — collapses to zero.
+
+What does carry over from §2 Phase 0 is the retrieval discipline: **download the
+PDFs and run `pdftotext`, never fetch a document through a model in order to read
+it.** That is what made reading five documents in full affordable, and it still
+costs nothing.
+
+### 9.2 The supplied sources were the weakest ones used
+
+This is uncomfortable and worth writing down plainly.
+
+| Source | Supplied? | What it actually gave |
+| --- | --- | --- |
+| SLU project page, *Vass – framtidens nyttogröda* | **yes** | Context, people, >200,000 ha of Swedish coastal reed. **No nutrient figures at all.** |
+| Dabaieh & Sakr 2015, full PDF | **yes** | The best vernacular construction detail located anywhere — and it is about a **different species** (*Arundo donax*), and publishes **no measured results** from its own workshop. |
+| Zámolyi & Herbig, ResearchGate record | **yes** | Nothing. HTTP 403. |
+| **BalticReed, two project reports** | no — one web search | The two best documents in the run; most of three pages. |
+| **Köbbing *et al.* 2013** | no — **BalticReed's reference list** | Every property, price and market figure on the material page. |
+| **Ashworth 2026, SLU thesis** | no — an SLU news item found by search | The **only measured number** in the whole cluster. |
+
+**Mine the reference lists of what you were given before searching the open web, and
+search the web before concluding the supplied sources are the evidence.** §8.1 said
+this about a website's link index — "harvest the links before you search the web for
+anything" — and it holds just as hard for a three-item corpus. The single
+highest-yield action in this run was reading one report's bibliography.
+
+A corollary for the brief: **say so in writing when the supplied sources turn out not
+to carry the claim.** Here the request named reed's nutrient-removal property and
+attached a paper that never mentions it. That is not a problem with the request; it
+is the ordinary case, and §5's first lesson — grep before asserting what a corpus
+contains — applies to sources handed over as much as to ones you found.
+
+### 9.3 Cost
+
+| Phase | Model | Tokens |
+| --- | --- | --- |
+| 5 PDFs downloaded, `pdftotext` extraction, shape checks | none (shell) | **0** |
+| Reading 5 documents (29,583 words extracted), 13 web searches, 10 fetches | Opus (orchestrator) | — |
+| Writing 3 pages + dossier (10,407 words) | Opus (orchestrator) | — |
+| **Session context at the end of the research-and-writing turn** | | **262,027** (202,367 of it messages) |
+
+> **Read that number carefully.** It is the session's *context window*, read from the
+> session itself — not cumulative tokens billed. Every turn re-sends its context, so
+> the billed total is a multiple of it. §3 and §8.5 report per-agent *consumption*,
+> which is a different and larger measure. A run with no subagents has no clean
+> equivalent, and this is an honest floor rather than the true figure.
+>
+> If the next small run wants something comparable, **record the plan-limit
+> percentage before and after** (`get_usage`). This run left the 5-hour window at 24%.
+
+Against §8's 1.85M and §2's 2.9M, a three-source run costs on the order of a tenth,
+and the whole difference is the absence of subagents. **Small runs are cheap. The
+reason to be disciplined about them is quality, not cost.**
+
+### 9.4 What produced the value
+
+- **Reading two project reports end to end rather than fetching summaries.** The
+  summaries were accurate. But both findings the pages are built on — that the
+  nutrient-removal harvest and the building-material harvest are six months apart,
+  and that the project's economics section is captioned *"Numbers are fictional and
+  only for illustration"* — are visible only when you read the whole document in
+  order. **A summary of a report cannot show you that two of its pages contradict
+  each other.** This is §8.3's "numbers that move" instruction applied within a
+  single document instead of across editions.
+- **Checking two published tables' arithmetic.** Köbbing's own summary table says a
+  square metre of thatch needs 1–1.2 tonnes of reed; his body text and bundle weights
+  give 90–120 kg. The Egyptian paper's table gives a bending strength of 1.3 MPa for
+  a grass culm. Both are now warnings on the page instead of figures in it.
+  **Multiply the units out. Twice in one run it changed what got published.**
+- **Doing the scale arithmetic the sources avoid.** Nobody in this literature
+  multiplies the per-hectare removal by the available hectares and sets it against
+  HELCOM's input figures. Doing so turns "removes nutrients from the Baltic" into
+  ~10% for an impossible total harvest and ~0.1% for the real one. Flag it as the
+  wiki's own arithmetic and show the working.
+- **Spending one search against the best claim.** The nitrogen-deposition /
+  thatching-quality story is the most elegant thing in the cluster. One search found
+  that one of the authors it rests on concluded the opposite about a neighbouring
+  question. It is on the page as unconfirmed rather than as the headline. §4's
+  disconfirmation rule costs one search and keeps being worth it.
+- **Re-extracting a two-column PDF without `-layout`** when the interleaved columns
+  became unreadable. Small trick, repeatedly useful.
+
+### 9.5 What this run could not reach
+
+**HTTP 403, not worked around** (per §8.7): ResearchGate — Zámolyi & Herbig *(a
+supplied source)* and Valkama *et al.* 2008; MDPI — Becker/Wichmann/Beckmann 2020 and
+Malheiro *et al.* 2021, **and the CORE mirror of the latter**; DOAJ; ScienceDirect —
+Wichmann & Köbbing 2015.
+
+Four load-bearing citations are therefore second-hand, and each page says so at the
+point of use. Where a paper was closed, **the authors' own conference presentation
+was open** — the German thatching-market figures came from a `moorwissen.de` slide
+deck after the journal refused. Checking for a talk, a preprint or a repository copy
+is cheaper than giving up and better than citing an abstract.
+
+### 9.6 Additions to the checklist in §6
+
+0. Ask whether there is a corpus at all. Two to five sources → this section, not §2.
+1. **Read the bibliographies of the sources you were handed, first.** They outrank
+   open-web search, and here they outranked the supplied sources themselves.
+2. Download and `pdftotext`; read the important documents **in full**, in order.
+3. Multiply out every published table you intend to cite.
+4. Do the scale arithmetic the sources skip, and label it as yours.
+5. One search against your best claim, before you make it the headline.
+6. When a publisher refuses, look for the same authors' talk or preprint before
+   settling for an abstract. Never spoof a user agent.
+7. Record the plan-limit percentage before and after, so the next small run has a
+   cost figure that means something.
