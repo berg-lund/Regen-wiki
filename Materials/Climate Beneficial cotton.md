@@ -39,7 +39,10 @@ Mechanically, this is ordinary Californian cotton of its class. The programme pu
 | Phytogen 136 | Upland, medium, saw ginned | 37.56 | 4.5 | 35.02 | 30s, 40s |
 | Deltapine 2038 B3XF | Upland, medium (Seed2Shirt) | 37.00 | 4.34 | 31.40 | 10s–24s |
 
-Naturally coloured **Colorganic®** cotton is also grown in the Fibershed network, which removes the dyehouse from the chain altogether; the programme materials do not state what share of it carries CBV verification.
+Naturally coloured **Colorganic®** cotton is also grown in the Fibershed network; the programme materials do not state what share of it carries CBV verification.
+
+> [!warning] It does not remove the dyehouse altogether
+> *Revised 2026-11-18 — this page previously said it did.* Fibershed's own source book lists the green variety as **"mordanted in iron"** to fix the colour, which is described as reactive to acids, bases and light, and leaves a grey cast. So the brown shades avoid the dyehouse; the green does not. A mordanting step is a wet-processing step with its own effluent, and it also bears on the `end-of-life` field above: whether iron- or alum-mordanted cloth still composts is untested — see [[Textile composting]].
 
 > [!warning] A sourcing claim, not a material property
 > Pima is Pima and Acala is Acala. Nothing about the verification changes spinning behaviour, hand, or durability. Specify this fibre for what happens on the farm, not for what it does in the cloth.

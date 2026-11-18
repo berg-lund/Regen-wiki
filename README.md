@@ -17,6 +17,8 @@ Broad frameworks and worldviews. The "why".
 - **[[Soil carbon verification]]** — the spine page for every soil claim in this wiki: why the change is nearly impossible to detect, and the trial where sampling the top 30 cm reverses the sign of the answer
 - [[Soil organic carbon]] — what is actually being measured, two fractions not one, and how full soils really are
 - [[Rangeland soil carbon]] — whether managed grazing stores carbon; small, inconsistent, and smaller than the animals' own emissions
+- **[[Compost on rangeland]]** — the most-cited carbon-farming practice, where the modellers' own numbers put 1.3% of the benefit in the soil and the rest in avoided landfill methane
+- [[US wool processing chokepoint]] — one large scourer, one large comber, both on the wrong coast; why "regional fibre" currently describes the growing and not the making
 - **[[Climate Beneficial Agriculture]]** — Fibershed's carbon-farming programme, nine years in: real practice counts, a modelled tonnage, and a standard that just cut its sampling depth to the one that cannot tell
 - [[Peatland carbon and reversal]] — the store that held for millennia and emptied in decades, and what that says about "durable"
 - [[Continuous cover forestry]] — taking wood without clearfelling, and the finding that cover is not stock
@@ -36,6 +38,8 @@ Specific, describable techniques. The "how".
 - [[Moss Layer Transfer Technique]] — the standard method for restoring a cut-over peat bog; works about half the time, and the carbon evidence rests on one site
 - [[Restoration thinning]] — thinning a plantation toward old-growth structure, where the trees removed are deliberately not taken away
 - [[Conservation grazing]] — cattle run to save a butterfly, where the mechanism is nitrogen pollution and the butterfly is still disappearing
+- [[Targeted grazing for fuel reduction]] — sheep and goats eating what a wildfire would burn; a funding statute, almost no measurement, and a wool clip sold at fifteen cents a pound
+- **[[Textile composting]]** — the cloth demonstrably disappears; nobody has measured whether the soil gained anything
 
 ### Materials
 What actually comes out, and whether you can specify it in a project.
@@ -44,6 +48,7 @@ What actually comes out, and whether you can specify it in a project.
 - [[Climate Beneficial cotton]] — the same mark on cropland: glyphosate gone, soil sampled annually, externally assured — and a soil-carbon percentage that cannot be true
 - [[Haitian regenerative cotton]] — smallholder agroforestry cotton; strong social record, verification in name only
 - [[Mycelium composite]] — grown agricultural waste; genuinely certified home-compostable, soil-improvement claim never tested
+- **[[Wool pellets]]** — the waste grades of a fleece as a slow-release nitrogen amendment; the one soil claim here that a university actually tested
 - [[Climatex Lifecycle]] — the 1990s compostable upholstery that started all of this, and what happened to it afterwards
 - **[[Biochar]]** — hub page: what it is, where it came from, what it does, and the gap between its gigatonne potential and its half-million-tonne reality
 - [[Biochar concrete]] — small doses make concrete *stronger*; fifteen years in, still no durability data and no standard
@@ -56,6 +61,7 @@ What actually comes out, and whether you can specify it in a project.
 Companies, cooperatives and institutions doing this now.
 - [[Plockhugget]] — Swedish clear-cut-free timber supplier and certificate scheme
 - [[Fibershed]] — invented the regional fibreshed idea and the Climate Beneficial mark; verifies plans, not outcomes
+- [[Fibershed affiliate network]] — 70 regional organisations under one name, no licence and no fee; the fifteen European ones listed, and why there is no Swedish one
 - [[Savory Institute]] — Ecological Outcome Verification: measures the land, but the grazing science behind it is contested
 - [[Billion Oyster Project]] — restaurant shell waste returned to New York Harbor as reef substrate; a working municipal reverse-logistics loop
 - [[Recompose]] — human composting; the soil goes to conservation land, and the emotional claim outruns the data

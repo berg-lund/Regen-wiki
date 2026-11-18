@@ -23,7 +23,7 @@ The organisation began as a personal experiment: in 2010 Rebecca Burgess, a weav
 
 Four strands of activity:
 
-1. **Regional fibre systems.** An affiliate network of independently run regional fibersheds worldwide, each mapping its own producers, processors and dye plants. (Fibershed does not publish a current affiliate count in the material found.)
+1. **Regional fibre systems.** An affiliate network of independently run regional fibersheds worldwide, each mapping its own producers, processors and dye plants — **79 of them** per the 2024 and 2025 annual reports, against 70 rows in the published directory. Affiliate status is free, carries no trademark licence, and confers nothing in relation to the Climate Beneficial mark. See [[Fibershed affiliate network]], which lists the fifteen European affiliates and establishes that there is no Swedish one.
 2. **Climate Beneficial fibre.** With the Carbon Cycle Institute, from 2016 — the verification mark and the Carbon Farm Plan mechanism behind it. This is the largest strand and has its own page: [[Climate Beneficial Agriculture]].
 3. **Rebuilding regional manufacturing.** Advocacy and investment aimed at the missing middle of the US textile chain: scouring, combing, spinning, knitting.
 4. **Education and publication.** Burgess's book *Fibershed* (Chelsea Green) is the movement's founding text.
@@ -37,7 +37,9 @@ Four strands of activity:
 
 ## Materials / products offered
 
-Fibershed sells nothing. It runs the mark and the network; the fibre is sold by producers.
+Fibershed is overwhelmingly a grant administrator, mark owner and convenor rather than a trader — its own annual reports show revenue rising from $1.49M to $4.20M across 2020–2025, of which 61–95% is grants, with 59–73% of spending on programmes and outside services.
+
+But **it is not true that it sells nothing.** Its own source book names the **Fibershed Learning Center** as a purchase point for cloth, with buyers directed to `producer@fibershed.org` for quantities below the 200-yard mill minimum — including fabric Fibershed bought as a C4 coalition member and resells to small designers under a signed Terms of Use. The quantities are small and the purpose is to break the minimum-order barrier described in [[US wool processing chokepoint]], but a reader should not be told the organisation is purely a standards body.
 
 | Product | Description | Availability |
 | --- | --- | --- |
