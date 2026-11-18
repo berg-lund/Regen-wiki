@@ -1,6 +1,7 @@
-# Obsidian — per-machine UI state, not worth syncing
+# Obsidian — per-machine UI state, not worth syncing (app.json stays tracked)
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.obsidian/graph.json
 .obsidian/cache
 .trash/
 
