@@ -17,6 +17,7 @@ Broad frameworks and worldviews. The "why".
 - **[[Soil carbon verification]]** — the spine page for every soil claim in this wiki: why the change is nearly impossible to detect, and the trial where sampling the top 30 cm reverses the sign of the answer
 - [[Soil organic carbon]] — what is actually being measured, two fractions not one, and how full soils really are
 - [[Rangeland soil carbon]] — whether managed grazing stores carbon; small, inconsistent, and smaller than the animals' own emissions
+- **[[Climate Beneficial Agriculture]]** — Fibershed's carbon-farming programme, nine years in: real practice counts, a modelled tonnage, and a standard that just cut its sampling depth to the one that cannot tell
 - [[Peatland carbon and reversal]] — the store that held for millennia and emptied in decades, and what that says about "durable"
 - [[Continuous cover forestry]] — taking wood without clearfelling, and the finding that cover is not stock
 - [[Indigenous forest gardens]] — diversity still measurable 150 years after the gardeners were removed; the most durable result in this wiki
@@ -39,7 +40,8 @@ Specific, describable techniques. The "how".
 ### Materials
 What actually comes out, and whether you can specify it in a project.
 - [[Regenerative natural rubber]] — Thai agroforestry latex; shipping in Timberland, Vans and North Face outsoles, but no outcome data published
-- [[Climate Beneficial wool]] — US wool from ranches implementing a Carbon Farm Plan; concrete mechanism, modelled carbon, uncertain funding
+- [[Climate Beneficial wool]] — US wool from ranches implementing a Carbon Farm Plan; concrete mechanism, modelled carbon, no soil sampling required
+- [[Climate Beneficial cotton]] — the same mark on cropland: glyphosate gone, soil sampled annually, externally assured — and a soil-carbon percentage that cannot be true
 - [[Haitian regenerative cotton]] — smallholder agroforestry cotton; strong social record, verification in name only
 - [[Mycelium composite]] — grown agricultural waste; genuinely certified home-compostable, soil-improvement claim never tested
 - [[Climatex Lifecycle]] — the 1990s compostable upholstery that started all of this, and what happened to it afterwards
@@ -113,10 +115,12 @@ Several pages here turn on the same distinction, and it is the most useful thing
 | **Practice-based** | That a named practice was followed | Most organic and sustainability certification; [[Lübeck Model]] — FSC and Naturland |
 | **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
 | **Threshold-based** | That the physical product meets measured limits — composition, not consequence | [[European Biochar Certificate]]; [[Durable carbon removal]] credits |
-| **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]] |
+| **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]]; [[Climate Beneficial cotton]] |
 | **Outcome-based** | That someone went back and measured the land | [[Savory Institute]] EOV; [[Ethos ROV]] — in principle |
 
-Outcome-based is the standard this wiki cares about. Two things have been added to this section since it was written, both forced by evidence rather than chosen.
+Outcome-based is the standard this wiki cares about. Three things have been added to this section since it was written, all forced by evidence rather than chosen.
+
+**One mark can occupy two rows.** Climate Beneficial™ Verified appears twice in the table above, and that is not an error. Its 2025 standard requires annual soil sampling on cropland and states that on rangeland sampling is "recommended but not required" — so its cotton is measured-and-modelled while its wool is plan-based, under one logo, on one website, in the same brand's garment. Read a scheme's standard, not its name. See [[Climate Beneficial Agriculture]].
 
 **Independence is not a switch.** The original note said every scheme here is **first-party** — the body that designs the verification also performs it, or owns the company that does, and in several cases profits from the material. That remains true of most of them, but there are at least three distinct positions:
 

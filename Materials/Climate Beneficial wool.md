@@ -7,7 +7,7 @@ feedstock: Raw wool from US sheep flocks on ranches operating a Carbon Farm Plan
 produced-by: ["[[Fibershed]]", "Carbon Cycle Institute", "NCAT Climate Beneficial Fiber Partnership"]
 availability: Commercial but small; yarn, fabric and finished garments from a short list of US suppliers
 end-of-life: Biodegradable protein fibre; compostable if undyed and unblended
-related: ["[[Fibershed]]", "[[Savory Institute]]", "[[Regenerative natural rubber]]", "[[Carbon farming]]", "[[Silvopasture]]", "[[Permaculture]]"]
+related: ["[[Climate Beneficial Agriculture]]", "[[Climate Beneficial cotton]]", "[[Fibershed]]", "[[Savory Institute]]", "[[Regenerative natural rubber]]", "[[Carbon farming]]", "[[Silvopasture]]", "[[Permaculture]]"]
 updated: 2026-11-18
 ---
 
@@ -54,13 +54,16 @@ Verification now sits under **Climate Beneficial™ Verified (CBV)**, described 
 
 **What is claimed but not shown.**
 
-- **The 13,000 tonne figure is a projection, not a measurement.** Fibershed's page states it as sequestration attributable to plan implementation but does not say whether it is modelled or measured, does not name a model, and does not state a measurement interval. Carbon Farm Plans conventionally rely on modelled estimates. It should be read as "what these plans are expected to deliver if fully implemented", not "what has been measured in the soil".
+- **The 13,000 tonne figure is a projection, not a measurement — and this is now confirmed.** *Revised 2026-11-18: this page previously recorded that Fibershed did not say whether its tonnage was modelled or measured. It does. The 2025 Carbon Farming Impact Report states that "carbon sequestration estimations were calculated using COMET-Planner, California Department of Food and Agriculture (CDFA) COMET-Planner, COMET Farm, and data sourced from Rebecca Ryals and Whendee L. Silver" (Ecological Applications, 2013). The headline tonnage is a model output with no soil measurement in it. Read it as "what these plans are expected to deliver if fully implemented". See [[Climate Beneficial Agriculture]].*
+- **On wool specifically, soil sampling is not required at all.** CBV Standard 2.0, published July 2025, requires annual soil sampling on cropland — the cotton side of the same mark — but states that "for rangelands and wool production, soil sampling is recommended but not required." Verification of wool rests on practice implementation and monitoring data. The two fibres under one mark sit in two different rows of the README's verification table.
 - **The "150 pounds of CO2 per garment" study is not named or linked** on the page that cites it, so it cannot be checked.
 - **Implementation is not the same as the plan.** Nothing published states what fraction of enrolled acreage has actually had compost applied, hedgerows planted or fencing installed.
 - **Neither the current buyer list, the producer count, the acreage under CBV specifically, nor any price premium is published.** The 135 farms / 2.1 million acres belong to the NCAT partnership, which is a broader programme than CBV wool.
 
-> [!danger] Funding status is unresolved
-> The Climate Beneficial Fiber Partnership was funded through USDA's Partnerships for Climate-Smart Commodities. On 14 April 2025 USDA cancelled that programme, replacing it with "Advancing Markets for Producers" and re-screening existing grants against three "Farmer First" criteria: at least 65% of federal funds must reach producers, and the recipient must have enrolled and paid at least one producer by 31 December 2024. **No public statement was found confirming whether the Climate Beneficial Fiber Partnership survived that review.** Anyone planning to specify this material should verify the programme is still operating before relying on it.
+> [!note] Funding status — resolved 2026-11-18
+> This page previously recorded the outcome of the USDA cancellation as unknown. Fibershed's 2025 Carbon Farming Impact Report answers it: the Partnerships for Climate-Smart Commodities grant **was terminated in April 2025**. Before it ended, **$486,151** in cost-share had reached growers across four regions, 22 projects and 5,960 acres — against a programme designed for 135 farms and 2.1 million acres.
+>
+> The partners did not disband. They reconstituted as the **Climate Beneficial Fiber Alliance** (Carbon Cycle Institute, Fibershed, New York Textile Lab, Seed2Shirt), and the replacement money is largely Californian state money — a $5M CDFA Healthy Soils Program block grant received in 2025. The programme is operating; its funding base has shifted from federal to state. See [[Climate Beneficial Agriculture]].
 
 ## Applications in architecture & industrial design
 
@@ -73,10 +76,10 @@ For an interior or furniture specification, the practical route is Imperial Yarn
 | | |
 | --- | --- |
 | Verification mark | Climate Beneficial™ Verified (CBV), Fibershed + Carbon Cycle Institute, since 2016 |
-| Documented buyers | The North Face (Cali Wool); Imperial Yarn (yarn, fabric, finished goods) |
-| Regions | Northern California coastal and inland; expanding to Montana and Wyoming |
+| Documented buyers | The North Face (Cali Wool, and a wool coat in the 2024 deck); Imperial Yarn (yarn, fabric, finished goods); Coyuchi (sheet sets, wool blankets); Ecologyst (wool shirt) |
+| Regions | Northern California coastal and inland; Northern Great Plains (Montana, Wyoming); Hudson Valley, New York, via New York Textile Lab |
 | Price premium | Not published |
-| Scale | Not published for CBV specifically |
+| Available supply | 23,000 lb (2023) → 100,000+ lb (2024). California fine white: 10+ growers, 50,000 acres, ~100,000 lb at 19.9–22.1 micron. Northern Great Plains fine white at 19.9–22.4 micron. Coloured and coarse grades available from smaller ranches for upholstery, insulation, bedding and rugs |
 
 ## End of life
 
@@ -94,6 +97,8 @@ Untreated wool is a biodegradable protein fibre and will compost. This holds onl
 
 ## Related
 
+- [[Climate Beneficial Agriculture]] — the programme behind the mark: the practices, the implementation record, how the tonnage is modelled, and what the compost evidence actually says
+- [[Climate Beneficial cotton]] — the same mark on cropland, where soil sampling *is* required
 - [[Fibershed]] — the organisation behind the mark, and where the governance questions sit
 - [[Savory Institute]] — the alternative: outcome-measured rather than plan-verified
 - [[Regenerative natural rubber]] — same premise, different crop, far less published data
@@ -114,3 +119,6 @@ Untreated wool is a biodegradable protein fibre and will compost. This holds onl
 11. Georgiou, K., Jackson, R.B., Vindušková, O., Abramoff, R.Z., et al., "Global stocks and capacity of mineral-associated soil organic carbon", *Nature Communications* 13: 3797, 2022. https://doi.org/10.1038/s41467-022-31540-9 — accessed 2026-11-18
 12. Booker, K., Huntsinger, L., Bartolome, J.W., Sayre, N.F. & Stewart, W., "What can ecological science tell us about opportunities for carbon sequestration on arid rangelands in the United States?", *Global Environmental Change* 23(1): 240–251, 2013. https://doi.org/10.1016/j.gloenvcha.2012.10.001 — *abstract only* — accessed 2026-11-18
 13. Tautges, N.E., Chiartas, J.L., Gaudin, A.C.M., O'Geen, A.T., Herrera, I. & Scow, K.M., "Deep soil inventories reveal that impacts of cover crops and compost on soil carbon sequestration differ in surface and subsurface soils", *Global Change Biology* 25(11): 3753–3766, 2019. https://doi.org/10.1111/gcb.14762 — *abstract only; cropland, not rangeland* — accessed 2026-11-18
+14. Fibershed, *Carbon Farming Impact Report 2025*, published 2026-01-23. *(programme owner's own material; source of the modelling statement, the USDA termination account and the Climate Beneficial Fiber Alliance)* https://fibershed.org/wp-content/uploads/2026/01/2025_Carbon-Farm-Impact-Report_01.23.2026_pages.pdf — *full text read* — accessed 2026-11-18
+15. Fibershed, *Climate Beneficial™ Verified Program Standard, Version 2.0*, July 2025. *(programme owner's own material; source of "soil sampling is recommended but not required" for rangeland, and of Appendix D's rangeland sampling protocol)* https://climatebeneficial.com/standards — *full text read* — accessed 2026-11-18
+16. Fibershed, *Climate Beneficial — farm forward sourcing with restorative impacts*, designer deck, 2025-02-19. *(programme owner's own material; source of wool micron ranges, available supply and brand list)* https://fibershed.org/wp-content/uploads/2025/05/Climate-Beneficial-Short-021925.pdf — *full text read* — accessed 2026-11-18
