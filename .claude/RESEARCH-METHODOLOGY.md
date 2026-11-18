@@ -1,6 +1,12 @@
 # Large-scale source mining for this wiki — method, costs, and what to do differently
 
 Written 2026-11-18 after mining all 94 episodes of the *Future Ecologies* podcast.
+**Extended the same day (§8) after sweeping all 564 items of fibershed.org** — an
+organisation's own website rather than a podcast back-catalogue. That run cost
+**~1.9M tokens where a naive application of §2 would have cost ~5.6M**, and the
+difference is almost entirely one change to Phase 1. If you are mining a website
+rather than a transcript corpus, **read §8 before §2.**
+
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
 This is a working note for future sessions, not a style guide. For how pages should
@@ -219,3 +225,169 @@ Scratchpads are cleared by reboots and cleanup. **Anything worth keeping must be
 copied into the repo** — which is why this file exists. The dossiers themselves were
 not kept; if a future run wants them, copy `findings/` to `.claude/dossiers/` before
 the session ends.
+
+---
+
+## 8. Second run: an organisation's own website (fibershed.org, 2026-11-18)
+
+**Corpus:** 564 pages, posts and podcast entries; 70 affiliate and 205 producer
+directory records; 199 distinct linked PDFs. **Result:** 6 new pages, 5 corrections
+to existing pages, 7 dossiers, and 12 proposed pages the agents talked me out of.
+
+The pipeline in §2 holds. Three parts of it change, and one of those changes is
+worth more than everything else in this document.
+
+### 8.1 Phase 0 — WordPress has three routes in, and you need all three
+
+```
+/wp-json/wp/v2/posts?per_page=100&page=N&_fields=id,slug,link,date,modified,title,excerpt,content
+/sitemap_index.xml          (or /wp-sitemap.xml)
+/wp-json/wp/v2/taxonomies   (and /types)
+```
+
+**Three failure modes, each of which silently wrecked part of a run:**
+
+1. **`content.rendered` comes back EMPTY for page-builder pages.** Spectra,
+   Elementor, Divi and WPBakery store layout as blocks the REST API does not render.
+   Here **202 of 211 pages returned nothing**, and the REST call reported success.
+   Fix: refetch those URLs as HTML and take `<main>`. **This is why the shape check
+   is non-negotiable** — count items with under 30 words *per type*. Posts were fine;
+   pages were 96% empty. A single corpus-wide average would have hidden it.
+2. **The custom post types are invisible in `/wp/v2/types`.** The affiliate and
+   producer directories — the most structured, highest-value data on the whole site —
+   had no REST route at all. They appeared only as `types` entries inside
+   `/wp/v2/taxonomies`, and as `producers-sitemap.xml` and `affiliate-sitemap.xml`
+   in the sitemap index. **Always read the sitemap index.** It is the only reliable
+   census of what a site actually contains.
+3. **Boilerplate lives inside `<main>`.** A "Recent Stories" sidebar widget appeared
+   in 185 of 207 page files, which inflated link counts and would have fed three
+   spurious headlines to every agent. Detect generically: any line appearing in more
+   than ~15% of same-type items is boilerplate. Strip it, then recount.
+
+`scripts/harvest-wordpress.js` does all of this, with the shape check and the
+boilerplate pass built in. It takes a base URL and an output directory.
+
+**The link index was the richest single output, and it was free.** Extracting every
+anchor with its text produced `pdfs.tsv` — 199 distinct PDFs, including the complete
+2018–2025 report series, nine practice quick guides, a community anthology, and
+**three of the previous session's "leads not chased"**. Downloading and
+`pdftotext`-ing 36 of them gave ~230k words of primary documents. The previous
+session had searched for several of these by hand and failed. **Harvest the links
+before you search the web for anything.**
+
+### 8.2 Phase 1 — do not use agents to triage a website. This is the whole saving.
+
+The podcast run spent **~1.03M tokens triaging 94 items** (≈11k each) because six
+Haiku agents each read full notes files. Applied to 564 items that is **~5.6M tokens**.
+
+Instead: the conversion script emits **the entire corpus as one index** — type, date,
+word count, link counts, slug, title, 400-character excerpt. For 564 items that file
+is **30 KB of titles and excerpts, about 9k tokens.** The orchestrator reads it
+directly, then applies a mechanical pre-filter on structured metadata (category,
+date, PDF and scholarly-link counts) and reads the surviving ~170 titles.
+
+**Total Phase 1 cost: about 60k tokens instead of 5.6M. Same coverage.**
+
+> **Rule.** Spend model tokens on triage only when relevance cannot be read off
+> metadata. A website gives you categories, tags, dates and link counts for free; a
+> podcast transcript gives you nothing but prose. Model triage is for the second
+> case. And the orchestrator is the *right* reader for an index, because it is the
+> one that knows the wiki.
+
+A directory of structured records needs **no triage at all** — parse it to TSV and
+read the TSV. The 70-row affiliate table answered a question ("is there a Swedish
+fibershed?") that the previous session had flagged as the blocker for the whole
+cluster, and parsing it cost nothing.
+
+### 8.3 Phase 3 — point agents at local files and forbid re-crawling
+
+Seven Sonnet agents, one per cluster, each given: the shared `SWEEP.md` contract,
+the local corpus paths, named seed files, the existing wiki pages to test against,
+and 5–6 specific questions. Explicit instruction: **the corpus is on disk, grep it;
+at most ~8 external fetches, each chasing a named claim.**
+
+Cost: **1,514,130 tokens across seven agents** (160k–314k each, mean 216k), returning
+about 140 lines to the orchestrator and 253 KB of dossiers to disk. Close to the
+podcast run's 200k-per-cluster rule of thumb, so **that estimate holds.**
+
+Two additions to the `DEEPDIVE.md` contract, both of which earned their place —
+the merged version is `prompts/SWEEP.md`:
+
+- **A fourth claim grade, `[FIRST-PARTY]`.** PRIMARY / ATTRIBUTED / UNSUPPORTED is
+  not enough for an organisation writing about itself. Its own records of its own
+  activity — practice counts, acreage, payments, protocols, membership — are good
+  evidence for *what it does* and weak evidence for *whether it works*. Without this
+  grade agents either overstate those figures as PRIMARY or discard them as
+  UNSUPPORTED. Both are wrong.
+- **"Watch for numbers that move."** Where the same metric is restated across years,
+  compare editions and report any drift. This one instruction produced the single
+  best finding of the run: **nine documented restatements across the report series,
+  in both directions, never acknowledged, including one report whose text and its own
+  chart give different totals.** A sixteen-year corpus of self-published annual
+  reports is an audit opportunity, and nobody else has done the audit.
+
+### 8.4 What produced the value this time
+
+- **Telling agents to correct my premise in writing.** They did, repeatedly: there is
+  no hempcrete in the corpus (the one building is adobe with hemp-fibre compressed
+  earth bricks, which is more interesting); the practice quick guides contain *no*
+  sequestration figures, so a brief built around checking them was void; a seed file
+  I named did not exist; a "natural dye archive" I expected to be a database is a
+  2022 call for swatches. **Grep before asserting what a corpus contains** — §5's
+  first lesson, and it kept being right.
+- **Agents recommending against pages.** Seven agents argued against roughly twelve
+  proposed pages — a dye page where no dye passes the wiki's test, per-affiliate
+  pages, a cooperative whose domain no longer resolves, mill profiles with no
+  throughput figures. Every refusal was correct. **This is the method working.**
+- **Verifying flagged claims personally — and expecting some to dissolve.** An agent
+  reported that the wiki's "$30 million USDA grant" was contradicted by "$18M" in an
+  annual report. Both are real: $30M awarded, $18M of it going directly to land
+  stewards. **A reported contradiction is a lead, not a correction.** Two minutes of
+  grepping local PDFs settled it. Conversely, verifying the one industry-funded fire
+  study personally turned up the finding its page now leads on: the study's own data
+  shows grazed land almost never reaches the fuel load that matters in extreme fire
+  weather, which nobody citing its headline mentions.
+- **Reading the organisation against itself across time.** Both of the run's
+  strongest findings came from comparing the same organisation's documents to each
+  other, not from outside sources: the restatement pattern, and a verification
+  standard that went from "at least 50% verified fibre by weight" in 2018 to no
+  minimum content threshold at all in 2025.
+
+### 8.5 Costs
+
+| Phase | Model | Tokens |
+| --- | --- | --- |
+| Harvest, conversion, PDF extraction | none (scripts) | **0** |
+| Triage of 564 items + 275 directory records | orchestrator, reading an index | ~60k |
+| Deep dives, 7 clusters | Sonnet ×7 | **1,514,130** |
+| Source verification, writing, corrections | Opus (orchestrator) | ~280k |
+| **Total** | | **~1.85M** |
+
+Against **~5.6M** for a naive application of §2. The saving is Phase 1 and nothing
+else; the deep dives cost what §3 predicts, and they are where the value is. If you
+need to cut further, cut the number of clusters, not the depth of each.
+
+### 8.6 Additions to the checklist in §6
+
+0. **Read the sitemap index first.** It is the census. Custom post types hiding there
+   are usually the most structured data on the site.
+1. After any bulk conversion, run the shape check **per type**, not overall.
+2. Strip lines repeated across >15% of same-type items before anyone reads anything.
+3. Extract every outbound link with its anchor text. Mine `pdfs.tsv` for primary
+   documents **before** searching the web.
+4. If the corpus has usable metadata, **triage it yourself from an index.** Do not
+   spawn triage agents.
+5. Parse structured directories to TSV. They need no triage and often answer the
+   question that was blocking a whole cluster.
+6. Give deep-dive agents local paths and forbid re-crawling. Cap external fetches.
+7. Add `[FIRST-PARTY]` to the claim grades and the "numbers that move" instruction.
+8. Copy the dossiers to `.claude/dossiers/` before the session ends.
+
+### 8.7 What this run could not reach
+
+Recorded so the next session does not spend tokens rediscovering it: the California
+Board of Forestry prescribed-herbivory white paper (HTTP 403 on every attempt, and
+**do not** work around it by spoofing a user agent); the chaptered text of California
+SB 707 (403 from the legislature, two trackers, the regulator and a legal database);
+*Agronomy* 12(5):1210 on wool pellets (403); and the RFMI ecosystem maps, which are
+behind a password on Fibershed's own site.
