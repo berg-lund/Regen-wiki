@@ -25,6 +25,10 @@ Broad frameworks and worldviews. The "why".
 - [[Indigenous forest gardens]] — diversity still measurable 150 years after the gardeners were removed; the most durable result in this wiki
 - [[Food forest]] — the modern design practice, kept deliberately separate from the above
 - [[Woody plant encroachment]] — trees spreading into grassland, fought since the 1940s, and why clearing buys under seven years
+- **[[Phytoremediation]]** — cleaning land with plants: the hub page, and the distinction nobody draws between the techniques that remove the contaminant and the ones that remove nothing
+- [[Phytoremediation field record]] — of 79 US field-scale projects, 31 reported any change in contaminant concentration, and EPA could not describe what was achieved for any contaminant class
+- [[Phytoextraction timescales]] — the mass balance nobody puts in one place: decades for moderate cadmium, centuries for zinc and lead, millennia for the fibre crops
+- **[[Contaminated biomass as material]]** — the page for a specifier: where the metals go when you burn or char the harvest, and the EU's open question of whether that harvest is biomass or waste
 
 ### Practices
 Specific, describable techniques. The "how".
@@ -40,6 +44,8 @@ Specific, describable techniques. The "how".
 - [[Conservation grazing]] — cattle run to save a butterfly, where the mechanism is nitrogen pollution and the butterfly is still disappearing
 - [[Targeted grazing for fuel reduction]] — sheep and goats eating what a wildfire would burn; a funding statute, almost no measurement, and a wool clip sold at fifteen cents a pound
 - **[[Textile composting]]** — the cloth demonstrably disappears; nobody has measured whether the soil gained anything
+- [[Agromining]] — farming nickel from serpentine ground; the only route in phytoremediation where the yield is a metal, and thirty years have produced about thirteen kilograms
+- **[[Short-rotation willow coppice]]** — Swedish *Salix* on sewage water and landfill leachate; the one phytoremediation-adjacent crop at real agricultural scale, down 59% since 1996
 - **[[Reed harvesting]]** — cutting *Phragmites* off a eutrophic Baltic shore; the harvest that removes the most nutrients and the harvest that yields a building material are six months apart
 
 ### Materials
@@ -56,6 +62,7 @@ What actually comes out, and whether you can specify it in a project.
 - [[Biochar clay plaster]] — a render that is half charcoal, stores carbon in the wall, washes off again, and fails in a damp cellar
 - **[[Peat]]** — dead Sphagnum, millennia to accumulate, oxidised within years of use; the clearest anti-case in this wiki, with the most interesting argument attached
 - [[Mesquite hardwood]] — a dense desert hardwood in short crooked pieces, bulldozed across millions of acres, where the trees worth clearing and the trees worth milling are not the same trees
+- **[[Hemp from contaminated land]]** — the metal goes to the leaves and flowers and spares the stem, which makes the fibre the clean fraction; in thirty years nobody has made and sold anything from it
 - **[[Reed - Phragmites]]** — thatch, panels and boards from winter-cut common reed; the nutrient-removal case that sells it belongs to the summer cut, which cannot be built with
 - [[Reed - Arundo donax]] — the other plant called "reed": the Egyptian and Mediterranean building species, recorded in enough detail to build from and with nothing measured
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
@@ -83,6 +90,11 @@ Built and proposed work.
 - [[Ecuadorian cacao (Ethos ROV 2.0)]] — where the verification method behind the rubber was built, and what it still doesn't publish
 - [[Stockholm Biochar Project]] — garden waste to biochar to street-tree planting beds; the planting beds work, and the famous pyrolysis plant quietly closed
 - [[Swedish municipal biochar plants]] — six municipal waste companies, one closure, two cancellations, and the only honest account of why
+- [[GREENLAND]] — the EU project that wrote Europe's gentle-remediation guidance, recorded that its own flagship case would take a century, and whose website now redirects to a lifestyle blog
+- **[[Freiberg SRC phytoextraction]]** — two hectares of willow and poplar on Saxon cadmium; 119 to 305 years by its own arithmetic, and a first harvest that lost €3,118
+- [[LIFE-AGROMINE]] — €2.66 million and five years to produce about thirteen kilograms of nickel
+- [[Enköping willow irrigation]] — 75 hectares of willow on a town's sewage reject water, and no document after 2012 saying whether it still runs
+- [[Metaleurop agricultural zone]] — 730 hectares of poisoned French farmland, a 2-hectare demonstrator, and the lead researcher saying in the press that the goal is no longer decontamination
 - [[Redbird Reef]] — 714 New York subway cars on the Delaware seabed; the success story, with its caveats restored
 - [[Osborne Reef]] — up to two million tyres off Fort Lauderdale, under removal since 2007; what a good idea costs when the fasteners fail
 - [[Louisiana Christmas tree marsh cribs]] — thirty years of kerbside trees dropped into eroding marsh, and not one published measurement
@@ -144,6 +156,8 @@ Outcome-based is the standard this wiki cares about. Three things have been adde
 The third is the most interesting and the easiest to misjudge. That group publishes findings that hurt its funders, states its funding openly, and reports modest success rates — yet no one outside the relationship has ever checked its central claim. **Honesty inside the loop is not independence of the loop.**
 
 The fourth is the closest thing in this wiki to real external certification, and it still has a twist. Lübeck was the first German forest certified by Naturland (1997) and among the first by FSC (1998) — but both standards were *written from Lübeck's own concept*. The auditor is independent; the rulebook it audits against started life as the audited party's. Better than self-certification, and still not an outside body setting the bar.
+
+**Sometimes there is no scheme at all, and that is worth saying out loud.** Added 2026-11-27, from the phytoremediation cluster. Every other topic in this wiki has *something* — a mark, a standard, a protocol to criticise. [[Phytoremediation]] has none: no certificate, no credit, no threshold for an outcome, anywhere. Sites are judged against regulatory soil or water limits, and the measuring is done by the project team, the responsible party's consultants, or the researchers whose grant depends on the answer. **No independent re-measurement of any phytoremediation site was found.** A field with forty years of literature and no verification infrastructure is a different problem from a field with bad verification, and the questions below do not catch it — so ask a prior one: *is there a scheme here at all?*
 
 **Measuring is not detecting.** A scheme can send people back to the land with a soil probe and still be incapable of detecting the change it certifies. Detecting a real soil-carbon change can take 11 to 71 years; single-field estimates routinely show gains and losses that are not there; and in one long-term trial, sampling to the 30 cm depth that credit protocols require **reversed the sign** of the result. See [[Soil carbon verification]].
 

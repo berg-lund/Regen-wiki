@@ -43,7 +43,10 @@ Its decline is the conservation problem. UK coppiced woodland fell from about 23
 | Willow (osier/withy) | 1–2 m rods, annual cut | Basketry, screens, living willow structures, hedging |
 | Charcoal | Retort/ring-kiln lump | Fuel, biochar, metallurgy |
 | Roundwood poles | 80–200 mm dia., in the round | [[Roundwood construction]], rafters, trusses |
-| SRC willow/poplar chip | 2–5 yr stems, chipped | Biomass fuel, board feedstock |
+| SRC willow/poplar chip | 2–5 yr stems, chipped | Biomass fuel; board feedstock *(see correction)* |
+
+> [!warning] Correction, 2026-11-27 — "board feedstock" is unsupported
+> This row previously read "Biomass fuel, board feedstock" without qualification. A full sweep of the Swedish short-rotation coppice sector — 6,664 ha in 2025, the largest such crop in Europe — found **no willow board, fibre, chemical or biochar product at all**. The only output is chips for district heating. The claim may hold elsewhere, but no source for it was located and it should not be relied on until one is. See [[Short-rotation willow coppice]].
 
 ## Processing chain
 

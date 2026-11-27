@@ -11,6 +11,13 @@ rather than a transcript corpus, **read §8 before §2.**
 If someone handed you a short list of sources rather than a corpus, none of §2
 applies: **read §9 and skip the rest.**
 
+**Extended again on 2026-11-27 (§10) after a wide open-web run with two supplied
+sources and five parallel agents.** The missing case: no corpus, but a question too
+broad for one reader. **If the request is wide and the sources are few, read §10** —
+it clusters the question rather than the corpus, and it carries the one rule this
+file had not previously stated: *re-fetch the numbers the pages will be built on
+yourself, before writing.*
+
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
 This is a working note for future sessions, not a style guide. For how pages should
@@ -196,7 +203,16 @@ they confirmed.** That asymmetry is the method working, not failing.
 ## 6. Reusable checklist
 
 0. **First, is this a corpus at all?** A handful of supplied sources is not, and none
-   of the steps below apply to one. Go to **§9**.
+   of the steps below apply to one. Then ask how *wide* the question is.
+   - Narrow question, two to five sources → **§9**. No subagents.
+   - **Wide question, few or no sources → §10.** Cluster the question by where in the
+     chain it bites, fan out one agent per cluster with `prompts/OPENWEB.md`, and
+     re-fetch the two or three load-bearing numbers yourself before writing.
+   - A website → **§8**. A transcript back-catalogue → **§2**.
+0a. **Note which open questions are single-email questions** — is this project still
+   running, did that trial ever publish — and say in the PR that nobody sent them.
+   This method has no step for asking a human being, and some answers have no other
+   source. (Added 2026-11-27 from §10.5.)
 1. Find the bulk endpoint. Harvest everything to disk. **Zero model tokens.**
 2. Convert to text with a script. Emit a cheap triage view, a full view, and a
    citation index. Run a shape check on the output.
@@ -528,3 +544,152 @@ is cheaper than giving up and better than citing an abstract.
    settling for an abstract. Never spoof a user agent.
 7. Record the plan-limit percentage before and after, so the next small run has a
    cost figure that means something.
+
+---
+
+## 10. Fourth run: two supplied sources and an open-web fan-out (phytoremediation, 2026-11-27)
+
+**Corpus:** none. The request supplied one PDF (the GREENLAND best-practice guidance,
+18 pages) and one URL (an FAO chapter on Swedish willow), and asked for a *wide*
+search on phytoremediation with a useful yield. **Result:** 12 new pages, 4
+corrections to existing pages, 5 dossiers, 1 new agent contract, and two premises in
+the brief disproved.
+
+This run sits between §8 (a corpus) and §9 (a handful of sources). There was nothing
+to harvest and nothing to triage, but the question was far too broad for one
+orchestrator to read. **The shape that worked: no Phase 0, no Phase 1, straight to a
+five-way Phase 3 fan-out over the open web, with the orchestrator doing Phase 2 —
+the clustering — from two sources alone, before any evidence existed.**
+
+### 10.1 Cluster the question, not the corpus
+
+§2 Phase 2 clusters by *target page* after triage tells you what the corpus holds.
+Here there was no corpus, so the clustering had to come from the request itself.
+The five clusters were:
+
+| Cluster | Why it was a cluster |
+| --- | --- |
+| Agromining | the only place the yield is a metal |
+| Swedish willow | the user named it; the only place the yield is at scale |
+| Fibre crops | the only place the yield could be a material |
+| Biomass end-of-life | the question every other cluster ends on |
+| The evidence base | what the field actually is, so the other four have a spine |
+
+That division held: **no two dossiers duplicated a source, and all five converged on
+the same finding** — that nothing is sold anywhere — from different directions. That
+is much stronger evidence than one agent asserting it five times.
+
+The failure mode to avoid is clustering by *topic* — "hemp", "nickel", "willow" —
+which produces overlapping searches. Cluster by **where in the chain the question
+bites**: who grows it, who cuts it, who buys it, who permits it.
+
+### 10.2 `prompts/OPENWEB.md` — the third agent contract
+
+`DEEPDIVE.md` assumes a transcript; `SWEEP.md` assumes a harvested website. Neither
+fits "go and find out". `OPENWEB.md` is `DEEPDIVE.md` adapted, and the additions are
+what made the dossiers usable:
+
+- **Four standing questions per case** — was anything harvested, at what scale and
+  over what period; where did the harvest go; could a designer specify it today; is
+  the site still running, *with a date*. These became §3 of every dossier and are the
+  reason the five can be read side by side.
+- **"Mine bibliographies before the open web"**, carried from §9.2. It paid again:
+  the best German field data came out of a Saxon state publication cited in the
+  GREENLAND appendix, not from any search.
+- **"Multiply out every published table"**, carried from §9.4. It fired four times in
+  one run — see §10.4.
+- **A `## 10. Could not reach` section, mandatory.** §8.7 made this a habit; making it
+  a numbered heading in the contract made the agents fill it honestly. Between them
+  they named about forty closed sources, which is how the orchestrator knows which
+  claims are second-hand.
+
+### 10.3 Costs
+
+| Phase | Model | Tokens |
+| --- | --- | --- |
+| PDF to disk, `pdftotext`, page map | none (shell) | **0** |
+| Reading the supplied PDF; one fetch of the FAO chapter | Opus + one web-fetch agent | 18,257 (the fetch) |
+| **Five parallel deep dives** | Sonnet | **1,382,565** |
+| Verifying the two load-bearing numbers myself | Opus (shell, one download) | ~0 |
+| Reading 5 dossiers (37,173 words), writing 12 pages | Opus (orchestrator) | — |
+| **Session context at the end of the writing turn** | | **361,728** |
+| **Plan limit, 5-hour window** | | **6% → 68%** |
+| **Plan limit, weekly** | | **8% → 18%** |
+
+Per-agent consumption: 203k, 236k, 258k, 276k, 409k. The spread is informative. The
+most expensive agent (biomass end-of-life, 160 tool calls) produced the decisive
+arithmetic; the cheapest (agromining, 72 calls) produced the single strongest
+finding. **Tool-call count did not predict value.**
+
+Against §8's 1.85M and §2's 2.9M this is comparable, for a question with no corpus at
+all. §9's claim that "small runs are cheap" does not extend to small *source lists*:
+**a wide question costs what a wide question costs, and the supplied sources only
+change where you start.**
+
+### 10.4 What produced the value
+
+- **Five agents converging on one negative.** Every cluster was asked independently
+  whether anyone sells anything made this way. All five came back no. One agent
+  reporting that would be weak; five reaching it from nickel, willow, hemp, biochar
+  and the field record is the finding of the run.
+- **Verifying the two load-bearing numbers in the orchestrator.** The EBC cadmium
+  limit (1.5 g/t) and the Swedish area series were re-fetched and re-queried directly
+  before writing — the EBC PDF read with `pdftotext`, the Jordbruksverket series
+  pulled from the PxWeb API by hand. **Both checked out.** It cost two shell commands,
+  and it means the two numbers the pages are built on are not agent-reported. Make it
+  a rule: *whatever the pages' headline arithmetic rests on, fetch it yourself.*
+- **Multiplying out published tables, four times.** The FAO chapter's nitrogen figure
+  (200,000 m³ at 800 mg N/L is 160 t, not the stated 11 t) and its Heby irrigation
+  rate (6,000 mm, not the stated 4,000–4,500) both fail. The EBC limit against
+  phytoextraction wood fails by 11–99×. The Freiberg site's own 119/306-year figures
+  *pass* — worth recording too. **Saying which tables survive is as useful as catching
+  the ones that don't.**
+- **Agents correcting the brief.** The brief asserted a flax project at Metaleurop, a
+  Bordeaux location for a GREENLAND case study, and Harper Adams as a MISCOMAR
+  partner. All three were wrong; all three came back marked wrong. §9.2 said to say so
+  in writing when the supplied sources do not carry the claim. This run adds the
+  mirror: **write the contract so agents can contradict the brief, and they will.**
+  The `[UNSUPPORTED]` grade and the "say so explicitly" instruction are what did it.
+- **Chasing the date, not the claim.** "Is it still running?" as a standing question
+  turned a 2004 FAO chapter into a 2026 answer: Swedish energy-forest area 16,236 ha
+  (1996) → 6,664 (2025), and `greenland-project.eu` now redirecting to an unrelated
+  lifestyle blog. **A dead project website is a finding; record the redirect target.**
+- **One agent solved a problem the orchestrator had given up on.** Pages 9–14 of the
+  supplied PDF are images, and this machine has `pdftotext` but no `pdftoppm`. The
+  orchestrator noted the gap and moved on; the biomass agent extracted the embedded
+  JPEGs and read them, which is where the three GREENLAND case studies came from.
+  **Put a blocked task in an agent's brief rather than dropping it.**
+
+### 10.5 What this run could not reach
+
+**HTTP 403, bot-gates or paywalls, not worked around:** MDPI (repeatedly); HAL and
+hal.inrae.fr (Anubis); ResearchGate; ScienceDirect; Springer cookie handshakes;
+core.ac.uk; `itrcweb.org` and DTIC; Cundy *et al.* 2016 full text at both Southampton
+and Hasselt; Ernst 2005; Delplanque 2013; the LIFE-AGROMINE final report.
+
+Four consequences sit on the pages at the point of use: the phytomanagement refocus
+is cited from an abstract; the "48 full-scale sites (ITRC, 2007)" figure is recorded
+as **untraced and not to be repeated**; one lab result contradicting the rest on where
+cadmium goes during pyrolysis is unresolved; and the Enköping scheme's 2026 status is
+**unconfirmed**.
+
+That last one names a gap in this whole method. **There is no step for asking a human
+being.** Three open questions in this run — whether Enköping still irrigates willow,
+whether Högbytorp's leachate field survived, and whether Taranto ever published a
+measurement — are single-email questions that no amount of searching will answer.
+§6 now says so.
+
+### 10.6 Additions to the checklist in §6
+
+0. **A broad question with two supplied sources is not §9.** If the request is wide,
+   go to §10: cluster the *question* and fan out, even with no corpus.
+1. Cluster by where in the chain the question bites, not by topic.
+2. Use `prompts/OPENWEB.md`. Keep the four standing questions; they are what make
+   parallel dossiers comparable.
+3. **Re-fetch the two or three numbers the pages will be built on, yourself, before
+   writing.** Agent-reported arithmetic is fine for a dossier and not for a headline.
+4. Ask every cluster the same negative question. Convergence from five directions is
+   the strongest evidence a run of this shape can produce.
+5. Put the blocked task in a brief rather than dropping it.
+6. **Write down which single emails would close the open questions**, and say in the
+   PR that nobody sent them.
