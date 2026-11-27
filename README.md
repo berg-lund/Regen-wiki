@@ -29,6 +29,8 @@ Broad frameworks and worldviews. The "why".
 - [[Phytoremediation field record]] — of 79 US field-scale projects, 31 reported any change in contaminant concentration, and EPA could not describe what was achieved for any contaminant class
 - [[Phytoextraction timescales]] — the mass balance nobody puts in one place: decades for moderate cadmium, centuries for zinc and lead, millennia for the fibre crops
 - **[[Contaminated biomass as material]]** — the page for a specifier: where the metals go when you burn or char the harvest, and the EU's open question of whether that harvest is biomass or waste
+- **[[Harmonized Results Management Framework]]** — the Great Green Wall's indicator set: a reporting system with the furniture of a verification scheme, whose headline land indicator is defined as one quantity, collected as another and labelled as a third
+- [[Sahel regreening attribution]] — rainfall or farmers? Twenty years of argument, and the clearest case here of a measured trend that cannot carry the claim made from it
 
 ### Practices
 Specific, describable techniques. The "how".
@@ -47,6 +49,7 @@ Specific, describable techniques. The "how".
 - [[Agromining]] — farming nickel from serpentine ground; the only route in phytoremediation where the yield is a metal, and thirty years have produced about thirteen kilograms
 - **[[Short-rotation willow coppice]]** — Swedish *Salix* on sewage water and landfill leachate; the one phytoremediation-adjacent crop at real agricultural scale, down 59% since 1996
 - **[[Reed harvesting]]** — cutting *Phragmites* off a eutrophic Baltic shore; the harvest that removes the most nutrients and the harvest that yields a building material are six months apart
+- **[[Farmer-managed natural regeneration]]** — Sahelian farmers pruning the stumps already in their fields into trees; the cheapest practice in this wiki, and the one whose headline numbers least survive being followed to their sources
 
 ### Materials
 What actually comes out, and whether you can specify it in a project.
@@ -65,6 +68,7 @@ What actually comes out, and whether you can specify it in a project.
 - **[[Hemp from contaminated land]]** — the metal goes to the leaves and flowers and spares the stem, which makes the fibre the clean fraction; in thirty years nobody has made and sold anything from it
 - **[[Reed - Phragmites]]** — thatch, panels and boards from winter-cut common reed; the nutrient-removal case that sells it belongs to the summer cut, which cannot be built with
 - [[Reed - Arundo donax]] — the other plant called "reed": the Egyptian and Mediterranean building species, recorded in enough detail to build from and with nothing measured
+- [[Typha]] — the invasive cattail of the Senegal River as board, block and thatch; the only Sahelian restoration material with a measured property and a named maker, and still nothing you can buy
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
@@ -82,6 +86,7 @@ Companies, cooperatives and institutions doing this now.
 - [[Cultural Fire Management Council]] — Yurok-led; holds the permits, plans and liability so families can legally burn their own land
 - [[Borderlands Restoration Network]] — Arizona dryland restoration at $3.2M a year, publishing outputs and no outcomes
 - [[Saguaro Juniper]] — a forty-year covenant community whose ecological record is three unpublished transects and photographs that predate its arrival
+- **[[Pan-African Agency for the Great Green Wall]]** — four technical staff and USD 6.8 million in nine years, holding the books on a USD 33 billion programme, and an audit requested in 2018 that nobody can show was ever done
 
 ### Projects
 Built and proposed work.
@@ -102,6 +107,7 @@ Built and proposed work.
 - [[Sea Garden Restoration Project]] — Parks Canada and two Nations bringing sea gardens back into cultivation, and an argument about whether half a beach should be left as a control
 - [[Galiano Conservancy DL 63 restoration]] — the forestry cluster's only measured site, where a decade of monitoring found differences "relatively small and in most cases not statistically significant"
 - [[BalticReed]] — three years of Interreg work to make Baltic reed pay for its own harvest; thirteen product chains, ten named barriers, and economics published as "fictional and only for illustration"
+- **[[Great Green Wall]]** — 8,000 km and nineteen years; its own documents have put the achievement at 4 million hectares, 17.8 million, "nearly 20 million", no figure at all, and 1.66 million, in that order
 
 ### People
 Recorded only where someone's work recurs across these topics *and* naming them explains something the topic pages cannot. See `Templates/Person.md` for the test.
@@ -138,9 +144,10 @@ Several pages here turn on the same distinction, and it is the most useful thing
 | **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
 | **Threshold-based** | That the physical product meets measured limits — composition, not consequence | [[European Biochar Certificate]]; [[Durable carbon removal]] credits |
 | **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]]; [[Climate Beneficial cotton]] |
+| **Report-based** | That a number was submitted under an agreed definition, and that the funders accepted the aggregate | [[Harmonized Results Management Framework]] — the [[Great Green Wall]]'s indicator set and dashboard |
 | **Outcome-based** | That someone went back and measured the land | [[Savory Institute]] EOV; [[Ethos ROV]] — in principle |
 
-Outcome-based is the standard this wiki cares about. Three things have been added to this section since it was written, all forced by evidence rather than chosen.
+Outcome-based is the standard this wiki cares about. Four things have been added to this section since it was written, all forced by evidence rather than chosen.
 
 **One mark can occupy two rows.** Climate Beneficial™ Verified appears twice in the table above, and that is not an error. Its 2025 standard requires annual soil sampling on cropland and states that on rangeland sampling is "recommended but not required" — so its cotton is measured-and-modelled while its wool is plan-based, under one logo, on one website, in the same brand's garment. Read a scheme's standard, not its name. See [[Climate Beneficial Agriculture]].
 
@@ -158,6 +165,8 @@ The third is the most interesting and the easiest to misjudge. That group publis
 The fourth is the closest thing in this wiki to real external certification, and it still has a twist. Lübeck was the first German forest certified by Naturland (1997) and among the first by FSC (1998) — but both standards were *written from Lübeck's own concept*. The auditor is independent; the rulebook it audits against started life as the audited party's. Better than self-certification, and still not an outside body setting the bar.
 
 **Sometimes there is no scheme at all, and that is worth saying out loud.** Added 2026-11-27, from the phytoremediation cluster. Every other topic in this wiki has *something* — a mark, a standard, a protocol to criticise. [[Phytoremediation]] has none: no certificate, no credit, no threshold for an outcome, anywhere. Sites are judged against regulatory soil or water limits, and the measuring is done by the project team, the responsible party's consultants, or the researchers whose grant depends on the answer. **No independent re-measurement of any phytoremediation site was found.** A field with forty years of literature and no verification infrastructure is a different problem from a field with bad verification, and the questions below do not catch it — so ask a prior one: *is there a scheme here at all?*
+
+**Apparatus is not verification, and the sixth row is what that looks like.** Added 2026-11-27, from the Great Green Wall. The opposite error to the one above: a programme with no certificate and no credit, but with a published indicator set, agreed definitions, a public dashboard, partner sign-off and the word *validated* on the cover of its central document. None of the five original rows fitted, because all five describe someone checking something. Here nobody does. Projects report to governments, governments report to the agency, the donors funding the work sign off on the aggregate, and the dashboard acquires authority from being a dashboard. **"Validated" means the definitions were agreed and the funders accepted the totals.** The failure differs from first-party certification in a way worth holding onto: a first-party scheme at least has one body you can name and hold responsible, whereas a report-based system distributes the reporting across everyone with an interest in the answer and leaves no one accountable for it. The UNCCD's own 2023 reviewer named the missing piece in two words — "standardised and verified". See [[Harmonized Results Management Framework]].
 
 **Measuring is not detecting.** A scheme can send people back to the land with a soil probe and still be incapable of detecting the change it certifies. Detecting a real soil-carbon change can take 11 to 71 years; single-field estimates routinely show gains and losses that are not there; and in one long-term trial, sampling to the 30 cm depth that credit protocols require **reversed the sign** of the result. See [[Soil carbon verification]].
 
