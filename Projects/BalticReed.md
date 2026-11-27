@@ -9,7 +9,7 @@ started: 2023-05
 completed: 2026-04
 actors: ["EU Interreg Central Baltic Programme", "John Nurminen Foundation", "municipalities and county boards", "Accenture (value-chain analysis)"]
 materials: ["Reed (*Phragmites australis*)"]
-related: ["[[Reed]]", "[[Reed harvesting]]", "[[Peat]]", "[[Havskoloni Helsingborg]]", "[[Extractive aquaculture]]"]
+related: ["[[Reed - Phragmites]]", "[[Reed harvesting]]", "[[Peat]]", "[[Havskoloni Helsingborg]]", "[[Extractive aquaculture]]"]
 updated: 2026-11-18
 ---
 
@@ -32,7 +32,7 @@ Five reports came out of it:
 | Monitoring of coastal bays following reed harvesting | — |
 | *Riktlinjer för planering av vasslogistik* (Swedish, Finnish) | Logistics planning |
 
-The first two are the substantial ones and are the basis of [[Reed harvesting]] and much of [[Reed]].
+The first two are the substantial ones and are the basis of [[Reed harvesting]] and much of [[Reed - Phragmites|Reed]].
 
 ## Regenerative mechanism
 
@@ -96,7 +96,7 @@ The last two are the ones this wiki keeps running into from other directions. A 
 - **It is honest about the thing that matters most to a specifier.** Roofs and building material are assessed as a niche or high-end product constrained by the supply of skilled installers, not as a volume opportunity. That is correct, and most advocacy for bio-based materials does not say it.
 
 ## Related
-- [[Reed]] — the material and its supply chain
+- [[Reed - Phragmites|Reed]] — the material and its supply chain
 - [[Reed harvesting]] — the practice, the nutrient evidence, and the summer/winter conflict
 - [[Peat]] — reed products are pitched directly at the 2.5 million m³ of horticultural peat used annually in Sweden and Finland
 - [[Havskoloni Helsingborg]] · [[Extractive aquaculture]] — nutrient removal by harvest, in the same sea

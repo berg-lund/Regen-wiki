@@ -63,7 +63,8 @@ What actually comes out, and whether you can specify it in a project.
 - **[[Peat]]** — dead Sphagnum, millennia to accumulate, oxidised within years of use; the clearest anti-case in this wiki, with the most interesting argument attached
 - [[Mesquite hardwood]] — a dense desert hardwood in short crooked pieces, bulldozed across millions of acres, where the trees worth clearing and the trees worth milling are not the same trees
 - **[[Hemp from contaminated land]]** — the metal goes to the leaves and flowers and spares the stem, which makes the fibre the clean fraction; in thirty years nobody has made and sold anything from it
-- **[[Reed]]** — thatch, panels and boards from winter-cut *Phragmites*; the nutrient-removal case that sells it belongs to the summer cut, which cannot be built with
+- **[[Reed - Phragmites]]** — thatch, panels and boards from winter-cut common reed; the nutrient-removal case that sells it belongs to the summer cut, which cannot be built with
+- [[Reed - Arundo donax]] — the other plant called "reed": the Egyptian and Mediterranean building species, recorded in enough detail to build from and with nothing measured
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
@@ -112,7 +113,7 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
+*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
 > It is the most-linked gap in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.

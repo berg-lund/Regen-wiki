@@ -6,7 +6,7 @@ tags: [practice, reed, phragmites, eutrophication, nutrient-removal, baltic, wet
 parent-concept: "[[Extractive aquaculture]]"
 region: Baltic coasts — Sweden, Finland, Åland; historically all of temperate Europe
 cycle-time: Annual. Winter cut (Nov–Mar, preferably on ice) or mid-to-late summer cut (Jul–Aug)
-related: ["[[Reed]]", "[[BalticReed]]", "[[Extractive aquaculture]]", "[[Havskoloni Helsingborg]]", "[[Conservation grazing]]", "[[Peat]]", "[[Coppicing]]"]
+related: ["[[Reed - Phragmites]]", "[[BalticReed]]", "[[Extractive aquaculture]]", "[[Havskoloni Helsingborg]]", "[[Conservation grazing]]", "[[Peat]]", "[[Coppicing]]"]
 updated: 2026-11-18
 ---
 
@@ -32,7 +32,7 @@ The whole practice turns on *when* you cut.
 
 **This table is the page.** Everything else is detail on how far apart those two columns really are.
 
-The winter cut is the traditional one, and the only one that produces a construction material. See [[Reed]].
+The winter cut is the traditional one, and the only one that produces a construction material. See [[Reed - Phragmites|Reed]].
 
 ## The nutrient claim, and what has actually been measured
 
@@ -100,7 +100,7 @@ The mechanism is plausible — much methane travels out of the sediment through 
 
 | Material | Harvest | Form | Used for |
 | --- | --- | --- | --- |
-| Thatching reed | Winter | Bundles 1.2–1.7 m, Ø20 cm, 4.5–6 kg; 750–1,000 bundles/ha | Roof thatch — see [[Reed]] |
+| Thatching reed | Winter | Bundles 1.2–1.7 m, Ø20 cm, 4.5–6 kg; 750–1,000 bundles/ha | Roof thatch — see [[Reed - Phragmites|Reed]] |
 | Construction reed | Winter | Long thick straight stems, wire-knitted panels | Insulation panels, plaster base, partition walls |
 | Mats, screens, fencing | Winter | Woven | Garden fencing, blinds, wall and floor covering |
 | Pellets, bedding, litter | Winter | Chopped or pressed | Animal bedding, compost and toilet litter, fuel |
@@ -128,7 +128,7 @@ The mechanism is plausible — much methane travels out of the sediment through 
 > In BalticReed's mapping, the normal arrangement is that **the cutter is paid for cutting** — compensation for the ecological and recreational benefit of the mowing — **and the reed is not used at all.** Any material use has to be built on top of a system whose economics already work without a product.
 
 ## Related
-- [[Reed]] — the material, and why it comes from the harvest that removes least
+- [[Reed - Phragmites|Reed]] — the material, and why it comes from the harvest that removes least
 - [[BalticReed]] — the project behind most of these figures
 - [[Extractive aquaculture]] · [[Havskoloni Helsingborg]] — the same idea applied to mussels, in the same sea
 - [[Conservation grazing]] — another practice where the management is the point and the material is the by-product

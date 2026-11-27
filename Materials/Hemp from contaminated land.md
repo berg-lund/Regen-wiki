@@ -56,7 +56,7 @@ That is a real tension, but it is a sorting problem, not a calendar problem. You
 Two neighbouring crops do have a calendar problem, and it runs the *opposite* way to reed:
 
 - **Miscanthus.** Cadmium was higher in the winter ("brown") harvest than the autumn one for every hybrid tested, and zinc in *M.* × *giganteus* was nearly twice as high in winter. The winter cut is the one used for combustion, bedding and construction. For reed, the winter cut is the clean one because nitrogen and phosphorus have withdrawn to the rhizome; for miscanthus, metals do not withdraw, and the drying stem concentrates them per kilogram.
-- **Arundo donax.** A study comparing October and February harvests at a polluted Brescia site found differential uptake. Only the October figures could be obtained; the paper is behind a 403. The comparison is directly relevant to the *Arundo* material pages and is listed as a lead not chased.
+- **Arundo donax.** A study comparing October and February harvests at a polluted Brescia site found differential uptake. Only the October figures could be obtained; the paper is behind a 403. The comparison is directly relevant to [[Reed - Arundo donax]] and is listed as a lead not chased.
 
 ## The famous stories, checked
 
@@ -110,7 +110,7 @@ No. There is no producer, no price, no standard and no decided legal status. Wha
 - [[Contaminated biomass as material]] — the legal and threshold gate
 - [[Phytoextraction timescales]] — why the cleaning case fails
 - [[Metaleurop agricultural zone]] · [[Phytoremediation]]
-- [[Reed harvesting]] — the harvest-timing problem this one does *not* have
+- [[Reed - Phragmites]] · [[Reed harvesting]] — the harvest-timing problem this one does *not* have
 - [[Hempcrete]] — still unwritten
 
 ## Sources
