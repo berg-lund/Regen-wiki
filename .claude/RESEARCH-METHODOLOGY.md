@@ -209,6 +209,12 @@ they confirmed.** That asymmetry is the method working, not failing.
    to disk, ≤20 lines back.
 7. Verify every flagged source yourself.
 8. Write the pages yourself. One cluster at a time.
+8a. **A warning box telling the reader which paragraphs apply to which thing is a
+   split signal, not a fix.** If a page needs to say "figures below are X unless
+   marked", it is two pages. Splitting also makes a thin evidence base legible:
+   beside a deep one under shared headings, it reads as a caveat rather than as a
+   stub. (Found on the reed cluster, split 2026-11-27 — see
+   `.claude/dossiers/reed.md` §2.)
 9. `git fetch`; reconcile with the base branch.
 10. Check links, frontmatter and conflict markers with a script before committing.
 

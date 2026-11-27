@@ -34,7 +34,7 @@ A paired study of nine permaculture farms and adjacent conventional fields in Ge
 | Coppice wood | Zone 4 rotation; poles, laths, charcoal, basketry | [[Coppicing]] |
 | Bamboo | Fast-cycling structural culm crop in warm-temperate zones | [[Bamboo]] |
 | Bast fibre | Hemp, flax, nettle — textiles and bio-composites | [[Hempcrete]] |
-| Reed & straw | Thatch, insulation batts, light-earth infill | [[Reed]] · [[Thatch]] |
+| Reed & straw | Thatch, insulation batts, light-earth infill | [[Reed - Phragmites|Reed]] · [[Thatch]] |
 | Earth & clay | Won on site during earthworks, swales, ponds | [[Cob]] |
 
 ## Relevance to architecture & industrial design
