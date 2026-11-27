@@ -68,6 +68,33 @@ Searched across the Indicator Definition Guide, the HRMF guidance note and its e
 
 The guidance note is explicit about the design constraint: "this approach requires **no additional reporting burden from donors**". And because context differs, "each GGW country has committed to reporting on a **select number** of sub-pillar indicators". The framework is built around what partners were already willing to supply.
 
+## What the framework produces in practice
+
+The Indicator Definition Guide is the design. The Observatory dashboard is what the design produces, and it was read directly on 27 November 2026.
+
+**The public charts show targets only.** Three charts head the Results page under the line "This section highlights the Targets and achieved results". Their bars sum to exactly 100 million hectares, 250 million tonnes and 10 million jobs — the 2030 targets, allocated between the eleven countries. There is no achieved series. They are static images uploaded in June 2024 with all text converted to vector outlines, so not one figure on the programme's results page is selectable or machine-readable.
+
+**The submissions are two clicks down, and nothing validates them.** Under "Achieved Results by Pillar", each pillar opens into per-country tables of base, target and actual value for all 43 sub-pillar indicators. What they contain is the clearest possible demonstration of what a framework with no verification step collects:
+
+| Country | Indicator as labelled | Base | Target | Actual |
+| --- | --- | --- | --- | --- |
+| Burkina Faso | 4.3.1 Proportion (**%**) of women-led initiatives supported | 0 | 0 | 107.298 |
+| Mali | 4.3.1 Proportion (**%**) of women-led initiatives supported | 0 | 95 | 3,108.01 |
+| Chad | 4.3.1 Proportion (**%**) of women-led initiatives supported | 0 | 0 | 13,692 |
+| Niger | 4.3.1 Proportion (**%**) of women-led initiatives supported | 0 | 0 | 60,581 |
+| Burkina Faso | 2.4.2 Number of communities benefitting from protected land | 0 | 0 | 13,569,619 |
+| Burkina Faso | 2.3.1 CO₂EQ sequestered through conservation, in "milllions of tonnes" | 0 | 0 | 73,000 |
+| Burkina Faso | 2.1.1 Area of restored forest land, hectares | 213,320 | 0 | 607.9069999999999 |
+
+One indicator, four countries, four different kinds of quantity in a field labelled per cent. A count of communities larger than half the national population. A figure that, in the unit printed beside it, is about twice annual global emissions. A base value twenty times the actual and a target of zero. And a number rendered to thirteen decimal places, because the value went from a spreadsheet to a web page without passing a human being.
+
+**The arithmetic the framework is supposed to support does not close.** Summing every land sub-indicator gives **483,222 hectares**, against the 1.66 million the UNCCD's August 2026 review publishes from the same platform — a factor of 3.4 between a core indicator and the sub-indicators that are supposed to roll up into it. Eight of the eleven member states have country panels at all; Ethiopia, Eritrea and Djibouti have none.
+
+**And the methodology page is unwritten.** `ggwobservatory.org/en/methodology/` carries 424 characters, in the future tense — "The methodology page will provide an overview" — under two empty headings.
+
+> [!note] Why this is the decisive evidence and not a cheap shot
+> None of it is hidden. It is the published dashboard of a programme with USD 19 billion pledged against it, and a single validation rule — *a percentage is between 0 and 100* — would have caught the worst of it. The absence of that rule is the absence of the whole verification layer, made visible. The framework is not failing to check well. It is not checking.
+
 ## Where this sits in the wiki's verification table
 
 None of the five existing rows fits.
@@ -111,6 +138,7 @@ That is honest, and it is the problem. The dashboard is a fundraising instrument
 3. GGW Accelerator, *HRMF Guidance Note — extended*. https://static1.squarespace.com/static/564a15a0e4b0773edf86e3b4/t/635fef1eebfd0f409543793e/1667231519400/EN+GGW+Accelerator+HRF+Guidance+Note.pdf — accessed 2026-11-27.
 4. GGW Accelerator, *GGW Observatory Brief*, May 2024. https://thegreatgreenwall.org/s/GGW-Observatory-Brief-May-2024-A4-EN.pdf — accessed 2026-11-27.
 5. thegreatgreenwall.org, "Harmonized Results Management Framework" and "The Great Green Wall Observatory". https://thegreatgreenwall.org/harmonised and https://thegreatgreenwall.org/ggwamp — accessed 2026-11-27.
+5a. **The GGW Observatory dashboard itself**, Results and Methodology pages, read in a browser on 2026-11-27. https://ggwobservatory.org/en/results-and-impact/ and https://ggwobservatory.org/en/methodology/. The per-country base/target/actual figures quoted above were read from the expanded pillar accordions; the three headline charts are the static files `target-chart-hectares.svg`, `target-chart-co2eq.svg` and `target-chart-jobs.svg`, uploaded June 2024. The platform is built by Development Gateway and supported by the Austrian Development Agency.
 6. UNCCD, *Five Years of the Great Green Wall Accelerator*, Bonn, 2026. https://www.unccd.int/sites/default/files/2026-08/GGWA_5_year_review.pdf — accessed 2026-11-27.
 7. Todd, D., *Independent Review of the Great Green Wall Accelerator*, UNCCD Evaluation Office, February 2023. https://www.unccd.int/sites/default/files/2024-05/GGWA%20review%20final%20report%20formatted.pdf — accessed 2026-11-27.
 8. UNCCD and GIZ, *The Great Green Wall Implementation Status and Way Ahead to 2030*, September 2020. https://catalogue.unccd.int/1551_GGW_Report_ENG_Final_040920.pdf — accessed 2026-11-27.

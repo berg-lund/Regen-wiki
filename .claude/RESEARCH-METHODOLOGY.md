@@ -22,6 +22,9 @@ yourself, before writing.*
 PDF trail.** The small-corpus case: **under about a hundred pages, skip triage
 entirely**, harvest the site for its link index, and mine the linked PDFs instead —
 and audit each document against *itself*, not only against its later editions.
+**§11.10 is the one to read even if you read nothing else here:** the run's best
+evidence came from a dashboard that both the agent and the orchestrator had written
+off as unreachable because a plain fetch returned an empty page.
 
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
@@ -235,6 +238,9 @@ they confirmed.** That asymmetry is the method working, not failing.
 7a. **Make every document's own numbers sum, and convert every unit, before quoting
    it.** Drift between editions is the obvious audit; contradictions *inside* one
    report are the cheaper one and nobody else has looked. (Added 2026-11-27 from §11.)
+7b. **Open the dashboard.** If the subject publishes a live portal, read it in a
+   browser and pull its tables from the DOM, however empty a plain fetch came back.
+   On the GGW run this took fifteen minutes and beat 80,000 words of PDFs. (§11.10.)
 8. Write the pages yourself. One cluster at a time.
 8a. **A warning box telling the reader which paragraphs apply to which thing is a
    split signal, not a fix.** If a page needs to say "figures below are X unless
@@ -866,13 +872,15 @@ what it found. Two things made this one worth its cost:
 4. Have agents write their dossier first. A hand-back can fail; the file survives.
 5. Cost the run before the agents return.
 6. If the answer is "no material", check the verification section before closing.
+7. **If a dashboard, map or data portal is part of the subject, open it in a
+   browser and read its DOM.** An empty fetch means script-rendered, not
+   unreachable. See §11.10 — this was nearly the run's biggest miss.
 
 ### 11.8 What this run could not reach
 
-- **The GGW Observatory dashboard** (ggwobservatory.org) is script-rendered and came
-  back empty to a plain fetch. Everything current therefore comes from the August
-  2026 PDF. A browser run would settle the live figures and is the highest-value
-  unchased lead.
+- ~~**The GGW Observatory dashboard** (ggwobservatory.org) is script-rendered and came
+  back empty to a plain fetch.~~ **Reached, same day, in a browser — see §11.10.**
+  It produced the strongest evidence in the run, and it had been written off.
 - **No OCR on this machine**, so Table 12 of the 2020 report — per-country
   income-generating revenue, the only breakdown of the USD 90M — stays unread.
 - World Bank IEG pages, The New Humanitarian and several publishers returned 403.
@@ -896,3 +904,54 @@ what it found. Two things made this one worth its cost:
 - To the PAGGW: *was the institutional audit requested in 2018 ever completed?*
 - To Elementerre, Senegal: *how many square metres of Typha board have you made, and
   what does it cost?*
+
+### 11.10 Script-rendered is not unreachable, and it cost fifteen minutes
+
+**The single biggest mistake of this run, caught only because the user asked.**
+
+Both the deep-dive agent and I recorded `ggwobservatory.org` as out of reach: a
+plain fetch returns an empty body, because the site is a WordPress front end that
+renders its content with JavaScript. It went into "could not reach" as the
+highest-value unchased lead, and the pages were written from the PDFs alone.
+
+The user then said to open it in the browser pane. Fifteen minutes later it had
+produced the strongest evidence in the cluster — stronger than anything in 80,000
+words of PDFs:
+
+- The dashboard's three headline charts are **static SVGs uploaded in June 2024**,
+  named `target-chart-*.svg`, with all text converted to vector outlines. They show
+  the 2030 targets split between countries and **contain no achieved data at all**,
+  under a heading that says "Targets and achieved results".
+- The "Core Indicator Targets by 2030" panel defines indicator 2 as "**Tonnes of
+  Co2EQ sequestered — 250M**", which turns §11.3's documentary inference about the
+  carbon unit into a quotation from the official dashboard.
+- Expanding the per-country accordions gives 392 base/target/actual rows, of which
+  **33 fail an obvious sanity test**. One indicator — "Proportion (%) of women-led
+  initiatives" — carries 107.298, 3,108.01, 13,692 and 60,581 in four different
+  countries.
+- Summing every land sub-indicator gives **483,222 ha**, against the 1.66 Mha the
+  August 2026 report publishes from the same platform.
+- The **Methodology page has never been written**: 424 characters in the future
+  tense under two empty headings.
+
+> **Rule.** "The fetch came back empty" means the page is script-rendered, not that
+> it is unreachable. **When a dashboard, map or data portal is itself the subject of
+> the question, open it in a browser.** Budget fifteen minutes; this run would have
+> published a weaker set of pages without it.
+
+Three technique notes worth keeping:
+
+1. **Read the DOM, not the screenshots.** One `javascript_exec` over
+   `document.querySelectorAll('tr')` pulled all 392 indicator rows in a single call.
+   Screenshotting the same content would have taken dozens of images and far more
+   tokens. Use screenshots only to *confirm* that what the DOM says is what a reader
+   sees — which is how the unrounded `607.9069999999999` was verified.
+2. **Check whether the charts are real.** Listing `document.querySelectorAll('img')`
+   took one call and revealed that the headline charts are static files whose
+   filenames say "target". A chart library would have exposed its data instead;
+   either way, ask what the chart *is* before reading numbers off it.
+3. **Attribute rows to their country by walking up the DOM**, not by document order.
+   A first pass using nearest-preceding-text left three rows unattributed and could
+   have mislabelled others; a second pass walking `parentElement.previousElementSibling`
+   gave clean attribution, and the two agreed. **Two independent extractions of the
+   same table is cheap insurance when the numbers are going on a page.**

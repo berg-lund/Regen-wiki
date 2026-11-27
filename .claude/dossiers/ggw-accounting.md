@@ -286,3 +286,175 @@ Table for the README (draft):
 20. Wade, T.I., Ndiaye, O., Mauclaire, M., Mbaye, B., Sagna, M., Guissé, A., Goffner, D., "Biodiversity field trials to inform reforestation and natural resource management strategies along the African Great Green Wall in Senegal", *New Forests* (2018), https://doi.org/10.1007/s11056-017-9623-3; abstract via https://stockholmresilience.org/publications/publications/2018-07-02-biodiversity-field-trials-to-inform-reforestation-and-natural-resource-management-strategies-along-the-african-great-green-wall-in-senegal.html. Accessed 2026-11-27.
 21. Bretton Woods Project, "The World Bank's investments in the Great Green Wall: a desert mirage?", March 2021. https://www.brettonwoodsproject.org/2021/03/the-world-banks-investments-in-the-great-green-wall-a-desert-mirage/. Accessed 2026-11-27. (Secondary account of IEG.)
 22. Goffner, D., Sinare, H., Gordon, L.J., "The Great Green Wall for the Sahara and the Sahel Initiative as an opportunity to enhance resilience in Sahelian landscapes and livelihoods", *Regional Environmental Change* 19: 1417-1428 (2019), https://doi.org/10.1007/s10113-019-01481-z. Citation from search result only; full text not opened.
+
+---
+
+## 12. ADDENDUM — the Observatory dashboard, read in a browser (orchestrator, 2026-11-27)
+
+§9 listed the live dashboard as the cluster's highest-value unchased lead and §10
+recorded it as unreachable: `ggwobservatory.org/en` is script-rendered and returns
+empty content to a plain fetch. It was then opened in a browser on the same day.
+Everything below is first-hand, read from the rendered page and its DOM. It does not
+contradict anything in this dossier; it supplies the part that was missing.
+
+### 12.1 The three headline charts contain no achievements
+
+`ggwobservatory.org/en/results-and-impact/` is headed "This section highlights the
+Targets and achieved results based on a country-specific GGW Harmonized Results
+Framework." Beneath it are three charts:
+
+- "Land Under Restoration in Millions of Hectares"
+- "CO2EQ Sequestred in Tonnes (Millions)" [sic]
+- "Job Creation in Millions"
+
+Each has one bar per country, grouped into Horn of Africa, Lake Chad Basin and
+Senegal River Basin. **They are target allocations, and nothing else.** The printed
+basin subtotals sum to exactly the 2030 targets:
+
+| Chart | Horn of Africa | Lake Chad Basin | Senegal River Basin | Total |
+| --- | --- | --- | --- | --- |
+| Hectares | 14.45 M | 60.18 M | 25.37 M | **100.00 M** |
+| CO2EQ (t) | 66.68 M | 163.55 M | 19.76 M | **250.00 M** |
+| Jobs | 1.97 M | 6.99 M | 1.03 M | **9.99 M** |
+
+The banners confirm it in words: "Lake Chad Basin — 60% of total target of Hectares
+under restoration"; "25% of total target"; "65% of total target Co2EQ"; "70% of
+total target on jobs". My arithmetic on the basin subtotals reproduces each
+percentage.
+
+The three images are static files uploaded in **June 2024**:
+`target-chart-hectares.svg`, `target-chart-co2eq.svg`, `target-chart-jobs.svg`.
+The filenames say "target". All text inside them is converted to vector paths
+(hectares: 481 `<path>`, 0 `<text>`, 0 `<tspan>`; co2eq 429/0/0; jobs 419/0/0), so
+no figure on the programme's results page is selectable, searchable or
+machine-readable. A "Download PNG" button sits beside each.
+
+Two labelling slips inside the charts: both the CO2EQ and Jobs charts say "in
+Millions" in the title while their y-axes are in units (tonnes to 120,000,000; jobs
+to 10,000,000).
+
+### 12.2 The "Core Indicator Targets by 2030" panel puts the unit substitution on the record
+
+Five tiles, read verbatim:
+
+| # | Label | Target |
+| --- | --- | --- |
+| 1 | Number of Hectares of land under restoration | 100M |
+| 2 | **Tonnes of Co2EQ sequestered** | **250M** |
+| 3 | Number of employment opportunities | 10M |
+| 4 | Quantity of renewable energy consumed annually in MwH | **20MwH** |
+| 5 | Number of beneficiaries | 50M |
+
+Indicator 2 settles §4.5: the dashboard states the 250 million target **in tonnes of
+CO2EQ**, not tonnes of carbon, as the official 2030 target. No caveat anywhere.
+
+Indicator 4 is new and is almost certainly an error in one direction or the other:
+a 2030 target of **20 MWh** against the 2026 report's **2,315 MWh achieved** would
+make the programme 116 times past target on clean energy. Do not publish either
+figure as meaningful; publish the contradiction if anything.
+
+Indicator 5 is also new: a 50M beneficiary target, against 46M reported achieved
+(92%). The "about a third" framing in the 2026 report covers land, jobs and carbon
+and silently omits the indicator the programme is nearest on.
+
+### 12.3 The real submissions are behind the pillar accordions, and nothing validates them
+
+"Achieved Results by Pillar" expands into per-country tables — Indicator / Base Value
+/ Target Value / Actual Value — for all 43 sub-pillar indicators. 184 tables, 576
+rows, 392 indicator rows with the four-column shape. This is the actual output of
+the HRMF, and it has clearly never been read by anyone.
+
+**The flagship: one indicator, four countries, four kinds of quantity.**
+
+| Country | 4.3.1 — Proportion (%) of women-led initiatives supported through GGW Projects | Base | Target | Actual |
+| --- | --- | --- | --- | --- |
+| Burkina Faso | | 0 | 0 | 107.298 |
+| Mali | | 0 | 95 | 3,108.01 |
+| Chad | | 0 | 0 | 13,692 |
+| Niger | | 0 | 0 | 60,581 |
+| Mauritania, Nigeria, Senegal, Sudan | | 0 | 0 | 0 |
+
+Mali's is the only one that looks like a percentage and it is 3,108 against a target
+of 95. Verified twice, once by DOM scrape and once by a country-attributed re-read.
+
+**Other rows served on the public dashboard:**
+
+| Country | Indicator as labelled | Base | Target | Actual |
+| --- | --- | --- | --- | --- |
+| Burkina Faso | 2.4.2 Number of Communities benefitting from protected land | 0 | 0 | 13,569,619 |
+| Burkina Faso | 2.3.1 CO2EQ sequestered through conservation, "in milllions of tonnes" [sic] | 0 | 0 | 73,000 |
+| Burkina Faso | 2.1.1 Area of restored forest land, hectares | 213,320 | 0 | **607.9069999999999** |
+| Senegal | 1.1.3 Integrated community agricultural farms supported | 0 | 0 | 575,581 |
+| (unattributed) | 1.1.3 Integrated community agricultural farms supported | 0 | 175 | 576,833 |
+| Nigeria | 1.2.1 "Cash for work" employment opportunities created | 0 | 30 | 251,995 |
+| Mali | 3.3.2 CO2EQ avoided through renewable energy, "in millions of tonnes" | 0 | 0 | 5,933,577 |
+| Nigeria | 3.1.1 Renewable energy produced through infrastructure | 120 | 2,200 | 50 |
+| Chad | 1.4.1 Persons benefitting from GGW Value Chains | 0 | 3,575,000 | 0 |
+
+Notes, mine: Burkina Faso's 13.57 million "communities" is over half the national
+population. Its 73,000 "millions of tonnes" of CO2EQ, read in the unit printed
+beside it, is 73 Gt — roughly twice annual global emissions. Its restored-forest row
+has a base twenty times its actual, a target of zero, and an unrounded
+floating-point value rendered to thirteen decimal places on screen (confirmed by
+screenshot, not only by scrape).
+
+**33 of 392 indicator rows fail an obvious sanity test** (actual more than 3× target
+where a target is set; actual above 10,000 where the target is 0; base above actual).
+That is 8.4%, and it is a floor, not a count of all errors.
+
+### 12.4 The land arithmetic does not close
+
+Summing every land sub-indicator (2.1.1 restored forest land, 2.1.2 restored
+farmland, 2.1.3 restored watersheds, 2.1.4 stabilised dunes) across all eleven
+countries:
+
+| Country | Sum of 2.1.x actual, ha |
+| --- | --- |
+| Burkina Faso | 207,903.0 |
+| Niger | 183,302.0 |
+| Mali | 40,087.8 |
+| Nigeria | 29,739.7 |
+| Chad | 13,798.9 |
+| Senegal | 8,390.6 |
+| Sudan, Mauritania | 0 |
+| Ethiopia, Eritrea, Djibouti | **no country panel exists** |
+| **Total** | **483,222.0** |
+
+Against the August 2026 report's **1,660,291 ha** from the same platform. The two
+numbers differ by a factor of 3.4 and no document reconciles them — the core
+indicator and the sub-pillar indicators that are supposed to roll up into it do not
+agree. 483,222 ha is **0.48%** of the 100 Mha target.
+
+Also worth recording: the per-country tracking covers **eight of the eleven member
+states**. Each of the eight has a panel under all five pillars; **Ethiopia, Eritrea
+and Djibouti have no panel at all**, and the strings "Ethiopia" and "Eritrea" do not
+appear anywhere in the page. Ethiopia is the country that supplied 12 of the 17.8 Mha
+in the 2020 report. Sudan and Mauritania have panels and report zero on every land
+indicator.
+
+### 12.5 The methodology page has never been written
+
+`ggwobservatory.org/en/methodology/` contains 424 characters of body text, in the
+future tense: "The methodology page will provide an overview of the structure and
+rationale behind the Great Green wall." Two headings follow — "Results Management
+Framework" and "Country Targets" — with no text under either, and three static SVG
+diagrams. There is no method, no baseline definition, no mapping protocol and no
+statement of how a hectare is counted.
+
+### 12.6 What this changes
+
+Nothing in §1–§11 is withdrawn. Three things are strengthened:
+
+1. **§4.5 (the carbon unit) is no longer an inference from documents.** The
+   dashboard states the target as "Tonnes of Co2EQ sequestered — 250M".
+2. **§6 (the verification analysis) gains its demonstration.** The proposed
+   "report-based" row argued that nobody checks. A percentage field containing
+   60,581, served publicly for at least two and a half years, is that argument
+   as evidence. One validation rule would have caught it.
+3. **The hectare drift gains a fifth value**, and it is the smallest: 483,222 ha,
+   from the platform the programme itself points to.
+
+**Method note for the next session:** the fetch tool returned this site as empty and
+it was written off. A browser read took about fifteen minutes and produced the
+strongest evidence in the cluster. *Script-rendered is not unreachable.* When a
+dashboard is the subject, open it.

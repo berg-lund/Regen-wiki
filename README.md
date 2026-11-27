@@ -107,7 +107,7 @@ Built and proposed work.
 - [[Sea Garden Restoration Project]] — Parks Canada and two Nations bringing sea gardens back into cultivation, and an argument about whether half a beach should be left as a control
 - [[Galiano Conservancy DL 63 restoration]] — the forestry cluster's only measured site, where a decade of monitoring found differences "relatively small and in most cases not statistically significant"
 - [[BalticReed]] — three years of Interreg work to make Baltic reed pay for its own harvest; thirteen product chains, ten named barriers, and economics published as "fictional and only for illustration"
-- **[[Great Green Wall]]** — 8,000 km and nineteen years; its own documents have put the achievement at 4 million hectares, 17.8 million, "nearly 20 million", no figure at all, and 1.66 million, in that order
+- **[[Great Green Wall]]** — 8,000 km and nineteen years; its own documents have put the achievement at 4 million hectares, 17.8 million, "nearly 20 million", no figure at all, and 1.66 million, in that order — while its public dashboard adds up to 483,222
 
 ### People
 Recorded only where someone's work recurs across these topics *and* naming them explains something the topic pages cannot. See `Templates/Person.md` for the test.

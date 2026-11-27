@@ -4,7 +4,7 @@ type: project
 status: draft
 tags: [project, restoration, sahel, drylands, agroforestry, verification, carbon, africa]
 location: Circum-Saharan fringe between the 100 mm and 400 mm isohyets; 11 core member states from Senegal to Djibouti
-project-status: Running since 2007; target year 2030; latest self-reported figure 1.66 million hectares "under restoration" as of 31 December 2025
+project-status: Running since 2007; target year 2030; latest self-reported figure 1.66 million hectares "under restoration" as of 31 December 2025, against 483,222 ha summed from the Observatory's own per-country indicator tables, read 2026-11-27
 started: 2007 (African Union); Pan-African Agency founded 2010; Accelerator launched 11 January 2021
 actors: ["[[Pan-African Agency for the Great Green Wall]]", "UNCCD", "African Union", "World Bank", "AFD", "AfDB", "Green Climate Fund"]
 materials: []
@@ -50,6 +50,7 @@ This is the heart of the page. Every row is the programme's own figure.
 | Jun 2022 | Accelerator Technical Brief N3 | "almost … 20 million hectares" | "**According to the 2022 progress report**" — the figures are the September 2020 ones, unchanged |
 | Jan 2025 | 5th Accelerator Technical Brief | **no programme-wide hectare figure at all** | only per-partner figures (IFAD 214,000 ha; WFP 300,000 ha) and "targeted restoration of over 9.5 million hectares" |
 | Aug 2026 | UNCCD, *Five Years of the GGW Accelerator* (data to 31 Dec 2025) | **1.66 million hectares under restoration** | compiled from fewer than 90 of the 389 projects in the Observatory |
+| Read live, 27 Nov 2026 | the GGW Observatory's own per-country indicator tables | **483,222 hectares** | the sum of every land-restoration sub-indicator (2.1.1–2.1.4) reported by all eleven countries — see below |
 
 The current website sits between editions: it says the initiative is "roughly 15% underway" on one page and "almost 18 million hectares of degraded lands restored and 350.000 jobs created" on another.
 
@@ -63,6 +64,39 @@ The report uses 17.8 Mha two incompatible ways. In §3.1 it says the 4 Mha "is c
 Only one reading balances: 4 + 1.8 + 12 = 17.8. So the §3.1 sentence should say "another 13.8 Mha", and the §3.3 sum silently drops its own 4 Mha. The error is invisible downstream because every later document quotes only the total — and then rounds it up to 20.
 
 The report's own pace figure depends on the same number: (100 − 17.8) ÷ 10 years = 8.22 Mha/year needed, against "1.9 Mha/year on average" currently. The 1.9 is not reproducible from anything the report states; 17.8 Mha over 2007–2019 is about 1.4 Mha/year.
+
+### What the dashboard actually shows
+
+Read directly, 27 November 2026, at `ggwobservatory.org/en/results-and-impact/`. This is the public face of the programme's monitoring, and it is worth describing precisely because no document does.
+
+**The three headline charts contain no achievements.** The page is headed "This section highlights the Targets and achieved results", and the charts beneath it are titled "Land Under Restoration in Millions of Hectares", "CO2EQ Sequestred in Tonnes (Millions)" and "Job Creation in Millions". Each shows one bar per country. Summed, they come to exactly **100 million hectares, 250 million tonnes and 10 million jobs** — the 2030 targets, split between the eleven countries. There is no achieved series at all. The files are static images uploaded in June 2024, named `target-chart-hectares.svg`, `target-chart-co2eq.svg` and `target-chart-jobs.svg`, with every number converted to vector outlines so that none of it is selectable, searchable or machine-readable.
+
+**The carbon unit is official here.** The page's "Core Indicator Targets by 2030" panel defines indicator 2 as "Tonnes of Co2EQ sequestered — 250M". The target was set in tonnes of carbon.
+
+**The reported data are real, and they are behind the accordions.** Under "Achieved Results by Pillar", each pillar opens into per-country tables of base value, target value and actual value against all 43 sub-pillar indicators. Adding every land-restoration sub-indicator — restored forest land, restored farmland, restored watersheds, stabilised dunes — gives **483,222 hectares**. That is 0.48% of the target, and under a third of the 1.66 Mha the August 2026 report puts on its results page from the same platform. Nothing reconciles the two: the core indicator and the sub-indicators meant to roll up into it disagree by a factor of 3.4.
+
+The coverage is narrower than eleven countries. **Eight member states have panels; Ethiopia, Eritrea and Djibouti have none** — the words "Ethiopia" and "Eritrea" do not appear on the page at all. Ethiopia is the country that supplied 12 of the 17.8 Mha in 2020. Of the eight that do report, Sudan and Mauritania return zero on every land indicator, and Senegal returns 8,391 ha.
+
+**And the tables have not been checked by anyone.** A sample of what the public dashboard served on the day it was read:
+
+| Country | Indicator, as the dashboard labels it | Base | Target | Actual |
+| --- | --- | --- | --- | --- |
+| Burkina Faso | 4.3.1 — Proportion (**%**) of women-led initiatives supported | 0 | 0 | 107.298 |
+| Mali | 4.3.1 — Proportion (**%**) of women-led initiatives supported | 0 | 95 | 3,108.01 |
+| Chad | 4.3.1 — Proportion (**%**) of women-led initiatives supported | 0 | 0 | 13,692 |
+| Niger | 4.3.1 — Proportion (**%**) of women-led initiatives supported | 0 | 0 | 60,581 |
+| Burkina Faso | 2.4.2 — Number of communities benefitting from protected land | 0 | 0 | 13,569,619 |
+| Burkina Faso | 2.3.1 — CO₂EQ sequestered through conservation, **in milllions of tonnes** [sic] | 0 | 0 | 73,000 |
+| Burkina Faso | 2.1.1 — Area of restored forest land, hectares | 213,320 | 0 | 607.9069999999999 |
+| Nigeria | 1.2.1 — "Cash for work" employment opportunities created | 0 | 30 | 251,995 |
+| Senegal | 1.1.3 — Integrated community agricultural farms supported | 0 | 0 | 575,581 |
+
+Four countries filled the same percentage field with four different kinds of quantity, one of them 60,581. Burkina Faso reports 13.5 million *communities* in a country of about 23 million people, and a carbon figure that, in the unit its own label gives, is roughly twice annual global emissions. Its restored-forest row has a base twenty times larger than its actual, a target of zero, and a value printed to thirteen decimal places because nobody rounded the floating-point result.
+
+**The Methodology page is a placeholder.** `ggwobservatory.org/en/methodology/` holds 424 characters, still in the future tense — "The methodology page will provide an overview" — under two empty headings and three static diagrams.
+
+> [!note] This is not a gotcha, and it is the clearest evidence on this page
+> None of the above is hidden; it is the published dashboard, and anyone could have read it. That is the point. A monitoring platform whose headline charts are pictures of its targets, whose percentage fields contain five-figure numbers, and whose methodology page has never been written, has been the public evidence base for a USD 19 billion pledge for two and a half years, and no one outside appears to have looked. See [[Harmonized Results Management Framework]].
 
 ### What "restored" rests on
 
@@ -89,6 +123,7 @@ The target is **250 million tonnes of carbon**. Carbon and carbon dioxide are no
 | --- | --- |
 | 2030 ambition page, factsheet, 2020 report, 2026 review p. 8 | "250 million tons of **carbon**" |
 | GGW Observatory page and May 2024 Observatory brief | "sequester **250M tCO₂e** emissions" |
+| GGW Observatory dashboard, read 27 Nov 2026 | Core Indicator 2 defined as "**Tonnes of Co2EQ sequestered**", target 250M |
 | Indicator Definition Guide, Core Indicator II | counts in **tCO₂EQ** |
 | 2026 review results panel | "CO₂EQ SEQUESTERED — Target 250 million tons — Achieved 24 million tons" |
 
@@ -149,6 +184,8 @@ Applied to this page's three questions (see `README.md`):
 2. *Who was that someone, and who paid them?* The reporters are the projects, the governments and the donors whose money is being counted. The two measurements that exist are by university researchers with no stake.
 3. *Could that measurement have detected the change being claimed?* NDVI, the index used across the predecessor programme, follows rainfall and grass. The programme's own reviewers said so.
 
+And a fourth, which the dashboard forces: *did anyone read what was submitted?* A percentage field containing 60,581 would be caught by one validation rule or one person looking. Neither exists.
+
 ## Critique
 
 The strongest thing that can be said for the Great Green Wall is that it moved from a bad idea to a better one — from a line of planted trees across a desert margin to a mosaic of locally appropriate land management — and that its documents are detailed enough to catch it out. The strongest thing against it is that the move was never carried through into the arithmetic. The target is still 100 Mha of a thing that is no longer defined, measured against a baseline nobody set, in a carbon unit that changed without notice, funded by a pledge whose delivery has been published once in five years.
@@ -156,6 +193,11 @@ The strongest thing that can be said for the Great Green Wall is that it moved f
 The August 2026 review opens by saying the initiative has "achieved about a third of its 2030 targets in terms of land restoration, job creation, and global carbon absorption". Its own table, three pages later, gives 1.66% of the land target, 46% of the jobs target, and 9.6% of the carbon target — or 2.6% in the unit the target is written in. The mean of those is 19%, or 17%. Neither is a third.
 
 That sentence is the programme in miniature, and it is not fraud. It is what happens when the body that collects the numbers, the body that is funded on the strength of them, and the body that would have to check them are the same body, and nobody outside ever goes to look.
+
+The dashboard settles it. The headline charts are pictures of the targets; the real submissions sit two clicks down with percentages in the tens of thousands and a restored-forest figure printed to thirteen decimal places; and the page that would explain how any of it was produced has never been written. The Great Green Wall's problem is not that its numbers are wrong. It is that nothing in the system is capable of noticing when they are.
+
+> [!abstract] Updated 2026-11-27, same day
+> This page was first written from the documents alone, which record the dashboard as unreadable to a plain fetch. It was then read in a browser, and the findings above — the target-only charts, the 483,222-hectare sum, the percentage fields, the placeholder methodology page — come from that reading. They did not change the page's conclusion; they made it considerably harder to argue with.
 
 ## Related
 - [[Harmonized Results Management Framework]] — the indicator set, and why "validated" does not mean what it sounds like
@@ -177,6 +219,7 @@ That sentence is the programme in miniature, and it is not fraud. It is what hap
 7. *Great Green Wall Factsheet V2*. https://thegreatgreenwall.org/s/GGW-Factsheet-V2.pdf — accessed 2026-11-27.
 8. GGW Accelerator, *Indicator Definition Guide, Validated Version 30 September 2021*. https://thegreatgreenwall.org/s/The-GGW-Accelerator-Indicator-Definition-Guide-Validated-Version-30-September-2021.pdf — accessed 2026-11-27.
 9. thegreatgreenwall.org, pages "The Great Green Wall Initiative", "History", "2030 Ambition", "About the Great Green Wall Accelerator", "The Great Green Wall Observatory", "Harmonized Results Management Framework", "Take Action", and the press release "GGW receives over 14 billion at One Planet Summit" (dated 11 January 2021, posted 29 June 2021). https://thegreatgreenwall.org/ — accessed 2026-11-27.
+9a. **The GGW Observatory dashboard**, Results and Methodology pages, read in a browser 2026-11-27. https://ggwobservatory.org/en/results-and-impact/ and https://ggwobservatory.org/en/methodology/ — the per-country indicator tables, the target-only charts and the 483,222-hectare sum come from this reading. Built by Development Gateway, supported by the Austrian Development Agency.
 10. Todd, D., *Independent Review of the Great Green Wall Accelerator*, final report, UNCCD Evaluation Office, February 2023. https://www.unccd.int/sites/default/files/2024-05/GGWA%20review%20final%20report%20formatted.pdf — accessed 2026-11-27.
 11. African Union, *Regional Policy Coherence for the Great Green Wall Initiative: Maximising the Flow and Impact of Finance*, Policy Brief 04, 21 August 2025. https://www.au.int/sites/default/files/documents/45310-doc-AU_GGWI_Financing_04_Policy_Brief_21_08_25_ONLINE.pdf — accessed 2026-11-27.
 12. Zhu, A.L., Ndiaye, A., Dahm, R., Mauclaire, M. and Boas, I., "Africa's Great Green Mirage? Assessing the disconnect between global finance and local implementation in Africa's Great Green Wall", *Land Use Policy* 157 (2025), 107670. https://doi.org/10.1016/j.landusepol.2025.107670 — abstract and press coverage only; accessed 2026-11-27.
