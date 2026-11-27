@@ -18,6 +18,14 @@ it clusters the question rather than the corpus, and it carries the one rule thi
 file had not previously stated: *re-fetch the numbers the pages will be built on
 yourself, before writing.*
 
+**Extended again on 2026-11-27 (§11) after a 61-page advocacy website with a large
+PDF trail.** The small-corpus case: **under about a hundred pages, skip triage
+entirely**, harvest the site for its link index, and mine the linked PDFs instead —
+and audit each document against *itself*, not only against its later editions.
+**§11.10 is the one to read even if you read nothing else here:** the run's best
+evidence came from a dashboard that both the agent and the orchestrator had written
+off as unreachable because a plain fetch returned an empty page.
+
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
 This is a working note for future sessions, not a style guide. For how pages should
@@ -209,6 +217,9 @@ they confirmed.** That asymmetry is the method working, not failing.
      chain it bites, fan out one agent per cluster with `prompts/OPENWEB.md`, and
      re-fetch the two or three load-bearing numbers yourself before writing.
    - A website → **§8**. A transcript back-catalogue → **§2**.
+   - **A website under about a hundred pages → §11.** Harvest it, strip the
+     boilerplate, read the substantive pages yourself, and spend nothing on triage.
+     Then treat its `pdfs.tsv` as the real corpus.
 0a. **Note which open questions are single-email questions** — is this project still
    running, did that trial ever publish — and say in the PR that nobody sent them.
    This method has no step for asking a human being, and some answers have no other
@@ -224,6 +235,12 @@ they confirmed.** That asymmetry is the method working, not failing.
    existing pages, specific questions, and a disconfirmation instruction. Dossier
    to disk, ≤20 lines back.
 7. Verify every flagged source yourself.
+7a. **Make every document's own numbers sum, and convert every unit, before quoting
+   it.** Drift between editions is the obvious audit; contradictions *inside* one
+   report are the cheaper one and nobody else has looked. (Added 2026-11-27 from §11.)
+7b. **Open the dashboard.** If the subject publishes a live portal, read it in a
+   browser and pull its tables from the DOM, however empty a plain fetch came back.
+   On the GGW run this took fifteen minutes and beat 80,000 words of PDFs. (§11.10.)
 8. Write the pages yourself. One cluster at a time.
 8a. **A warning box telling the reader which paragraphs apply to which thing is a
    split signal, not a fix.** If a page needs to say "figures below are X unless
@@ -693,3 +710,248 @@ measurement — are single-email questions that no amount of searching will answ
 5. Put the blocked task in a brief rather than dropping it.
 6. **Write down which single emails would close the open questions**, and say in the
    PR that nobody sent them.
+
+---
+
+## 11. Fifth run: a small advocacy website with a large PDF trail (Great Green Wall, 2026-11-27)
+
+**Corpus:** thegreatgreenwall.org — 61 pages (about half of them French duplicates),
+36 linked PDFs, 163 external links. **Result:** 6 new pages, a sixth row in the
+README's verification table, 3 dossiers, and 6 proposed pages the agents talked me
+out of. **Total cost about 0.8M tokens**, the cheapest run in this file.
+
+This is the §8 case at one tenth the size, and it changes one thing about §8 and
+confirms another. The change is that **below roughly a hundred pages, a website
+needs no triage step of any kind** — not agents, not even an index pass. The
+confirmation is that **the value was not in the website.** It was in the PDFs the
+website links to, and in one document the site does not link to at all.
+
+### 11.1 The site was 61 pages and almost none of it was evidence
+
+Squarespace, so Phase 0 was the §2 route: `sitemap.xml` for the census, then one
+fetch per URL. `scripts/harvest-site.js` (added this run) does it generically from a
+sitemap — fetch, prefer `<main>`, strip to text, emit a per-page index plus
+`links.tsv`, `external.tsv` and `pdfs.tsv`. 61 pages in about four minutes, zero
+model tokens, no thin-page failures.
+
+Then the boilerplate pass from §8.1 — lines appearing in more than ~15% of items —
+removed 40 nav lines and left files small enough to read whole. I read the eleven
+substantive English pages directly. **Phase 1 cost nothing at all**, not even the
+~60k an index pass cost on fibershed.org's 564 items.
+
+And the pages were worth very little. This is an advocacy site built around a
+feature documentary: film, virtual reality, press kit, "make it famous", a pledge
+form. Of the quantitative claims on the whole site, three mattered, and each was a
+restatement of a figure from a PDF.
+
+> **Rule.** Harvest an advocacy site for its link index and its restatements, not
+> for its content. The campaign copy's only evidential value is as the *latest*
+> version of a number whose earlier versions are in the documents.
+
+### 11.2 `pdfs.tsv` was the corpus. Again.
+
+§8 already says to mine the link index before searching the web. This run is the
+clean demonstration: 36 linked PDFs, of which 15 English ones carried everything —
+the UNCCD/GIZ 2020 status report (24,589 words), four Accelerator technical briefs
+spanning 2021 to 2025, the HRMF Indicator Definition Guide, the Observatory brief
+and the factsheet. `pdftotext -layout`, 15 files, about 80k words, zero model tokens.
+
+The shape check matters here too and must be run **per file, not per corpus**: two
+of the 15 came back with 0 and 50 words. Both are image-only. One is the site's own
+"HRMF Indicators by pillar" document — the indicator list, published as an
+unsearchable scan of workshop slides. No OCR tool was available on this machine, so
+one table in the 2020 report (per-country revenue, published as a graphic) could not
+be read at all. **Check for `tesseract` at the start of a run, not at the end.**
+
+### 11.3 What produced the value: reading one organisation against itself
+
+Every finding this run is built on came from UNCCD documents contradicting other
+UNCCD documents. The SWEEP instruction "watch for numbers that move" earned its
+place again, more than on fibershed.org:
+
+- The headline restoration figure, in published order: **4 Mha → 17.8 Mha → "nearly
+  20 million" → no figure at all → 1.66 Mha.** The 2025 brief dropping the
+  programme-wide number entirely is as informative as any of the figures.
+- An **arithmetic error inside one report**, found by making the components sum:
+  17.8 Mha is used once as "another 17.8 on top of the 4" and once as the total
+  including it. Only 4 + 1.8 + 12 = 17.8 balances.
+- A **unit substitution**: the target is 250 million tonnes of *carbon*; the
+  Observatory restates it as "250M tCO2e", a factor of 3.667. The 2020 report flags
+  the mismatch itself and no later document carries the flag.
+- A **headline that contradicts its own table three pages later**: "about a third of
+  its 2030 targets" against 1.66%, 46% and 9.6%.
+- A 2020 report **relabelled "the 2022 progress report"** while its figures stayed
+  identical.
+
+> **Rule, sharpened.** "Numbers that move" is not only about drift between editions.
+> Also check **within** a single document: make every stated component sum to its
+> stated total, and convert every unit. Two of the five findings above are internal
+> to one report and would have survived any amount of cross-edition comparison.
+
+### 11.4 Cost
+
+| Phase | Model | Tokens |
+| --- | --- | --- |
+| Sitemap, harvest, boilerplate strip, 15 PDFs to text | none (scripts) | **0** |
+| Triage of 61 pages | **none** — read the eleven that mattered | **0** |
+| Orchestrator reading of the load-bearing PDFs | Opus | ~60k |
+| Deep dives, 3 clusters | Sonnet ×3 | **~500k, estimated** (see below) |
+| Verification, writing 6 pages, README, this section | Opus (orchestrator) | ~245k |
+| **Total** | | **~0.8M** |
+
+Against ~1.85M for fibershed.org and ~2.6M for the podcast run.
+
+**Two of the three agents' token totals were lost, and that is a method failure
+worth recording.** All three wrote complete dossiers; two were then killed by a
+5-hour rate limit *at the hand-back*. Their work survived on disk — the dossiers
+were complete, all eleven sections, and no agent needed resuming — but **a
+subagent's measured token count arrives with its hand-back, so a failed hand-back
+loses the measurement.** Only the one that returned cleanly is known: **188,214
+tokens**. The ~500k above is that figure times three, and it is an estimate, flagged
+as such, in a file whose whole point is that the numbers are measured.
+
+Two things follow. First, **tell agents to write the dossier before doing anything
+else they might not finish** — these three did, by luck of contract design, and it
+saved the run. Second, if a run must be costed, check usage *before* the agents
+return, not after.
+
+Per-cluster cost held at the §3 rule of thumb (~200k) for the one that was measured.
+The rule survives a third run.
+
+### 11.5 Three agents, six pages refused
+
+The agents argued against: gum arabic, shea, baobab, Sahelian firewood and charcoal,
+TyCCAO as an organisation page, and Elementerre as an organisation page. Every
+refusal was correct, and the reasoning was the same each time — *no quantity, or no
+seller, or neither*. The FMNR agent also refused to let the wiki state "5 million
+hectares" or "$20 per hectare" as fact, having traced the first to a 378-site visual
+sample that counts any treed farmland as the practice, and the second to a figure
+that means household labour rather than programme spend.
+
+It also refused a person page for the practice's founder, correctly, against the
+README's gate — and then said what would change that, which is the useful form of a
+refusal.
+
+**The strongest single instruction, again, was "contradict the brief in writing".**
+It produced a correction within the hour: the Typha programme I had briefed as GIZ
+is ADEME-coordinated and FFEM-funded. Had that gone unchecked it would have reached
+a page.
+
+### 11.6 The honest-answer problem, and how the wiki absorbed it
+
+The user's question was "is there anything here that fits this wiki?" and the
+materials answer was **almost nothing**: one unquantified board product, and a
+USD 90 million revenue line that works out at USD 7 million a year across eleven
+countries, from at most six of them.
+
+A run that returns "no material" is not a failed run, but it needs somewhere to put
+what it found. Two things made this one worth its cost:
+
+1. **The accounting is the subject.** The wiki already had a spine page for soil
+   claims (`Soil carbon verification`); it now has one for *area* claims.
+2. **The verification table grew a row it could not have predicted.** Five rows all
+   described someone checking something. The GGW has a dashboard, agreed definitions,
+   partner sign-off and the word "validated", and no checking anywhere — so
+   **report-based** had to be added. §8 found that one mark can occupy two rows;
+   §10 found that a field can have no scheme at all; this run found that a programme
+   can have the whole apparatus of a scheme and none of its function.
+
+> **Rule.** Before concluding that a corpus has nothing for this wiki, ask whether
+> it has something for the *verification* section. A programme with no material and
+> bad accounting is still a page, and may be a better one.
+
+### 11.7 Additions to the checklist in §6
+
+0. **Count the corpus before choosing a pipeline.** Under ~100 pages, read the
+   substantive ones yourself; spend nothing on triage, not even an index pass.
+1. On any site, treat `pdfs.tsv` as the real corpus and the pages as a link index.
+2. Run the thin-file check **per file**. Image-only PDFs report success and contain
+   nothing. Check for an OCR tool at the start of the run.
+3. Extend "numbers that move" **inside** each document: sum the stated components
+   against the stated total, and convert every unit before quoting a figure.
+4. Have agents write their dossier first. A hand-back can fail; the file survives.
+5. Cost the run before the agents return.
+6. If the answer is "no material", check the verification section before closing.
+7. **If a dashboard, map or data portal is part of the subject, open it in a
+   browser and read its DOM.** An empty fetch means script-rendered, not
+   unreachable. See §11.10 — this was nearly the run's biggest miss.
+
+### 11.8 What this run could not reach
+
+- ~~**The GGW Observatory dashboard** (ggwobservatory.org) is script-rendered and came
+  back empty to a plain fetch.~~ **Reached, same day, in a browser — see §11.10.**
+  It produced the strongest evidence in the run, and it had been written off.
+- **No OCR on this machine**, so Table 12 of the 2020 report — per-country
+  income-generating revenue, the only breakdown of the USD 90M — stays unread.
+- World Bank IEG pages, The New Humanitarian and several publishers returned 403.
+  No user agent was spoofed. The IEG substance was recovered from the UNCCD's own
+  2023 review, which quotes it at length — **a commissioned internal review can be a
+  way round a paywalled external one.**
+- Full texts of Zhu et al. (2025), Fassinou et al. (2024) and Turner et al. (2021):
+  abstracts and press coverage only. The two Senegal studies are the only independent
+  measurements of GGW sites that exist, so opening them is worth a dedicated attempt.
+- Place and Binam (2013), the ICRAF report behind FMNR's "16–30% yield" claim: no
+  retrievable copy, after two searches.
+- The UNDP/GEF terminal evaluation of project 4055 (October 2018), which should say
+  what the Senegalese Typha pilot actually produced.
+
+### 11.9 Single-email questions (per §6 step 0a — nobody sent them)
+
+- To the UNCCD Accelerator: *what was disbursed, in total, of the USD 19.6 billion
+  pledged for 2021–2025?* The window closed and the only published figure is for 2021.
+- To the UNCCD Accelerator: *is the 2030 carbon target 250 Mt of carbon or 250 Mt of
+  CO2e?* The documents say both.
+- To the PAGGW: *was the institutional audit requested in 2018 ever completed?*
+- To Elementerre, Senegal: *how many square metres of Typha board have you made, and
+  what does it cost?*
+
+### 11.10 Script-rendered is not unreachable, and it cost fifteen minutes
+
+**The single biggest mistake of this run, caught only because the user asked.**
+
+Both the deep-dive agent and I recorded `ggwobservatory.org` as out of reach: a
+plain fetch returns an empty body, because the site is a WordPress front end that
+renders its content with JavaScript. It went into "could not reach" as the
+highest-value unchased lead, and the pages were written from the PDFs alone.
+
+The user then said to open it in the browser pane. Fifteen minutes later it had
+produced the strongest evidence in the cluster — stronger than anything in 80,000
+words of PDFs:
+
+- The dashboard's three headline charts are **static SVGs uploaded in June 2024**,
+  named `target-chart-*.svg`, with all text converted to vector outlines. They show
+  the 2030 targets split between countries and **contain no achieved data at all**,
+  under a heading that says "Targets and achieved results".
+- The "Core Indicator Targets by 2030" panel defines indicator 2 as "**Tonnes of
+  Co2EQ sequestered — 250M**", which turns §11.3's documentary inference about the
+  carbon unit into a quotation from the official dashboard.
+- Expanding the per-country accordions gives 392 base/target/actual rows, of which
+  **33 fail an obvious sanity test**. One indicator — "Proportion (%) of women-led
+  initiatives" — carries 107.298, 3,108.01, 13,692 and 60,581 in four different
+  countries.
+- Summing every land sub-indicator gives **483,222 ha**, against the 1.66 Mha the
+  August 2026 report publishes from the same platform.
+- The **Methodology page has never been written**: 424 characters in the future
+  tense under two empty headings.
+
+> **Rule.** "The fetch came back empty" means the page is script-rendered, not that
+> it is unreachable. **When a dashboard, map or data portal is itself the subject of
+> the question, open it in a browser.** Budget fifteen minutes; this run would have
+> published a weaker set of pages without it.
+
+Three technique notes worth keeping:
+
+1. **Read the DOM, not the screenshots.** One `javascript_exec` over
+   `document.querySelectorAll('tr')` pulled all 392 indicator rows in a single call.
+   Screenshotting the same content would have taken dozens of images and far more
+   tokens. Use screenshots only to *confirm* that what the DOM says is what a reader
+   sees — which is how the unrounded `607.9069999999999` was verified.
+2. **Check whether the charts are real.** Listing `document.querySelectorAll('img')`
+   took one call and revealed that the headline charts are static files whose
+   filenames say "target". A chart library would have exposed its data instead;
+   either way, ask what the chart *is* before reading numbers off it.
+3. **Attribute rows to their country by walking up the DOM**, not by document order.
+   A first pass using nearest-preceding-text left three rows unattributed and could
+   have mislabelled others; a second pass walking `parentElement.previousElementSibling`
+   gave clean attribution, and the two agreed. **Two independent extractions of the
+   same table is cheap insurance when the numbers are going on a page.**
