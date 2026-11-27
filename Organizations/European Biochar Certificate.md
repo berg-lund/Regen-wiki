@@ -51,6 +51,28 @@ The classes are the product. They are defined mainly by **what feedstock is allo
 | **EBC-ConsumerMaterials** | Consumer products | **≤ 10%** synthetic contamination; individual approval required |
 | **EBC-BasicMaterials** | Industrial materials | **≤ 10%** synthetic contamination |
 
+> [!note] Correction and update, 2026-11-27
+> This table was written from guidelines **v10.3** (April 2023). Version **10.5E** (14 August 2025) renames and reorganises it: *ConsumerMaterials* becomes **EBC-Materials**, *Feed* is replaced by **EBC-FeedPlus** with a tighter cadmium limit of 0.5 g/t, and EBC-Feed batches may be certified only until **31 December 2026**. The class names above should be read as the 2023 vocabulary.
+
+### The metal limits, which this page previously did not state
+
+In grams per tonne of dry matter, read directly from v10.5E:
+
+| | EBC-FeedPlus | EBC-AgroOrganic | EBC-Agro / Urban / Materials | EBC-Basic |
+| --- | --- | --- | --- | --- |
+| **Cd** | 0.5 (88% DM) | 0.7 | **1.5** | *declaration only* |
+| **Pb** | 5 (88% DM) | 45 | 120 | *declaration only* |
+| **Ni** | 25 | 25 | 50 | *declaration only* |
+| **Zn** | 200 | 200 | 400 | *declaration only* |
+| **Cu** | 70 | 70 | 100 | *declaration only* |
+
+Country annexes tighten them: Sweden sets Pb 100 and Cd 1 mg/kg; Switzerland Cd 1. The limits are on **total content**, not on the leachable fraction — so a char whose metals have been rendered far less mobile by pyrolysis gains nothing at certification.
+
+> [!warning] EBC-Basic has no metal limit, and is C-sink eligible
+> This is the sharpest gap in the scheme and it complicates the "composition, not consequence" reading below: for the Basic class there is no composition requirement on metals either, only a declaration. The guidelines nonetheless state that every class "is entitled for C-sink certification". On the face of it a metal-loaded char could be certified Basic, sold business-to-business into a matrix such as concrete, and earn carbon credits, while being barred from any soil use.
+>
+> **No such batch was found, and this is a reading of the standard rather than a documented practice.** It is recorded so that somebody can check it. EBC's own text says the concentration effect is "not critical" — *"as long as the biomass was not grown on contaminated soils"* — and that residues exceeding Basic limits "must be considered as (potentially) toxic waste". See [[Contaminated biomass as material]].
+
 Carbon Standards additionally groups uses as "agriculture, materials, and other", and lists certified biochar uses including soil improver, animal bedding, fermentation substrate additive, effluent treatment, and construction materials, plastics, paper, textiles and storage batteries.
 
 The core quality thresholds — **H/C<sub>org</sub> < 0.7**, O/C<sub>org</sub> < 0.4, and the persistence class at H/C<sub>org</sub> ≤ 0.4 — are covered on [[Durable carbon removal]], because that is where they do their real work.
