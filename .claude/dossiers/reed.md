@@ -21,6 +21,13 @@ Compiled: 2026-11-18. Single-session research by the orchestrator; no subagents 
 3. **`Projects/BalticReed.md`** — the Interreg project, its thirteen product chains, its ten named barriers, and the candour of its own reporting.
 4. README updated (Practices, Materials, Projects lists; `[[Thatch]]` annotated as straw-only). `Concepts/Permaculture.md` reed row now links `[[Reed]]`.
 
+> [!note] Split 2026-11-27 — `Materials/Reed.md` is now two pages
+> `Materials/Reed.md` → **`Materials/Reed - Phragmites.md`** (thatch, panels, properties, supply chain, fire, the nutrient argument) and **`Materials/Reed - Arundo donax.md`** (the Egyptian vernacular record, the implausible strength table, the measurement that was never published). All inbound links retargeted to the *Phragmites* page as `[[Reed - Phragmites|Reed]]`; `[[Reed]]` no longer resolves anywhere. References to `[[Reed]]` elsewhere in this dossier are historical and describe the page as it stood on 2026-11-18.
+>
+> **No new research. No new sources. No corpus.** Nothing in §3 changed; the evidence was re-sorted, not re-gathered. The *Arundo* page is a stub and says so.
+>
+> **The lesson, for page structure rather than search method:** this dossier's §1 already named the *Phragmites*/*Arundo* confusion as "the single most common confusion in this subject", and the page responded by carrying a warning box at the top and then presenting both evidence bases under shared headings — one Properties table, one Fire section, one Applications section, two species. **A page that needs a warning box telling the reader which paragraphs apply to which thing is a page that should have been two pages.** Treat such a box as a split signal, not a fix. Writing the *Arundo* page separately also made its emptiness legible: on the combined page the one-source, nothing-measured evidence base was hidden by the depth of the Baltic material next to it.
+
 **Pages deliberately not written:**
 - *An Organizations page for SLU or the John Nurminen Foundation.* Neither is a reed organisation; both are hosts of a project.
 - *A Concepts page on nutrient removal by harvest.* `[[Extractive aquaculture]]` is already a wanted page and is the right home. Writing it responsibly means covering mussels and seaweed too, which this research did not do.
