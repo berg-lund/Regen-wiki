@@ -6,7 +6,7 @@ tags: [material, biochar, plaster, clay, interior, moisture, carbon-storage, arc
 feedstock: Biochar (EBC-grade recommended), clay, sand; lime or cement variants exist
 produced-by: ["[[Ithaka Institute]]", "small specialist plasterers", "ThreeC (EU project)"]
 availability: Not an industrial product. Site-mixed from published ratios, with a handful of built examples, mostly Swiss
-end-of-life: Clay-bound: fully reversible, re-wettable and separable. Lime- or cement-bound: not
+end-of-life: "Clay-bound: fully reversible, re-wettable and separable. Lime- or cement-bound: not"
 related: ["[[Biochar]]", "[[Ithaka Institute]]", "[[Biochar concrete]]", "[[Regenerative end of life]]", "[[Durable carbon removal]]"]
 updated: 2026-11-05
 ---
