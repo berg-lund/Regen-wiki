@@ -34,6 +34,13 @@ verdict — *what is it made of, by mass, according to three sources?* — and t
 observation that the brand's own annual report is the cheapest audit instrument in
 the run.
 
+**Extended again on 2026-11-29 (§13) after a 3,000-material trade catalogue.** The case where
+the list is too big to read and its own tags do not measure what you want. If the request is "find the
+products on this marketplace that fit", read §13: **run the census and show the user the counts before
+choosing scope** (the plan's estimate was off by 3×), filter on two separate axes, and read the product's
+own audit instrument — for building products, the EPD's module table, where a verified declaration put
+4,554 kg of carbon in 115 kg of cork.
+
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
 This is a working note for future sessions, not a style guide. For how pages should
@@ -228,6 +235,9 @@ they confirmed.** That asymmetry is the method working, not failing.
      Harvest the list's pages and the brand's annual report, fan out one agent per
      material family with `prompts/BRAND-MATERIALS.md`, and ask every material for
      its composition by mass from three sources.
+   - **A catalogue or marketplace of products, too big to read, with the evidence at the makers → §13.**
+     Census and show the counts first; harvest with a resume path and an abort on repeated 429s; filter on
+     product-ness *and* on the wiki's own test; read EPD module tables; size the fan-out to the plan window.
    - A website → **§8**. A transcript back-catalogue → **§2**.
    - **A website under about a hundred pages → §11.** Harvest it, strip the
      boilerplate, read the substantive pages yourself, and spend nothing on triage.
@@ -1143,3 +1153,196 @@ fibres, metals, paper and packaging, organic cotton and wool beyond NATIVA.
 4. Re-open each dossier's headline source yourself (abstract is enough) before the
    page leans on it.
 5. Write a brand page whose table is the audit; refusals belong there, not in pages.
+
+---
+
+## 13. Seventh run: a trade catalogue of 3,000 materials (MaterialDistrict, 2026-11-29)
+
+**Corpus:** materialdistrict.com, a maker-supplied catalogue of about 3,018 materials. The request:
+*products actually on the market, best case with published numbers; skip thesis projects and one-offs.*
+Scope agreed: the Regenerative channel plus adjacent channels. **Result:** 3 new material pages
+(Hempcrete, Cork, Bamboo — two of them filling README wanted links), 1 README verification
+paragraph, 4 dossiers, a harvester, a new agent contract, and a triage record for 840 entries.
+
+This is a §8 corpus (a website) with a §12 question (a list of claims whose evidence is with the makers),
+and what it adds is the case where **the list is too big to read and its own tags do not measure the thing
+you want.** Both halves of that sentence cost something to find out.
+
+### 13.1 Census before scope — the plan's estimate was off by 3×
+
+The plan estimated 150–300 entries for "Regenerative plus a few adjacent channels". The union was **840**:
+
+| Channel (slug) | Entries |
+| --- | --- |
+| `regenerative` | 21 |
+| `living-materials` | 45 |
+| `net-zero-carbon` | 49 |
+| `bio-based-living-materials` (the tab labelled "Bio-based materials") | **791** |
+
+The first three are curated by the catalogue; the fourth is a bulk class (26% of the whole database). I had
+offered "Bio-based" to the user as an adjacent channel without knowing its size. **Run the census — page
+counts only, about 80 requests — before proposing scope, and put the counts in front of the user.** The
+plan's own gate ("if the union exceeds ~300, narrow") fired, and was overridden because harvest costs no
+tokens and a ranked read was cheap; that was right this time, and should have been said to the user
+rather than discovered afterwards.
+
+### 13.2 Phase 0 — what the site does
+
+- **Server-rendered Next.js**, plain `curl` with no custom user agent returns 200. Pagination is
+  `?channel=<slug>&page=N` and **ends in HTTP 404**, not an empty page. `/wp-json` returns 403; the sitemap
+  (`/sitemap-materials.xml`, 3,018 URLs) is open.
+- **Channel slugs are not the tab labels.** Click the tabs and read `location.search`.
+- **Every detail page has schema.org JSON-LD** (name, brand, SKU, description, ~15 properties) plus a byline
+  `by <maker> · <country> · <SKU> · Published <date>`. About 5,000 characters of text each.
+- **The catalogue's structured properties are qualitative** (Light, Good, Moderate); only "Recycled content"
+  carries a range. "Published numbers" has to come from the prose and the maker.
+- **No link to the maker anywhere, and "Get in touch" is login-gated**, on material and brand pages. "On the
+  market" cannot be read from the catalogue. It needs a search per candidate.
+- **The "Published" date is when the page was created, not when the product launched.** 428 of 840 entries
+  are dated 2019 or earlier.
+- **Rate limit.** At ~0.8 requests a second the site began returning HTTP 429 after about 500 requests. The
+  harvester (`scripts/harvest-materialdistrict.js`) now sleeps 1.8 s, honours `Retry-After`, **aborts after four
+  consecutive 429s** rather than retrying, and resumes from the pages already on disk. The second run made 573
+  further requests without a 429. A resume path is not optional on a 25-minute harvest.
+
+### 13.3 Phase 1 — two filters, because "is it a product" and "does it fit" are different questions
+
+No triage agents (§8.2). The harvester scored each page by script: unit tokens, certificate tokens, a legal
+suffix on the maker's name, commercial words, minus one-off words. **That score ranks "is this a product"
+and says nothing about the wiki's test.** Moso bamboo, Forbo linoleum and a chipboard topped it; the bulk of
+the top 134 were renewable, not regenerative. The filter that surfaced the wiki's candidates was a second,
+separate one — **regenerative-claim language in the page text**:
+
+```
+regenerat | restor(e|ing|ation) | rewet | paludicult | wetland | \bpeat | biodivers | habitat | carbon[- ]negative |
+carbon[- ]storing | carbon[- ]positive | sequester | agroforest | reforest | \bsoil | ecosystem | nature[- ]positive |
+climate[- ]positive | net[- ]positive | rainforest | invasive | marsh | \breef | nutrient | pollinator |
+living material | compost
+```
+
+Rows in a curated channel, or with two or more of those terms, were read in full (127 further); rows with
+exactly one term were read at 60–90 characters (77). Coverage: **338 of 840 read; 502 not read — every one with
+no such term, a score of 7 or below, and in no curated channel.** If a regenerative product uses unusual
+vocabulary, this pass missed it. That is recorded in `dossiers/md-triage.md` and is the honest cost of reading
+about 48 KB of index (roughly 12k tokens, estimated from characters) instead of about 840 × 1.2k.
+
+**Scripted flags annotate and sort; they never drop a row.** The pilot showed why: "thesis/prototype/concept"
+fired on 4 of 21 entries, and "brand profile exists" fired on all of them because every maker, including
+individuals, has one. The signals that separated one-offs were read, not counted: a maker that is a person,
+studio or project; description tense ("explores", "is investigating" against "is manufactured").
+
+### 13.4 Phase 2 — market and numbers cards, from search summaries
+
+Sixteen standard searches, one per uncertain maker (the established ones — Amorim, Moso — were left to the
+agents). Each gave a Market grade (SOLD / PILOT / UNKNOWN / GONE) and a Numbers grade (THIRD-PARTY /
+FIRST-PARTY / PROSE-ONLY / NONE) from search-result summaries. **These were leads, not facts, and every agent
+contradicted some of them.** One company could not be found at all (FC-i); one chestnut supplier was not
+confirmed. Habitat products (Urban Reef, Respyre, BESE) were PILOT or unevidenced and were not sent for deep
+dives.
+
+### 13.5 Phase 3 — two agents, and why only two
+
+| Agent | Materials | Tokens | Tool calls | Wall time |
+| --- | --- | --- | --- | --- |
+| Hemp, straw and flax (8 materials; ISOHEMP the anchor) | 8 | **316,227** | 90 | 13.0 min |
+| Cork and bamboo (two crops, 7 materials researched) | 7 | **306,377** | 79 | 13.4 min |
+| **Total** | | **622,604** | | |
+
+Both exceed the §3 rule of **~200k per cluster** by half. Each had **seven or eight materials and several PDFs**; the
+rule was set on clusters of four or five. **Cap a catalogue agent at about five materials, or accept ~300k.**
+
+**Only two of four planned agents were launched.** The 5-hour plan window stood at 56% when they were ready.
+Earlier runs (§12.4) spent about 40 points of it on five agents, and a rate-limit kill at hand-back loses the
+measurement (§11.4). The two held briefs — habitat and mineral claims (BESE reef elements, GreenSand olivine,
+EcoLocked biochar admixture) and managed-land boards (reed, willow, lupine, seagrass, verge grass) — have
+cards in `dossiers/md-cards.md` and are ready to run. **Check the plan window before launching, and size the
+fan-out to it.**
+
+### 13.6 Costs (measured)
+
+| Phase | Model | Tokens |
+| --- | --- | --- |
+| Census, 840 detail pages, annotate, shape check, two runs | scripts | **0** (~25 min wall clock) |
+| Reading ~48 KB of index; 16 searches; verification; writing 3 pages, README, dossiers | Opus (orchestrator) | not separable — see context |
+| **Two deep dives** | Sonnet ×2 | **622,604** |
+| **Session context** when the agents launched | | 267,944 |
+| after both dossiers and the first verification | | 323,610 |
+| after writing the pages | | 380,051 |
+| **Plan limit, 5-hour window** | | 56% when the agents were launched → 76% when they returned → **79% after writing** |
+| **Plan limit, weekly** | | 10% → 13% |
+
+The session's starting plan-limit reading was not taken; the figures above begin at the point the agents
+launched. **Record `get_usage` at the very start of a run** (§9.6) — this run missed it, as §11.4 did.
+
+### 13.7 What produced the value
+
+- **Reading the product's own audit instrument, as §12.2 read the brand's report.** For a building product that
+  is the **EPD**. The run's three strongest findings came from the module tables:
+  - ISOHEMP's block: A1–A3 −17.38, standing in the building −11.45, cradle to grave **+64.42** kg CO₂e per m²
+    (modules sum; checked against the text).
+  - Moso X-treme cladding: A1–A3 −5.50, all modules **+17.9**.
+  - Amorim's insulation board: **4,554 kg of carbon in 115 kg of product** — 40 kg of carbon per kg of cork,
+    and a verified declaration. Pure carbon holds 3.67 kg CO₂ per kg.
+  Method: sum the modules; check biogenic carbon against the mass ceiling; check which modules carry the
+  credit. **A verifier confirms compliance with the standard, not that the number is physically possible.**
+- **Making the same distinction twice.** In every case the verified artefact was the product or the
+  calculation, and the land had no mark — another confirmation of the README's "certificate on the material,
+  not on the land", this time with the maker's approval body saying so in writing.
+- **"Contradict the brief" paid again.** The hemp agent returned nine corrections, the cork and bamboo agent
+  seven. Among them: the catalogue gives ISOHEMP's country wrongly; one of the two EPDs I had briefed as a
+  pair **had expired in September**; a datasheet URL from my own cards was a 404; a headline
+  carbon figure attributed to a start-up (118.8 kg CO₂e per m³) was in none of its documents.
+- **Re-checking the headline numbers myself** (§10.6): the three EPD figures above and the cork board's
+  4,554 kg C were each located in the PDFs' text; Bugalho 2011's title and abstract re-opened. One check
+  **did not reproduce**: summing the X-treme EPD's single-line values gives 11.0, not the printed 17.9,
+  because the table prints two rows of values in its layout. The printed total, the agent's sum and the
+  fossil + biogenic + land-use split (15.8 + 2.08 + 0.003) agree; the page says "as printed".
+- **Refusals.** Of the 15 entries sent to agents, three families became pages and the rest table rows. Mycelium
+  products (Ecovative, MOGU, Mykor and more) were deliberately not researched: the wiki already has the
+  finding, and a catalogue pass adds vendors, not evidence.
+
+### 13.8 What to do differently
+
+1. **Census first, scope second, and show the user the numbers** (§13.1).
+2. **Two axes, not one.** Rank on "is it a product"; select on "does its own page claim something the wiki
+   tests". Put both term lists in the harvester, not in the session.
+3. **Plan the fan-out against the plan window**, and cap materials per agent at about five.
+4. **The cards were leads.** Give agents the cards but tell them in the brief, as this run did, that they are
+   unopened search summaries. It worked; keep it.
+5. **Do not read table rows from a two-column `-layout` extraction by eye.** The X-treme table prints two rows
+   per indicator; the unflowed extraction and an internal sum (fossil + biogenic + land-use = total) settled it.
+6. **Take the plan-limit reading before the first request.**
+
+### 13.9 What this run could not reach
+
+- Paper hosts that refused automated fetches (HTTP 403, not worked around): MDPI, DOAJ, Springer, PMC,
+  Dezeen, a university repository. The hempcrete-carbon literature (Arehart 2020 and three more) is therefore
+  summaries only, and the Cork page's three tree-physiology papers are abstract-level.
+- The EPD Hub and FSC registries (JavaScript front ends; not tried); the b-epd.be record for the expired EPD.
+- One Moso EPD (side-pressed boards) is an image-only PDF; no OCR tool on this machine, again (§11.2).
+- `hempstatic.com` redirects to another domain (not followed); an istraw handbook URL is a 404.
+- **Not researched, by choice or budget:** the habitat family (BESE, Urban Reef, Respyre, Leafy), olivine and
+  biochar admixtures, the managed-land boards, mycelium products, Forbo's "CO₂ neutral" linoleum, Troldtekt.
+
+### 13.10 Single-email questions (per §6 step 0a — nobody sent them)
+
+- **Amorim Cork Insulation:** does HUB-0281 really declare 4,554 kg of carbon in 115 kg of board, and is it
+  a data-entry error? (Decides whether the figure can be cited at all.)
+- **IsoHemp:** hectares and farm count behind 1.25 million blocks; any farm-side certificate; the basis (mass
+  or volume) of the datasheet's 80/9/11.
+- **Moso:** which provinces and which forest owners supply X-treme; whether any is under a forest-management
+  certificate.
+- **BESE, GreenSand, BlueBlocks, Efnasmiðjan, PHEE:** the held list in `dossiers/md-triage.md` §7.
+
+### 13.11 Additions to the checklist in §6
+
+0. A catalogue or marketplace too large to read → this section. **Run the census and report counts before
+   choosing scope.**
+1. Harvest with a resume path, a polite delay, and an abort on repeated 429s. Check channel slugs against
+   `location.search`, not the tab labels.
+2. Triage with two separate filters: product-ness (scripted score) and fit (the wiki's own test, as claim
+   language in the page). Write down what was not read and why.
+3. For building products, **the EPD is the audit instrument**: sum the modules, compare biogenic carbon to
+   mass (ceiling 3.67 kg CO₂ per kg of carbon), and say which modules carry the credit.
+4. Size the fan-out to the plan window; about five materials per agent.
+5. Record `get_usage` before the first request.
