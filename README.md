@@ -30,6 +30,7 @@ Broad frameworks and worldviews. The "why".
 - [[Phytoextraction timescales]] — the mass balance nobody puts in one place: decades for moderate cadmium, centuries for zinc and lead, millennia for the fibre crops
 - **[[Contaminated biomass as material]]** — the page for a specifier: where the metals go when you burn or char the harvest, and the EU's open question of whether that harvest is biomass or waste
 - **[[Harmonized Results Management Framework]]** — the Great Green Wall's indicator set: a reporting system with the furniture of a verification scheme, whose headline land indicator is defined as one quantity, collected as another and labelled as a third
+- **[[Enhanced weathering]]** — crushed olivine spread to take up CO₂: a 1.25 t/t chemical ceiling, one field trial that could not use its alkalinity data, and one seller whose own documents give 94 to about 940 kg per tonne
 - [[Sahel regreening attribution]] — rainfall or farmers? Twenty years of argument, and the clearest case here of a measured trend that cannot carry the claim made from it
 
 ### Practices
@@ -75,6 +76,12 @@ What actually comes out, and whether you can specify it in a project.
 - [[Mylo]] — the mycelium leather launched in 2018, discontinued in 2023, and still described as current in its flagship customer's 2025 report
 - [[Kelsun]] — a kelp-alginate fibre whose maker has never said which kelp, and went into Chapter 11 in June 2026
 - [[Plant-waste leathers]] — apple and grape "leather": a minority of dried fruit waste in a polyurethane matrix
+- **[[Hempcrete]]** — a hemp-and-lime block that is on sale, approved and carries a verified EPD: −11 kg CO₂e per m² while the wall stands, +64 cradle to grave, and nothing measured on the farms
+- **[[Cork]]** — bark taken from a tree that stays, in a woodland that depends on the harvest; and an insulation EPD that declares forty times more carbon than the board can hold
+- **[[Nabasco facade panels]]** — a reed cladding that is 11.5% reed and 31.4% polyester resin by mass, with a reviewed EPD and an accredited fire test, and no claim about the reedbed
+- [[Lupine fibreboard]] — an invasive legume Iceland planted on purpose, now 299 km², and a prototype board whose "30,000 t a year" works out to about 1 t per hectare
+- [[BESE elements]] — a starch-polymer reef scaffold: independently measured to degrade over years, not months, and not yet shown to host more life than rock or shell
+- [[Bamboo]] — Moso's glued, steamed laminate: a −5.5 production figure that becomes +17.9 over the life cycle, from a supplier that names no forest
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
@@ -127,7 +134,7 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Paludiculture]] · [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
+*Front end:* [[Paludiculture]] · [[Agroforestry]] · [[Roundwood construction]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
 > It is the most-linked gap in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
@@ -138,7 +145,7 @@ Unresolved links already pointing somewhere useful:
 
 *Verification schemes:* [[Naturland]] · [[FSC]]
 
-*Biochar cluster:* [[Kon-Tiki kiln]] · [[Gasification]] · [[BECCS]] · [[Direct air capture]] · [[Enhanced weathering]] · [[Low-carbon concrete]] · [[Clay plaster]] · [[Composting]] · [[Urban forestry]] · [[Stormwater]] · [[District heating]]
+*Biochar cluster:* [[Kon-Tiki kiln]] · [[Gasification]] · [[BECCS]] · [[Direct air capture]] · [[Low-carbon concrete]] · [[Clay plaster]] · [[Composting]] · [[Urban forestry]] · [[Stormwater]] · [[District heating]]
 
 *Also unresolved, and previously missing from this list:* [[Amazonian dark earth]] · [[Biocomposite]] · [[Brushwood groyne]] · [[Circular economy]] · [[Coastal restoration]] · [[Hazel]] · [[Hyggesfritt skogsbruk]] · [[Marine debris]] · [[Sawn softwood]] · [[Traceable timber]] · [[Water filtration]] · [[Willow]]
 
@@ -176,7 +183,7 @@ The fourth is the closest thing in this wiki to real external certification, and
 
 **Apparatus is not verification, and the sixth row is what that looks like.** Added 2026-11-27, from the Great Green Wall. The opposite error to the one above: a programme with no certificate and no credit, but with a published indicator set, agreed definitions, a public dashboard, partner sign-off and the word *validated* on the cover of its central document. None of the five original rows fitted, because all five describe someone checking something. Here nobody does. Projects report to governments, governments report to the agency, the donors funding the work sign off on the aggregate, and the dashboard acquires authority from being a dashboard. **"Validated" means the definitions were agreed and the funders accepted the totals.** The failure differs from first-party certification in a way worth holding onto: a first-party scheme at least has one body you can name and hold responsible, whereas a report-based system distributes the reporting across everyone with an interest in the answer and leaves no one accountable for it. The UNCCD's own 2023 reviewer named the missing piece in two words — "standardised and verified". See [[Harmonized Results Management Framework]].
 
-**A certificate on the material is not a certificate on the land.** Added 2026-11-29, from the [[Stella McCartney]] materials audit. Across thirty materials the marks that actually appear — Cradle to Cradle, the Global Recycled Standard, bio-based content labels, vegan verification, OEKO-TEX — certify chemistry, recycled content or the absence of animal DNA in the finished product. They sit in the threshold-based row and say nothing about the soil, water or habitat the biological input came from. [[Bananatex]] and [[Ponda BioPuff]] are the clearest cases: both certified, neither with a measured outcome on the land. The land-side schemes that do appear ([[regenagri]], NATIVA's protocol) are practice-based, and the one soil dataset, [[SÖKTAŞ regenerative cotton]], is a single plot.
+**A certificate on the material is not a certificate on the land.** Added 2026-11-29, from the [[Stella McCartney]] materials audit. Across thirty materials the marks that actually appear — Cradle to Cradle, the Global Recycled Standard, bio-based content labels, vegan verification, OEKO-TEX — certify chemistry, recycled content or the absence of animal DNA in the finished product. They sit in the threshold-based row and say nothing about the soil, water or habitat the biological input came from. [[Bananatex]] and [[Ponda BioPuff]] are the clearest cases: both certified, neither with a measured outcome on the land. The land-side schemes that do appear ([[regenagri]], NATIVA's protocol) are practice-based, and the one soil dataset, [[SÖKTAŞ regenerative cotton]], is a single plot. Added 2026-11-29, from the MaterialDistrict pass, three more cases and one new wrinkle. [[Hempcrete]]'s technical approval says in writing that it excludes "the sustainable use of raw materials"; [[Bamboo]]'s FSC certificate is chain of custody at trader sites, with no forest identified; and in [[Cork]] a third-party-verified EPD declares 4,554 kg of carbon in 115 kg of board, which shows that **verification confirms a declaration followed the standard, not that its numbers are physically possible**. The [[Hempcrete]] and [[Bamboo]] EPDs also show where a "negative" figure comes from: production is negative, the whole life cycle is positive, because the standard requires stored carbon to be released again at end of life.
 
 **Measuring is not detecting.** A scheme can send people back to the land with a soil probe and still be incapable of detecting the change it certifies. Detecting a real soil-carbon change can take 11 to 71 years; single-field estimates routinely show gains and losses that are not there; and in one long-term trial, sampling to the 30 cm depth that credit protocols require **reversed the sign** of the result. See [[Soil carbon verification]].
 
