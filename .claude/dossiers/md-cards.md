@@ -26,7 +26,7 @@ gencork-cork-surfaces, rusticork-cork-tiles and tradition-cork-floor-tiles (Gran
 seacork, moso-bamboo-x-treme-cladding, moso-bamboo-n-durance-cladding, moso-bamboo-solid-beam,
 moso-bamboo-industriale (and other `moso-*`).
 
-## Held for a second session (cards made, no agent launched)
+## Held for a second session (cards made; the deep dives were run in the second round — see `md-managed-land.md` and `md-mineral-habitat.md`, which supersede these leads)
 
 | Slug | Maker | Market | Numbers | Note |
 | --- | --- | --- | --- | --- |

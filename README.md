@@ -30,6 +30,7 @@ Broad frameworks and worldviews. The "why".
 - [[Phytoextraction timescales]] — the mass balance nobody puts in one place: decades for moderate cadmium, centuries for zinc and lead, millennia for the fibre crops
 - **[[Contaminated biomass as material]]** — the page for a specifier: where the metals go when you burn or char the harvest, and the EU's open question of whether that harvest is biomass or waste
 - **[[Harmonized Results Management Framework]]** — the Great Green Wall's indicator set: a reporting system with the furniture of a verification scheme, whose headline land indicator is defined as one quantity, collected as another and labelled as a third
+- **[[Enhanced weathering]]** — crushed olivine spread to take up CO₂: a 1.25 t/t chemical ceiling, one field trial that could not use its alkalinity data, and one seller whose own documents give 94 to about 940 kg per tonne
 - [[Sahel regreening attribution]] — rainfall or farmers? Twenty years of argument, and the clearest case here of a measured trend that cannot carry the claim made from it
 
 ### Practices
@@ -77,6 +78,9 @@ What actually comes out, and whether you can specify it in a project.
 - [[Plant-waste leathers]] — apple and grape "leather": a minority of dried fruit waste in a polyurethane matrix
 - **[[Hempcrete]]** — a hemp-and-lime block that is on sale, approved and carries a verified EPD: −11 kg CO₂e per m² while the wall stands, +64 cradle to grave, and nothing measured on the farms
 - **[[Cork]]** — bark taken from a tree that stays, in a woodland that depends on the harvest; and an insulation EPD that declares forty times more carbon than the board can hold
+- **[[Nabasco facade panels]]** — a reed cladding that is 11.5% reed and 31.4% polyester resin by mass, with a reviewed EPD and an accredited fire test, and no claim about the reedbed
+- [[Lupine fibreboard]] — an invasive legume Iceland planted on purpose, now 299 km², and a prototype board whose "30,000 t a year" works out to about 1 t per hectare
+- [[BESE elements]] — a starch-polymer reef scaffold: independently measured to degrade over years, not months, and not yet shown to host more life than rock or shell
 - [[Bamboo]] — Moso's glued, steamed laminate: a −5.5 production figure that becomes +17.9 over the life cycle, from a supplier that names no forest
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
@@ -141,7 +145,7 @@ Unresolved links already pointing somewhere useful:
 
 *Verification schemes:* [[Naturland]] · [[FSC]]
 
-*Biochar cluster:* [[Kon-Tiki kiln]] · [[Gasification]] · [[BECCS]] · [[Direct air capture]] · [[Enhanced weathering]] · [[Low-carbon concrete]] · [[Clay plaster]] · [[Composting]] · [[Urban forestry]] · [[Stormwater]] · [[District heating]]
+*Biochar cluster:* [[Kon-Tiki kiln]] · [[Gasification]] · [[BECCS]] · [[Direct air capture]] · [[Low-carbon concrete]] · [[Clay plaster]] · [[Composting]] · [[Urban forestry]] · [[Stormwater]] · [[District heating]]
 
 *Also unresolved, and previously missing from this list:* [[Amazonian dark earth]] · [[Biocomposite]] · [[Brushwood groyne]] · [[Circular economy]] · [[Coastal restoration]] · [[Hazel]] · [[Hyggesfritt skogsbruk]] · [[Marine debris]] · [[Sawn softwood]] · [[Traceable timber]] · [[Water filtration]] · [[Willow]]
 

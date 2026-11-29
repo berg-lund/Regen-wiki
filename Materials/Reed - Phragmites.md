@@ -105,6 +105,8 @@ The evidence does not support the first half of that sentence for this material.
 >
 > **No figure for the nutrient content of winter-cut reed was located for this page.** The claim is only ever stated comparatively — "less". Until someone publishes it, the honest position is that building with reed exports *some* nutrient and that nobody has said how much.
 
+*Added 2026-11-29:* the argument above is about reed used as roofing and boards that need long, dry winter stems. A moulded cladding such as [[Nabasco facade panels]] uses reed as chopped filler (11.5% of the panel by mass), so a summer cut may not be disqualifying there — but the maker states no cut season, site or tonnage and makes no nutrient claim, so the question is open, not answered.
+
 What survives of the case, stated at its real strength:
 
 - **The winter cut is the ecologically benign one.** On ice, outside the nesting season, with the sediment frozen and undisturbed, and it increases the vitality of the stand. The practice-level case for cutting — habitat mosaic, open water for pike and perch, reopened shoreline for waders — is in [[Reed harvesting]] and does not depend on what happens to the biomass.

@@ -1162,7 +1162,10 @@ fibres, metals, paper and packaging, organic cotton and wool beyond NATIVA.
 *products actually on the market, best case with published numbers; skip thesis projects and one-offs.*
 Scope agreed: the Regenerative channel plus adjacent channels. **Result:** 3 new material pages
 (Hempcrete, Cork, Bamboo — two of them filling README wanted links), 1 README verification
-paragraph, 4 dossiers, a harvester, a new agent contract, and a triage record for 840 entries.
+paragraph, 4 dossiers, a harvester, a new agent contract, and a triage record for 840 entries. **A second
+round on the same branch, after the plan window reset, ran the two held deep dives:** 4 further pages
+(Nabasco facade panels, Lupine fibreboard, Enhanced weathering, BESE elements — the third filling a README wanted
+link), a dated correction to *Biochar concrete*, a note on *Reed - Phragmites*, and 2 more dossiers.
 
 This is a §8 corpus (a website) with a §12 question (a list of claims whose evidence is with the makers),
 and what it adds is the case where **the list is too big to read and its own tags do not measure the thing
@@ -1258,6 +1261,24 @@ EcoLocked biochar admixture) and managed-land boards (reed, willow, lupine, seag
 cards in `dossiers/md-cards.md` and are ready to run. **Check the plan window before launching, and size the
 fan-out to it.**
 
+**The two held agents were run later the same day**, after the window reset. Waiting was a background
+`sleep 3900` (`run_in_background`), which re-woke the session; usage read 1% on return. Briefs were written to the
+scratchpad before waiting (`assign-mineral.md`, `assign-managed-land.md`: materials in priority order, the first
+few as the real budget, the rest capped at a few fetches) and are folded into the dossiers.
+
+| Agent | Materials | Tokens | Tool calls | Wall time |
+| --- | --- | --- | --- | --- |
+| Managed-land boards (Nabasco, lupine, SeaWood, Reduco, voorBIJ, PHEE, chestnut) | 7 | **239,451** | 69 | 10.1 min |
+| Mineral and habitat (GreenSand/Xiriton, BESE, EcoLocked/OurCarbon) | 6 | **317,238** | 89 | 13.0 min |
+| **Total, second round** | | **556,689** | | |
+| **Total, all four agents** | | **1,179,293** | | |
+
+The narrower briefs did not cut the cost: the mineral agent had three families and spent more than either first-round
+agent, because the primary documents were large (a 22,600-word Deltares report, two EPDs, a protocol). Both agents
+**overran the stated fetch cap** (45 and 50): most of the overrun was PDFs pulled from the maker's own CDN, which is
+where the evidence was. §12.4's finding recurs: a numeric cap is not obeyed when the next fetch is a primary
+document. **Budget by materials per agent and by tokens at hand-back, not by fetches.**
+
 ### 13.6 Costs (measured)
 
 | Phase | Model | Tokens |
@@ -1270,6 +1291,10 @@ fan-out to it.**
 | after writing the pages | | 380,051 |
 | **Plan limit, 5-hour window** | | 56% when the agents were launched → 76% when they returned → **79% after writing** |
 | **Plan limit, weekly** | | 10% → 13% |
+| **Second round: two held deep dives** | Sonnet ×2 | **556,689** |
+| Session context at relaunch / after the pages and README edits | | 117,996 → 212,796 |
+| **Plan limit, 5-hour window, second round** | | 82% before the reset; **1%** when the agents launched; **20%** after both returned, four pages were verified and written (the reading when they returned was not taken) |
+| **Plan limit, weekly, second round** | | 14% → 17% |
 
 The session's starting plan-limit reading was not taken; the figures above begin at the point the agents
 launched. **Record `get_usage` at the very start of a run** (§9.6) — this run missed it, as §11.4 did.
@@ -1297,6 +1322,29 @@ launched. **Record `get_usage` at the very start of a run** (§9.6) — this run
   **did not reproduce**: summing the X-treme EPD's single-line values gives 11.0, not the printed 17.9,
   because the table prints two rows of values in its layout. The printed total, the agent's sum and the
   fossil + biogenic + land-use split (15.8 + 2.08 + 0.003) agree; the page says "as printed".
+- **Second round, same method.** The headline numbers behind the four new pages were each located in the primary
+  document by the orchestrator before any page leaned on them:
+  - Nabasco 8012 Reed EPD: composition 11.5 / 48.1 / 31.4 / 8.9, biobased 24.3%, A1–A3 +10.5, A–C +17.4, A–D +15.9,
+    and a biogenic row that nets to 0.00 (−4.60 + 0.751 + 3.08 + 0.77). The Efectis report: B-s1,d0 for **one 8 mm
+    8012 Fire tile**, "not type approval". The EPD and the fire report are for 8012; **the catalogue entry is for
+    8040, which has no published data** (the maker's own deck lists certifying it as a post-2026 target).
+  - GreenSand: EPD total −205 kg CO₂e/t with the module values summing; the Deltares trial's 6.0–8.5% dissolved in two
+    years and its statement that the alkalinity and inorganic-carbon measurements "were not used"; 8,659 t and 91,930 t
+    on the maker's own page. **The maker's documents give 94, 269, 532 and about 937 kg CO₂ per tonne for the same
+    rock** — a spread bigger than any error, and the finding. The EIT page's "853,000 t captured" is a 50-year model
+    for a hypothetical city-wide roll-out (reconciled by the agent; I found five of its six inputs in the report).
+  - Lupine: the Icelandic state mapping gives 299 km² (314 on the earlier map, the difference one 68 km² reclamation
+    area re-mapped at about 26); the "30,000 t a year" abstract is therefore about 1 t/ha. BESE: the Florida half-life
+    (4.4–6.7 years) and the cost ratio (USD 9.18 against 2.43) located in the paper.
+  - **Not re-checked:** the ONCRA protocol (read by the agent), the Witte 2024 Wadden Sea paper, the BACI design
+    details of Nitsch 2021, the EIT news item itself, and every maker-page fact marked "as read by a research agent".
+- **Contradicting the brief again:** the managed-land agent returned eight corrections (Nabasco 8040 is not the product
+  with the numbers; the Matís lupine paper is about food packaging; Reduco's later feedstock is aubergine stalks and its
+  production is on hold; the catalogue's "biological resins" in PHEE is 62% resin by mass), the mineral agent seven
+  (the catalogue's "Xiriton with olivine" is a claim the maker no longer makes; "1.25 kg per kg" is the pure-forsterite
+  ceiling; BESE's "50+ projects a year" is about 66 by the maker's count). Two existing pages were corrected from
+  these (*Biochar concrete*: a commercial biochar admixture supplier does exist; *Reed - Phragmites*: the summer-cut
+  argument may not apply to chopped filler).
 - **Refusals.** Of the 15 entries sent to agents, three families became pages and the rest table rows. Mycelium
   products (Ecovative, MOGU, Mykor and more) were deliberately not researched: the wiki already has the
   finding, and a catalogue pass adds vendors, not evidence.
@@ -1321,8 +1369,13 @@ launched. **Record `get_usage` at the very start of a run** (§9.6) — this run
 - The EPD Hub and FSC registries (JavaScript front ends; not tried); the b-epd.be record for the expired EPD.
 - One Moso EPD (side-pressed boards) is an image-only PDF; no OCR tool on this machine, again (§11.2).
 - `hempstatic.com` redirects to another domain (not followed); an istraw handbook URL is a 404.
-- **Not researched, by choice or budget:** the habitat family (BESE, Urban Reef, Respyre, Leafy), olivine and
-  biochar admixtures, the managed-land boards, mycelium products, Forbo's "CO₂ neutral" linoleum, Troldtekt.
+- **Not researched, by choice or budget:** Urban Reef, Respyre and Leafy (pilots), mycelium products, Forbo's "CO₂
+  neutral" linoleum, Troldtekt. *(Habitat and mineral claims and the managed-land boards were run in the second round.)*
+- **Second round, not reached:** the ONCRA registry entries (JavaScript-rendered; number of credits issued and
+  sold unknown); the full GreenSand EPD (only the short report); MDPI (403), milieudatabase.nl (404 twice), the
+  Temmink and Nauta BESE papers (not found or not read); vanvlietkastanjehout.nl (TLS certificate for another host,
+  so the company is unconfirmed); Rabobank (403); Zenodo full text (restricted); the Posidonia guidelines
+  (POSBEMED), opened by neither agent.
 
 ### 13.10 Single-email questions (per §6 step 0a — nobody sent them)
 
@@ -1332,7 +1385,12 @@ launched. **Record `get_usage` at the very start of a run** (§9.6) — this run
   or volume) of the datasheet's 80/9/11.
 - **Moso:** which provinces and which forest owners supply X-treme; whether any is under a forest-management
   certificate.
-- **BESE, GreenSand, BlueBlocks, Efnasmiðjan, PHEE:** the held list in `dossiers/md-triage.md` §7.
+- **GreenSand / ONCRA:** for the tram-line project, how many credits were issued, how many sold, and what weathering
+  fraction and horizon sit behind the 843 t figure?
+- **BESE:** composition by mass of types 1, 2 and 3, and which marine biodegradation test each passed.
+- **Nabasco:** composition, binder and EPD status of 8040; reed season, site and tonnage.
+- **Efnasmiðjan / Matís:** is the 30,000 t fresh or dry, over which area; any board property data.
+- **BlueBlocks (SeaWood), Reduco, Waardewenders, PHEE:** the remaining questions in `dossiers/md-managed-land.md` §11.
 
 ### 13.11 Additions to the checklist in §6
 
@@ -1346,3 +1404,7 @@ launched. **Record `get_usage` at the very start of a run** (§9.6) — this run
    mass (ceiling 3.67 kg CO₂ per kg of carbon), and say which modules carry the credit.
 4. Size the fan-out to the plan window; about five materials per agent.
 5. Record `get_usage` before the first request.
+6. **Waiting out a plan window costs nothing:** write the agent briefs to disk, run a background `sleep` to just past
+   the reset, and re-take `get_usage` before launching. Budget agents by materials, not by a fetch cap (§13.5).
+7. **Say what a catalogue entry is of.** Check that the primary documents cover the very grade or variant the
+   catalogue lists (Nabasco 8012 against 8040; Xiriton with and without olivine) before writing a page from them.

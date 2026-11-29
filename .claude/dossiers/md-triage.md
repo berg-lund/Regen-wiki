@@ -115,10 +115,11 @@ orders?), GreenSand (how many tonnes sold, and what verification stands behind t
 | ISOHEMP hemp blocks + hemp and straw products | **Hempcrete** page. Dun Agro, Adaptavate, Hempstatic, istraw, EcoCocon/Strotec, Faay and Studio Dørff became rows in that page's table; Strotec, Faay and Studio Dørff were verdict NO on their own |
 | Cork (Amorim, Van Avermaet, Gencork, Seacork) | **Cork** page; compounds, Seacork, Gencork and Van Avermaet are rows. Granorte and QualyCork were read in the catalogue only |
 | Moso bamboo | **Bamboo** page; N-durance and Solid Beam are rows |
-| BESE, GreenSand/Xiriton, EcoLocked/OurCarbon; Nabasco, Reduco, VoorBIJ, lupine, PHEE, SeaWood, chestnut | **Not researched this session.** Cards and the reasoning are above and in `md-cards.md`; held because the 5-hour plan window stood at 56% when the agents were ready |
+| BESE, GreenSand/Xiriton, EcoLocked/OurCarbon | **Run in a second round after the window reset** (dossier `md-mineral-habitat.md`): pages **Enhanced weathering** (GreenSand as the worked case; Xiriton as a corrective paragraph) and **BESE elements**; eLM Zero became a correction to *Biochar concrete*; OurCarbon NO |
+| Nabasco, Reduco, VoorBIJ, lupine, PHEE, SeaWood, chestnut | **Second round** (dossier `md-managed-land.md`): pages **Nabasco facade panels** (the EPD and fire report are for 8012, not the catalogued 8040) and **Lupine fibreboard**; Reduco, voorBIJ, PHEE, SeaWood and chestnut TABLE-ONLY, with the corrections listed in the dossier |
 | Urban Reef, Respyre, Leafy, FC-i | table rows only (pilots, or not found) |
 
 The headline findings that reached pages, each checked against the source document by the orchestrator:
 ISOHEMP EPD cradle-to-grave +64.42 kg CO2e/m2 against −11.45 while standing; Moso X-treme EPD −5.50 at
 production and +17.9 over all modules; Amorim insulation-board EPD declaring 4,554 kg C in 115 kg of product.
-Agent token counts: 316,227 (hemp/straw) and 306,377 (cork/bamboo). See `RESEARCH-METHODOLOGY.md` §13.6.
+Agent token counts: 316,227 (hemp/straw), 306,377 (cork/bamboo), 239,451 (managed land) and 317,238 (mineral and habitat). See `RESEARCH-METHODOLOGY.md` §13.5–13.6.
