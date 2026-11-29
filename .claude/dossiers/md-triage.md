@@ -121,5 +121,7 @@ orders?), GreenSand (how many tonnes sold, and what verification stands behind t
 
 The headline findings that reached pages, each checked against the source document by the orchestrator:
 ISOHEMP EPD cradle-to-grave +64.42 kg CO2e/m2 against −11.45 while standing; Moso X-treme EPD −5.50 at
-production and +17.9 over all modules; Amorim insulation-board EPD declaring 4,554 kg C in 115 kg of product.
+production and +17.9 over all modules; Amorim insulation-board EPD declaring 4,554 kg C in 115 kg of product (**superseded**: that was the February 2023
+version; the December 2023 update prints 51.29 kg C and keeps the −2,040 credit — see `md-cork-bamboo.md` and
+`RESEARCH-METHODOLOGY.md` §14).
 Agent token counts: 316,227 (hemp/straw), 306,377 (cork/bamboo), 239,451 (managed land) and 317,238 (mineral and habitat). See `RESEARCH-METHODOLOGY.md` §13.5–13.6.

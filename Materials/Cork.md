@@ -14,7 +14,7 @@ updated: 2026-11-29
 # Cork
 
 > [!abstract] In one sentence
-> The bark of a living oak, taken without felling the tree, from a woodland that survives because people keep using it — which is a better land story than most in this wiki and a thinner one than the marketing — with a flagship "carbon negative" insulation declaration that claims forty times more carbon than the board can physically hold.
+> The bark of a living oak, taken without felling the tree, from a woodland that survives because people keep using it — which is a better land story than most in this wiki and a thinner one than the marketing — with a flagship "carbon negative" insulation declaration whose production credit is about eleven times the carbon the same document says the board holds.
 
 ## What it is
 
@@ -43,13 +43,20 @@ The three papers beyond Bugalho were read as abstracts or in part by a research 
 
 ## The carbon claims
 
-**The insulation board.** Amorim's expanded insulation corkboard has an EPD (EPD Hub, HUB-0281, published 13 February 2023, valid to 13 February 2028, EN 15804+A2, third-party verified). The declared unit is 1 m³ with a mass of **115 kg**, and the declared GWP for production is **−2,040 kg CO₂e**. The same document lists **"biogenic carbon content in product: 4,554 kg C"**. Both were checked against the printed EPD. They do not survive arithmetic:
+**The insulation board.** Amorim's expanded insulation corkboard has an EPD (EPD Hub, HUB-0281, EN 15804+A2, third-party verified, made with One Click LCA). It was published on 13 February 2023, **updated on 20 December 2023**, and is valid to 13 February 2028. The declared unit is 1 m³ with a mass of **115 kg**. Both versions declare a GWP for production (A1–A3) of **−2,040 kg CO₂e**, of which fossil is +82.8.
 
-- 4,554 kg of carbon in 115 kg of product is **40 kg of carbon per kg of cork**. Nothing can hold more than 1 kg of carbon per kg.
-- A kilogram of carbon holds at most 3.67 kg CO₂, so 115 kg of any carbon-based material cannot store more than about 420 kg CO₂ — and at a wood-like 50% carbon, about 210 kg. The declared −2,040 is 4.8 times the ceiling; the A1 credit alone (−4,720) is 11 times.
-- Amorim's own earlier EPD (2016, expired 2021) gave **−198 kg CO₂e per m³** for the same product from the same plants — a tenth, and inside the possible range.
+*What the update changed.* The February version prints "biogenic carbon content in product, kg C 4554"; the December version prints **51.29**. The first is impossible — 40 kg of carbon per kg of cork. The second is what EN 16449 gives: the standard calculates carbon from the product's own mass and moisture, and 0.5 carbon fraction × 115 kg ÷ (1 + 12% moisture) = 51.3 kg C, or about **188 kg CO₂** stored per m³. (The standard is written for wood; applying its 0.5 carbon fraction to cork is the EPD's choice.) An earlier version of this page quoted 4,554 from a third-party copy of the February version without noticing that it had been superseded.
 
-The verifier confirmed compliance with the standard, not physical plausibility. Amorim's May 2026 datasheet still cites HUB-0281 as the basis for "negative carbon footprint". The research agent suggests a mass-balance error in the EPD's output-flow table (2,080 kg of "components for re-use", about 18 times the declared mass); that is an inference. A single email to Amorim would settle whether the number can be cited at all.
+*What the update did not change* is the −2,040, and that is now the problem:
+
+- The board is declared to hold 188 kg CO₂, and production claims a credit **about eleven times** that.
+- Module A1 books −4,720 kg CO₂ of biogenic uptake — about 1,290 kg of carbon, the carbon of roughly 2.5–3 t of cork-like biomass. A3 releases +2,590. The net, −2,120, is set against 188 in the product.
+- The life cycle does not close. EN 15804+A2 expects biogenic carbon that enters the system to leave it again, in the product at end of life or as an outflow where it leaves. The board's 188 kg is never released (C3 0.02, C4 4.6), and the biogenic modules from A1 to C4 sum to about −2,160 rather than about zero. (The balancing rule is the author's reading of EN 15804+A2, which was not opened for this page.)
+- **It is not the standing tree.** EN 16449 counts only the carbon in the product; carbon in the forest belongs in the land-use line, which here is 0.7 kg CO₂e. The EPD declares the raw material as pruning by-product.
+
+A likely explanation, which is an inference: A1 takes up the carbon of all the cork biomass entering the factories, A3 burns part of it for the autoclave steam (A1 declares 42,800 MJ of renewable primary energy used as energy), and the rest leaves as 2,080 kg of "components for re-use" — 18 times the declared mass — without its carbon being booked out. If the credit were limited to what the board holds, A1–A3 would come to roughly −100 kg CO₂e (188 stored against 83 fossil), near Amorim's own earlier EPD for the same product from the same plants (2016, expired 2021): **−198 kg CO₂e per m³**.
+
+The verifier confirmed compliance with the standard, not that the numbers balance; the February version passed with a carbon content that cannot exist. Amorim's May 2026 datasheet still cites HUB-0281 as the basis for "negative carbon footprint". One email to Amorim would settle why the −2,040 survived the December correction, and whether it can be cited at all.
 
 **The stoppers.** Amorim's commissioned studies (2020, EY; 2025, an ISO 14067 verification) give up to −309 g CO₂e per natural stopper in 2020 and −28.7 to −56.4 g in 2025. A stopper weighs on the order of 4 g (an assumption), so it cannot hold more than about 15 g CO₂ in any case. The figures therefore include **forest sequestration allocated to the stopper**. Whether that allocation is legitimate is a method choice, not a measurement on the stopper. The 2020 set is reported by Amorim as including forest carbon; the 2025 page does not say.
 
@@ -62,7 +69,7 @@ Better than most in this wiki on the one point that matters: the product is take
 ## Verification
 
 - **Forest:** FSC forest-management certification exists on part of the area (71,000 ha in 2011; the current figure was not found) — **practice-based**. The field studies are independent but single-site. No outcome-based scheme found.
-- **Product:** EPDs are **threshold-based** disclosures of modelled numbers; the HUB-0281 verifier passed a figure that is physically impossible.
+- **Product:** EPDs are **threshold-based** disclosures of modelled numbers; the HUB-0281 verifier passed a carbon content that is physically impossible (corrected ten months later) and a production credit that still does not match the corrected figure.
 - **Stopper carbon:** independent verifier, paid by the seller.
 
 ## Availability
@@ -76,7 +83,7 @@ The EPD assumes 60% of expanded board is recycled into granules and 40% landfill
 ## Caveats
 
 - This page covers cork as a crop and four products. Granorte tiles and QualyCork's floor were read in the catalogue only.
-- Carbon figures for stoppers and the insulation board are the producer's commissioned or tool-generated results. The most striking number in the cluster is a data error until Amorim says otherwise.
+- Carbon figures for stoppers and the insulation board are the producer's commissioned or tool-generated results. The board's −2,040 kg CO₂e is unexplained until Amorim says otherwise; the carbon the board itself holds, 188 kg CO₂ per m³, is the figure that survives arithmetic.
 - The Material District catalogue gives no link to any maker and gates contact behind a login; "on the market" was confirmed from the makers' own datasheets.
 
 ## Related
@@ -91,10 +98,11 @@ The EPD assumes 60% of expanded board is recycled into granules and 40% landfill
 2. Costa-e-Silva F. *et al.*, *Forest Ecology and Management* 486:118966, 2021, doi 10.1016/j.foreco.2021.118966 — abstract, via a research agent — accessed 2026-11-29.
 3. Catry F.X. *et al.*, *PLoS ONE* 7(6):e39810, 2012, doi 10.1371/journal.pone.0039810 — abstract, via a research agent — accessed 2026-11-29.
 4. Visick O.D., Adams I., Marzano F.S., Ratnieks F.L.W., *European Journal of Forest Research*, 2025, doi 10.1007/s10342-025-01770-9. https://discovery.ucl.ac.uk/10207860/1/s10342-025-01770-9.pdf — as read by a research agent — accessed 2026-11-29.
-5. EPD Hub, HUB-0281, Expanded Insulation Corkboard (ICB), Amorim Cork Insulation, 13 February 2023. https://clfbritishcolumbia.com/wp-content/uploads/2024/11/Novel-Expanded-Insulation-Corkboard.pdf (a third-party copy) — the 115 kg, −2,040 and 4,554 kg C figures located by the author — accessed 2026-11-29.
-6. Amorim Isolamentos, DAPHabitat EPD DAP 002:2016. https://cdn.shopify.com/s/files/1/0754/5684/0023/files/EPD-Korkisolering-expanded-insolation-cork-board.pdf — as read by a research agent — accessed 2026-11-29.
-7. Amorim Cork Solutions, data sheet, expanded insulation corkboard CTP-465/002, May 2026. https://amorimcorksolutions.com/media/10945/tds_expanded-insulation-corkboard_en.pdf; Amorim Cork Composites bulletin ACC.1055, July 2024, https://amorimcorkcomposites.com/media/9437/td_cpcs_visualparts.pdf — as read by a research agent — accessed 2026-11-29.
-8. Martins C.I., Gil V., "Processing–structure–properties of cork polymer composites", *Frontiers in Materials* 7:297, 2020, doi 10.3389/fmats.2020.00297 — accessed 2026-11-29.
-9. Amorim news, 17 August 2020 and 25 October 2025 (stopper carbon studies). https://www.amorim.com/en/media/news/corticeira-amorims-stoppers-have-a-negative-carbon-footprint/2240/ — as read by a research agent — accessed 2026-11-29.
-10. MaterialDistrict catalogue entries for cork-polymer-compounds-cpcs, expanded-cork-isolation, gencork-cork-surfaces, seacork (maker-supplied).
-11. Research dossier: `.claude/dossiers/md-cork-bamboo.md`.
+5. EPD Hub, HUB-0281, Expanded Insulation Corkboard (ICB), Amorim Cork Solutions, published 13 February 2023, last updated 20 December 2023 — copy of the updated version supplied to the author; 51.29 kg C, the GWP rows, the output flows and the renewable energy figures read by the author from its text — accessed 2026-11-29. The superseded February 2023 version: https://clfbritishcolumbia.com/wp-content/uploads/2024/11/Novel-Expanded-Insulation-Corkboard.pdf (a third-party copy; "last updated date 13 February 2023", 4,554 kg C, the same GWP figures) — re-opened by the author — accessed 2026-11-29.
+6. CEN, EN 16449:2014, *Wood and wood-based products — Calculation of the biogenic carbon content of wood and conversion to carbon dioxide*, §4–5 and Annex A (iTeh preview of SIST EN 16449:2014) — read by the author — accessed 2026-11-29.
+7. Amorim Isolamentos, DAPHabitat EPD DAP 002:2016. https://cdn.shopify.com/s/files/1/0754/5684/0023/files/EPD-Korkisolering-expanded-insolation-cork-board.pdf — as read by a research agent — accessed 2026-11-29.
+8. Amorim Cork Solutions, data sheet, expanded insulation corkboard CTP-465/002, May 2026. https://amorimcorksolutions.com/media/10945/tds_expanded-insulation-corkboard_en.pdf; Amorim Cork Composites bulletin ACC.1055, July 2024, https://amorimcorkcomposites.com/media/9437/td_cpcs_visualparts.pdf — as read by a research agent — accessed 2026-11-29.
+9. Martins C.I., Gil V., "Processing–structure–properties of cork polymer composites", *Frontiers in Materials* 7:297, 2020, doi 10.3389/fmats.2020.00297 — accessed 2026-11-29.
+10. Amorim news, 17 August 2020 and 25 October 2025 (stopper carbon studies). https://www.amorim.com/en/media/news/corticeira-amorims-stoppers-have-a-negative-carbon-footprint/2240/ — as read by a research agent — accessed 2026-11-29.
+11. MaterialDistrict catalogue entries for cork-polymer-compounds-cpcs, expanded-cork-isolation, gencork-cork-surfaces, seacork (maker-supplied).
+12. Research dossier: `.claude/dossiers/md-cork-bamboo.md`.
