@@ -133,6 +133,7 @@ The mechanism is plausible — much methane travels out of the sediment through 
 - [[Extractive aquaculture]] · [[Havskoloni Helsingborg]] — the same idea applied to mussels, in the same sea
 - [[Conservation grazing]] — another practice where the management is the point and the material is the by-product
 - [[Peat]] — reed products are repeatedly proposed as the peat replacement
+- [[Ponda BioPuff]] — the same wetland logic with the opposite harvest: bulrush seed heads cut in September or July, the stems left standing, so almost no nutrients leave the field
 
 ## Sources
 

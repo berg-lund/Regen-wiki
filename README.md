@@ -69,6 +69,12 @@ What actually comes out, and whether you can specify it in a project.
 - **[[Reed - Phragmites]]** — thatch, panels and boards from winter-cut common reed; the nutrient-removal case that sells it belongs to the summer cut, which cannot be built with
 - [[Reed - Arundo donax]] — the other plant called "reed": the Egyptian and Mediterranean building species, recorded in enough detail to build from and with nothing measured
 - [[Typha]] — the invasive cattail of the Senegal River as board, block and thatch; the only Sahelian restoration material with a measured property and a named maker, and still nothing you can buy
+- **[[Ponda BioPuff]]** — bulrush seed-head fluff from rewetted English peat, as jacket insulation; 60% bulrush and 40% recycled polyester in the one place the blend is published, and a carbon figure that is mostly the credit for rewetting
+- **[[SÖKTAŞ regenerative cotton]]** — the one published soil dataset behind any regenerative fibre claim here: a single 5 ha plot in Turkey, no control, a topsoil gain only, and a project the brand says ended in 2024
+- [[Bananatex]] — abacá canvas, certified for its chemistry; the reforestation claim has no site and no measurement
+- [[Mylo]] — the mycelium leather launched in 2018, discontinued in 2023, and still described as current in its flagship customer's 2025 report
+- [[Kelsun]] — a kelp-alginate fibre whose maker has never said which kelp, and went into Chapter 11 in June 2026
+- [[Plant-waste leathers]] — apple and grape "leather": a minority of dried fruit waste in a polyurethane matrix
 - *(still wanted, from the practices above: hazel rods, cleft chestnut, clear-cut-free sawn softwood)*
 
 ### Organizations
@@ -86,6 +92,8 @@ Companies, cooperatives and institutions doing this now.
 - [[Cultural Fire Management Council]] — Yurok-led; holds the permits, plans and liability so families can legally burn their own land
 - [[Borderlands Restoration Network]] — Arizona dryland restoration at $3.2M a year, publishing outputs and no outcomes
 - [[Saguaro Juniper]] — a forty-year covenant community whose ecological record is three unpublished transects and photographs that predate its arrival
+- **[[Stella McCartney]]** — a fashion brand's list of thirty "innovative" materials, audited: six with pages, almost none with a recipe, and a 2025 report showing polyurethane as its second most-used material
+- [[regenagri]] — a farm-practice scoring scheme on many regenerative cotton and wool labels; no soil gain required, soil sampled to 30 cm
 - **[[Pan-African Agency for the Great Green Wall]]** — four technical staff and USD 6.8 million in nine years, holding the books on a USD 33 billion programme, and an audit requested in 2018 that nobody can show was ever done
 
 ### Projects
@@ -119,7 +127,7 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
+*Front end:* [[Paludiculture]] · [[Agroforestry]] · [[Roundwood construction]] · [[Hempcrete]] · [[Bamboo]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
 > It is the most-linked gap in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
@@ -140,7 +148,7 @@ Several pages here turn on the same distinction, and it is the most useful thing
 
 | | What it certifies | Example |
 | --- | --- | --- |
-| **Practice-based** | That a named practice was followed | Most organic and sustainability certification; [[Lübeck Model]] — FSC and Naturland |
+| **Practice-based** | That a named practice was followed | Most organic and sustainability certification; [[Lübeck Model]] — FSC and Naturland; [[regenagri]] |
 | **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
 | **Threshold-based** | That the physical product meets measured limits — composition, not consequence | [[European Biochar Certificate]]; [[Durable carbon removal]] credits |
 | **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]]; [[Climate Beneficial cotton]] |
@@ -167,6 +175,8 @@ The fourth is the closest thing in this wiki to real external certification, and
 **Sometimes there is no scheme at all, and that is worth saying out loud.** Added 2026-11-27, from the phytoremediation cluster. Every other topic in this wiki has *something* — a mark, a standard, a protocol to criticise. [[Phytoremediation]] has none: no certificate, no credit, no threshold for an outcome, anywhere. Sites are judged against regulatory soil or water limits, and the measuring is done by the project team, the responsible party's consultants, or the researchers whose grant depends on the answer. **No independent re-measurement of any phytoremediation site was found.** A field with forty years of literature and no verification infrastructure is a different problem from a field with bad verification, and the questions below do not catch it — so ask a prior one: *is there a scheme here at all?*
 
 **Apparatus is not verification, and the sixth row is what that looks like.** Added 2026-11-27, from the Great Green Wall. The opposite error to the one above: a programme with no certificate and no credit, but with a published indicator set, agreed definitions, a public dashboard, partner sign-off and the word *validated* on the cover of its central document. None of the five original rows fitted, because all five describe someone checking something. Here nobody does. Projects report to governments, governments report to the agency, the donors funding the work sign off on the aggregate, and the dashboard acquires authority from being a dashboard. **"Validated" means the definitions were agreed and the funders accepted the totals.** The failure differs from first-party certification in a way worth holding onto: a first-party scheme at least has one body you can name and hold responsible, whereas a report-based system distributes the reporting across everyone with an interest in the answer and leaves no one accountable for it. The UNCCD's own 2023 reviewer named the missing piece in two words — "standardised and verified". See [[Harmonized Results Management Framework]].
+
+**A certificate on the material is not a certificate on the land.** Added 2026-11-29, from the [[Stella McCartney]] materials audit. Across thirty materials the marks that actually appear — Cradle to Cradle, the Global Recycled Standard, bio-based content labels, vegan verification, OEKO-TEX — certify chemistry, recycled content or the absence of animal DNA in the finished product. They sit in the threshold-based row and say nothing about the soil, water or habitat the biological input came from. [[Bananatex]] and [[Ponda BioPuff]] are the clearest cases: both certified, neither with a measured outcome on the land. The land-side schemes that do appear ([[regenagri]], NATIVA's protocol) are practice-based, and the one soil dataset, [[SÖKTAŞ regenerative cotton]], is a single plot.
 
 **Measuring is not detecting.** A scheme can send people back to the land with a soil probe and still be incapable of detecting the change it certifies. Detecting a real soil-carbon change can take 11 to 71 years; single-field estimates routinely show gains and losses that are not there; and in one long-term trial, sampling to the 30 cm depth that credit protocols require **reversed the sign** of the result. See [[Soil carbon verification]].
 

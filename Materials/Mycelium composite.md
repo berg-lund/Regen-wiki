@@ -92,6 +92,16 @@ The whole point of the page, so stated plainly:
 - **Landfill: bad.** Anaerobic decomposition of organic material produces methane. This is the likely fate of most of it.
 - **Soil improvement beyond carbon return: unproven.** Treat as a marketing claim until someone publishes a trial.
 
+## Mycelium as a leather alternative: a different material
+
+*Added 2026-11-29, from the [[Stella McCartney]] materials audit.* "Mycelium" is also the word on a family of leather-alternative textiles, and nothing above transfers to them.
+
+- **[[Mylo]]** (Bolt Threads) is a thin mat of mycelium harvested from a substrate that is then composted — so the substrate is *not* in the product — combined with 15% lyocell, tanned, dyed and finished with polyurethane. The brand's own page says it is "not yet biodegradable". The maker discontinued it in early 2023 and no longer operates.
+- **Hydefy** (Fynder Group) is a fermented fungal powder compounded with sugarcane polymers, extruded and finished with silicone and bio-polyurethane. No composition has been published.
+- **YATAY M** is a coated fabric whose product label reads "100% polyester"; the mycelium share and supplier are undisclosed.
+
+This page's statements that the material has "no petrochemical binder" and is certified home-compostable describe Ecovative-type moulded parts. The leather-grade products have a polymer finish, and **no end-of-life test of any kind was found for any of them**. Mylo's technology was reportedly developed in partnership with Ecovative, which makes the page's own producer upstream of a discontinued product.
+
 ## Caveats
 
 - **Mode confusion.** See [[Regenerative end of life]]: this is a mode 1 material. Specifying it where durability matters — the coffin application is the edge case — asks it to do a job it is designed to fail at.
@@ -104,6 +114,7 @@ The whole point of the page, so stated plainly:
 - [[Recompose]] — the same market, the same unproven soil claim, better underlying data
 - [[Hempcrete]] — the other hemp-hurd building material, and the direct competitor for the same feedstock
 - [[Climatex Lifecycle]] — the earlier attempt at the same idea in textiles
+- [[Mylo]] — the mycelium leather alternative, discontinued 2023
 - [[Mycoremediation]] · [[Biocomposite]]
 
 ## Sources

@@ -26,6 +26,14 @@ and audit each document against *itself*, not only against its later editions.
 evidence came from a dashboard that both the agent and the orchestrator had written
 off as unreachable because a plain fetch returned an empty page.
 
+**Extended again on 2026-11-29 (§12) after a brand's list of thirty "innovative
+materials".** The case where the corpus is a *company's marketing page* and the
+evidence is with the makers. If the request is "go through the materials on this page
+and add the ones that fit", read §12: it carries the one question that changed every
+verdict — *what is it made of, by mass, according to three sources?* — and the
+observation that the brand's own annual report is the cheapest audit instrument in
+the run.
+
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
 This is a working note for future sessions, not a style guide. For how pages should
@@ -216,6 +224,10 @@ they confirmed.** That asymmetry is the method working, not failing.
    - **Wide question, few or no sources → §10.** Cluster the question by where in the
      chain it bites, fan out one agent per cluster with `prompts/OPENWEB.md`, and
      re-fetch the two or three load-bearing numbers yourself before writing.
+   - **A brand or retailer's list of materials, to be filtered for the wiki → §12.**
+     Harvest the list's pages and the brand's annual report, fan out one agent per
+     material family with `prompts/BRAND-MATERIALS.md`, and ask every material for
+     its composition by mass from three sources.
    - A website → **§8**. A transcript back-catalogue → **§2**.
    - **A website under about a hundred pages → §11.** Harvest it, strip the
      boilerplate, read the substantive pages yourself, and spend nothing on triage.
@@ -955,3 +967,179 @@ Three technique notes worth keeping:
    have mislabelled others; a second pass walking `parentElement.previousElementSibling`
    gave clean attribution, and the two agreed. **Two independent extractions of the
    same table is cheap insurance when the numbers are going on a page.**
+
+---
+
+## 12. Sixth run: a brand's list of materials (Stella McCartney, 2026-11-29)
+
+**Corpus:** one URL — a fashion brand's sustainability page listing about thirty
+"materials and innovation" — plus the 38 pages it links, two annual reports, and, from
+the user, one worked example (Ponda BioPuff) with a question attached. **Result:** 6
+new material pages, 1 brand page, 1 scheme page, 7 edits to existing pages, 6
+dossiers, a new agent contract, and one premise in the request corrected (the
+material is not reed). The user's example was the method: *the brand and the maker did
+not give the composition; a trade catalogue did, and it changed the story without
+ending it.*
+
+This is a §10 shape (broad question, fan-out by family) fed by a §11 harvest (a small
+site, mined for its link index and its PDFs). What is new is what the unit of work is:
+**not a topic, a programme or a corpus, but a list of claims made by a buyer, each of
+which has a maker, a certifier and a status that the buyer's page does not carry.**
+
+### 12.1 Harvest the list, then the annual report — both for nothing
+
+`scripts/harvest-site.js` takes a sitemap. There was none for a hand-picked set of 39
+URLs, so a throwaway `<urlset>` of `<loc>` lines was built from the page's own links
+(extracted from the live DOM in the browser pane, because the page is script-rendered)
+and fed to the same script. 39 pages, 4,496 links, 5 PDFs, zero model tokens. Plain
+`curl` with **no custom user agent** returned HTTP 200 on the brand site and on every
+maker and charity page used; no site that returned 200 needed anything else.
+
+**Shape check, per file:** every page came back at about 2,300 words, because the
+site has no `<main>` element and the whole navigation was captured. After the §8.1
+boilerplate pass (`scripts/strip-boilerplate.js`, new, lines repeated across >15% of
+files) the pages fell to 240–900 words each. Without the pass an agent would have read
+the same 2,000 words of menu 38 times.
+
+### 12.2 The brand's own annual report is the audit instrument
+
+The 57,000-word *Sustainability Statement 2025* was `pdftotext`-ed **twice**: with
+`-layout` (multi-column, jumbled) and without (readable). A dozen greps — for the
+material names, for "regenerative", for "target" — produced the facts that the pages
+on the brand's own site contradict:
+
+- the SÖKTAŞ regenerative-cotton project **"has now been completed"** (the brand page
+  still reads as live);
+- **23.8% of 2025 cotton was still conventional** (4,693 of 19,727 kg) against a
+  pledge to have none;
+- **polyurethane is the second most-used material by weight**;
+- Mylo, discontinued in 2023, is **listed as a current mitigation action**;
+- seaweed fibre is listed as a **negative actual impact** — two pages away from the
+  brand page saying it "improves the health of our ecosystems".
+
+None of this needed an agent. It is §11.3's rule again: **read one organisation
+against itself.** A company's marketing page is the latest version of claims whose
+earlier and later versions are in its own reports.
+
+### 12.3 The standing question: composition by mass, three sources
+
+`prompts/BRAND-MATERIALS.md` (adapted from `OPENWEB.md`) replaced the phytoremediation
+yield questions with six, and the first did the work: *what is it made of, by mass,
+according to (a) the brand, (b) the maker and (c) an independent catalogue, patent,
+certifier or LCA — and report every disagreement.* The answer, across five clusters,
+was **that nobody publishes it.** Where it surfaced it came from a patent
+(apple: "at least 35% polymer"), a university LCA (apple: 39/24/26% fruit, over half
+fossil polymer), a retailer (grape: 78/22), a trade catalogue (BioPuff: 60/40) or a
+patent example worked through (MIRUM: ~50% rubber, ~35% cork). **The pattern — a
+bio-based fraction in a fossil matrix — was visible only because the same question
+was put to every material.**
+
+Corollary: a catalogue listing with a "request a sample" button routed to the maker is
+**first-party content in an independent venue**. The page says so.
+
+### 12.4 Costs (measured)
+
+| Phase | Model | Tokens |
+| --- | --- | --- |
+| Harvest, boilerplate strip, 2 PDFs to text | none (scripts) | **0** |
+| Ponda BioPuff research (about 15 fetches, 9 searches), Statement 2025 audit | Opus (orchestrator) | — |
+| **Five parallel deep dives** | Sonnet ×5 | **1,068,553** (176,612 · 191,844 · 213,633 · 237,744 · 248,720) |
+| Verifying load-bearing sources myself | Opus (shell, 4 fetches) | ~0 |
+| Reading 5 dossiers selectively (32,690 words on disk), writing 8 pages and 7 edits | Opus (orchestrator) | — |
+| **Session context at the end** | | **388,181** |
+| **Plan limit, 5-hour window** | | **3% → 43%** |
+| **Plan limit, weekly** | | **0% → 8%** |
+
+Per-agent tool calls: 61, 67, 68, 91, 107 — and again **call count did not predict
+value** (the cheapest agent, plant fibres, found the Catanduanes/Tboli correction; the
+dearest, fungal leathers, found the Mylo S-1 quotation). The §3 rule of thumb of about
+200k tokens per cluster held for a **fourth** run (mean 214k).
+
+**The 25-fetch cap in the contract was not obeyed**: two agents reported about 40
+external calls each, mostly 403s and retries. A cap stated in a brief is a wish.
+Next time, say *"stop after two failed fetches to the same host; do not retry with a
+different tool"* — that is what the overrun actually was.
+
+### 12.5 What produced the value
+
+- **The user's example, taken seriously.** The request was a single case — BioPuff —
+  and a method for judging it. Doing that one by hand first (three sources for
+  composition; the maker's partners for the harvest) is what produced the contract
+  every agent then used. **Do the worked example yourself before briefing anyone.**
+- **Correcting the premise in writing, from the first source.** "Reed" was
+  *Typha latifolia*; the fibre was the seed head, not the stem; so the nitrogen-timing
+  finding from the reed work did not transfer, and the page says why instead of
+  answering "yes, probably". Five agents corrected **at least six more premises in my own
+  brief** — a wrong region (Bananatex is Catanduanes, not Tboli Mindanao), a wrong
+  fibre ("cellulose" seaweed; it is alginate), a wrong product (no PHA eyewear is
+  documented), a wrong developer (Frumat, not Mabel), a wrong maker (YATAY is a
+  polyurethane company's trademark, not a mycelium start-up), a wrong cause (the
+  polyester/PU history belongs to Piñatex, not Piñayarn). **Briefs written from memory
+  about a field full of start-ups are wrong about a third of the time. Mark them
+  "from memory, verify" and let agents contradict.**
+- **Re-opening an agent's headline source.** The SÖKTAŞ paper's open-access abstract
+  took one call and corrected the dossier: the 15–30 cm layer's loss is
+  **non-significant**, not "lost carbon", and there were four sampling dates, not
+  three. The agent's summary was right on direction and wrong on strength, in the
+  direction of the finding it liked. Same lesson as §4: a reported finding is a lead.
+- **Letting the verdicts be mostly "no".** The agents recommended a page for six of
+  about 38 materials (SÖKTAŞ, regenagri, Bananatex, Raffia, Mylo, Kelsun) and one
+  comparative page for a seventh group (plant-waste leathers); I wrote all but Raffia,
+  which stayed a table row because every claim on it was unsupported. Refusals were
+  correct again and are recorded in the brand page's table, which is where a "no"
+  belongs.
+- **One question asked of every material: is it still on sale, with a dated source?**
+  It surfaced Mylo (discontinued 2023, "no longer operating" 2026), Kelsun (maker in
+  Chapter 11, June 2026), SÖKTAŞ (project completed), the BioPuff Cradle to Cradle
+  listing (404; snippet says valid to November 2024). The brand page carries none of it.
+
+### 12.6 What to do differently
+
+- **Brief for the arithmetic, not only the sources.** The best findings were
+  arithmetic: 21.4 vs 22.5 t CO2e/ha (BioPuff's headline is the rewetting credit);
+  more than half fossil polymer in all three apple grades; a −4.16 kg CO2e/kg figure
+  larger than carbon can hold; 13× not "24×"; 85% + 15% already summing to 100% before
+  a polyurethane finish. Each took one line. The contract's "multiply out" rule
+  produced them; the brief should name the units to convert.
+- **Do not let agents paraphrase PDFs.** Two agents had to reassemble the
+  multi-column Statement by hand and both flagged that their quotations need
+  re-checking. Give agents the `-layout`-free extraction as well.
+- **Ask a question about 'the brand's current documents' early.** The Mylo finding
+  (still listed in 2025–26) came from one grep that a brief should have asked for.
+- **Do not spend an agent on a recycled-materials row.** Recycled nylon, cashmere and
+  metals were not researched, correctly: the wiki's test is whether it gives
+  something back.
+
+### 12.7 What this run could not reach
+
+HTTP 403, not worked round: **PeerJ** (the SÖKTAŞ paper's own page and review
+history — Europe PMC's open-access copy was used instead); **SEC EDGAR** for Bolt
+Threads' S-1 (the quotation about Mylo is from an agent's reading); the Keel Labs
+bankruptcy docket; the Soils for Life case study of the NATIVA farm (the likeliest
+source of real soil data on a wool farm in the cluster); Textile Exchange, UNECE,
+Farm Weekly and several trade publications; the Cradle to Cradle registry (404).
+Several corporate-status facts (Bolt's delisting, Spiber's restructuring) rest on
+search-result summaries and are marked so on the pages. **Not researched**: recycled
+fibres, metals, paper and packaging, organic cotton and wool beyond NATIVA.
+
+### 12.8 Single-email questions (per §6 step 0a — nobody sent them)
+
+- **Ponda:** the blend; yield per hectare of fibre; target harvest window; whether the
+  Cradle to Cradle certificate is current.
+- **SÖKTAŞ:** whether regenerative farming continues, and on how many hectares.
+- **Keel Labs' trustee:** which kelp, from where.
+- **Stella McCartney:** how many kilograms or metres of each innovative material were
+  bought in 2025.
+
+### 12.9 Additions to the checklist in §6
+
+0. A brand's list of materials → this section. Do the worked example by hand first.
+1. Build a URL-list "sitemap" and reuse `harvest-site.js`; strip boilerplate; check
+   words per file.
+2. Extract the brand's annual report twice (with and without `-layout`) and **grep it
+   against its own marketing page**: completed projects, targets missed, discontinued
+   products still listed.
+3. Ask every material: composition by mass from three sources; still on sale, dated.
+4. Re-open each dossier's headline source yourself (abstract is enough) before the
+   page leans on it.
+5. Write a brand page whose table is the audit; refusals belong there, not in pages.

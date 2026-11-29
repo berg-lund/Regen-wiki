@@ -20,6 +20,8 @@ updated: 2026-11-27
 > This wiki already separates two plants called "reed" — [[Reed - Phragmites]] (common reed, the Baltic thatching and panel material) and [[Reed - Arundo donax]] (giant reed, the Mediterranean building species). *Typha* is a fourth-order confusion: not a grass at all, but a cattail or bulrush, sometimes sold as "reed mace".
 >
 > **Nothing on the Phragmites page transfers here.** The cut seasons, bulk densities, thatch durability and nutrient-removal arithmetic there are for a different plant in a different climate with a different harvest. What follows is what was found for *Typha*, which is much less.
+>
+> *Added 2026-11-29:* this page is about *Typha australis* cut for building. A different species, *Typha latifolia*, is grown in England on rewetted peat for the **seed-head fluff** in a jacket insulation — see [[Ponda BioPuff]]. It is a different plant part, harvest and market again, and its harvest, unlike a reed cut, takes the seed heads and leaves the stems standing.
 
 ## Where it comes from
 
