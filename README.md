@@ -220,7 +220,8 @@ It is the largest cluster in the wiki and the pages are deliberately non-overlap
 - **People are recorded sparingly.** `People/` is not a directory of everyone interviewed. A person gets a page only when their work recurs across the wiki's topics *and* naming them explains something the topic pages cannot — the researcher whose funding arrangement is the verification story, the expert who reaches opposite conclusions about two claims usually bundled together. The template's "Why they are here" section is a gate; if the page would only repeat a practice page, it should not exist.
 - **Record corrections rather than making them silently.** When evidence shows an existing page is wrong, fix it *and* leave a dated sentence saying what it previously said and why it changed. A wiki that edits its mistakes invisibly is asking to be trusted on exactly the question it is dodging.
 - **Templates** live in `Templates/` — one per page type. In Obsidian: Settings → Templates → set the folder to `Templates`, then insert with the Templates command.
-- **Frontmatter** drives everything. Keep `type`, `tags`, `status` and `updated` accurate — they're what make Dataview queries possible later.
+- **Frontmatter** drives everything. Keep `type`, `tags`, `status` and `updated` accurate — they're what make Dataview queries possible later, and what the [published site](#published-site) shows and searches.
+- **Frontmatter must be valid YAML.** Obsidian forgives a second `: ` inside an unquoted value; the site build does not, and a page that fails stops the whole site from updating. When a value contains `: ` or starts with a quote or bracket, wrap it in double quotes.
 - **`status`**: `stub` → `draft` → `developed`. Most pages start and stay stubs, and that's fine.
 - **Link generously**, including to pages that don't exist yet. An unresolved `[[link]]` is a to-do list entry, not an error.
 - **Sources are not optional.** Every page ends with a numbered source list: author, title, publication, year, full URL, access date. A claim without a source is a claim the wiki can't defend.
@@ -239,3 +240,7 @@ It is the largest cluster in the wiki and the pages are deliberately non-overlap
 ## Backup
 
 This vault is a git repository. See the commit history for the record of changes.
+
+## Published site
+
+Every merge to `main` rebuilds a read-only copy of this wiki at <https://berg-lund.github.io/Regen-wiki/> (explorer, backlinks, graph view, and search over titles, body text, tags and frontmatter). It is built with [Quartz](https://quartz.jzhao.xyz) by `.github/workflows/pages.yml`; the site config and the small script that makes frontmatter searchable are in `.github/quartz/`. Nothing in the vault needs to change for the site to update. To upgrade Quartz, change `QUARTZ_REF` in the workflow.
