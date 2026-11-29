@@ -271,4 +271,4 @@ Conversion: 1 mg/kg × 2.6 × 10⁶ kg = 2.6 kg/ha.
 16. UK Government (Coal Authority), "Wheal Jane mine water treatment scheme", case study. https://www.gov.uk/government/case-studies/wheal-jane-mine-water-treatment-scheme – accessed 2026-11-27.
 17. Scioto Valley Guardian, "TCE contamination at Piketon Atomic Plant: EPA reviews DOE groundwater treatment report", 13 February 2025. https://sciotovalleyguardian.com/2025/02/13/tce-contamination-at-piketon-atomic-plant-epa-reviews-doe-groundwater-treatment-report/ – local news; accessed 2026-11-27.
 
-Also read in full for conventions only: D:\wiki\Regen\README.md; Concepts\Soil carbon verification.md; Concepts\Regenerative end of life.md.
+Also read in full for conventions only: README.md; Concepts\Soil carbon verification.md; Concepts\Regenerative end of life.md.

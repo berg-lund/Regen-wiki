@@ -8,14 +8,14 @@ The catalogue entry is maker-supplied copy in an independent venue: first-party 
 measurement. The evidence is with the maker, the certifier, the test lab and the land.
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
-Do not create, edit or touch any file under `D:\wiki\Regen\`. Do not run git commands. Your only
+Do not create, edit or touch any file under `<wiki>\`. Do not run git commands. Your only
 output is one dossier file in the scratchpad, plus a short summary message. **Write the dossier
 skeleton to disk before you do anything you might not finish, and fill it as you go** — a hand-back
 can fail; a file survives.
 
 ## The wiki you are feeding
 
-Read `D:\wiki\Regen\README.md` first (conventions, verification taxonomy, end-of-life modes), then the
+Read `<wiki>\README.md` first (conventions, verification taxonomy, end-of-life modes), then the
 existing pages named in your assignment. The wiki's standing test: *does this give something back to
 the ecosystem it came from?* "It's just less bad" is a legitimate finding. **"Does not fit the wiki"
 and "no numbers published" are legitimate verdicts** — say so rather than stretch.

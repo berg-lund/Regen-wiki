@@ -1,5 +1,5 @@
+param([Parameter(Mandatory)][string]$root)  # output folder, e.g. <scratchpad>\fe
 $ErrorActionPreference = "Stop"
-$root = "C:\Users\jonat\AppData\Local\Temp\claude\6c094cd7021755d0\9cb4c275-b2aa-485f-bf7e-d53e89ed385f\scratchpad\fe"
 $raw = Join-Path $root "raw"
 New-Item -ItemType Directory -Force -Path $raw | Out-Null
 
