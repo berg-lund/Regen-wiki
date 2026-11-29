@@ -39,7 +39,8 @@ the list is too big to read and its own tags do not measure what you want. If th
 products on this marketplace that fit", read §13: **run the census and show the user the counts before
 choosing scope** (the plan's estimate was off by 3×), filter on two separate axes, and read the product's
 own audit instrument — for building products, the EPD's module table, where a verified declaration put
-4,554 kg of carbon in 115 kg of cork.
+4,554 kg of carbon in 115 kg of cork. *(That was a superseded version, which the run did not notice; the current
+one says 51.29 kg and keeps a credit eleven times larger — §14, which is why "check the version" is now in §6.)*
 
 Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
 
@@ -260,6 +261,11 @@ they confirmed.** That asymmetry is the method working, not failing.
 7a. **Make every document's own numbers sum, and convert every unit, before quoting
    it.** Drift between editions is the obvious audit; contradictions *inside* one
    report are the cheaper one and nobody else has looked. (Added 2026-11-27 from §11.)
+   **First confirm it is the current edition**: read the cover's "last updated" line and,
+   for a third-party copy, ask whether a later version exists before calling a number
+   wrong. For an EPD, check that biogenic carbon in product matches EN 16449
+   (0.5 × dry mass) *and* that the biogenic GWP modules balance to about zero across
+   A1–C4. (Added 2026-11-29 from §14.)
 7b. **Open the dashboard.** If the subject publishes a live portal, read it in a
    browser and pull its tables from the DOM, however empty a plain fetch came back.
    On the GGW run this took fifteen minutes and beat 80,000 words of PDFs. (§11.10.)
@@ -1379,8 +1385,9 @@ launched. **Record `get_usage` at the very start of a run** (§9.6) — this run
 
 ### 13.10 Single-email questions (per §6 step 0a — nobody sent them)
 
-- **Amorim Cork Insulation:** does HUB-0281 really declare 4,554 kg of carbon in 115 kg of board, and is it
-  a data-entry error? (Decides whether the figure can be cited at all.)
+- **Amorim Cork Insulation:** ~~does HUB-0281 really declare 4,554 kg of carbon in 115 kg of board?~~
+  Answered from the document itself (§14): corrected to 51.29 kg C in December 2023. The question is now why
+  the −2,040 kg CO₂e credit survived that correction.
 - **IsoHemp:** hectares and farm count behind 1.25 million blocks; any farm-side certificate; the basis (mass
   or volume) of the datasheet's 80/9/11.
 - **Moso:** which provinces and which forest owners supply X-treme; whether any is under a forest-management
@@ -1408,3 +1415,63 @@ launched. **Record `get_usage` at the very start of a run** (§9.6) — this run
    the reset, and re-take `get_usage` before launching. Budget agents by materials, not by a fetch cap (§13.5).
 7. **Say what a catalogue entry is of.** Check that the primary documents cover the very grade or variant the
    catalogue lists (Nabasco 8012 against 8040; Xiriton with and without olivine) before writing a page from them.
+
+---
+
+## 14. Eighth run: a reader's correction, two supplied PDFs (cork EPD, 2026-11-29)
+
+**Corpus and shape.** No corpus. The user challenged one number on `Materials/Cork.md` — "4,554 kg C" in Amorim's
+insulation-board EPD — and supplied two PDFs: the EPD as they had downloaded it, and the iTeh preview of
+EN 16449:2014. They also linked a One Click LCA help article. Same shape as §9: few sources, no subagent
+fan-out, the orchestrator reads everything itself.
+
+### 14.1 What happened
+
+- The user's copy says "last updated 20 December 2023" and prints **51.29 kg C**. The copy §13 read (CLF
+  British Columbia's mirror) says "last updated date 13 February 2023" and prints **4554**. Both were
+  re-extracted with `pdftotext -layout` and grepped; every GWP row is identical between them.
+- So §13 read its copy correctly and still got it wrong: it called a superseded figure "physically
+  impossible" and a "data error until Amorim says otherwise", and the page carried that for a day. The
+  re-check in §13.7 located the number in the PDF's text, which proved it was printed, not that it was current.
+- 51.29 is EN 16449 §5 formula 1 with its defaults: 0.5 × 115 kg ÷ (1 + 12/100) = 51.3 kg C ≈ 188 kg CO₂. The
+  standard counts the product's own volume, density and moisture; there is no term for the standing tree.
+- The real problem survived the correction: A1–A3 GWP-total is still −2,040, about 11 times the 188 kg CO₂ the
+  board holds. A1 biogenic −4,720, A3 +2,590, C3/C4 near zero, A1–C4 biogenic sum ≈ −2,160 instead of ~0. The
+  likely route — all incoming biomass credited in A1, part burned for steam in A3, 2,080 kg "components for
+  re-use" leaving A3 without its carbon booked out — is an inference, labelled so on the page.
+
+### 14.2 Costs (measured)
+
+| Item | Tokens |
+| --- | --- |
+| Web-fetch agent: One Click LCA article + iTeh catalogue page | 14,578 |
+| Web-fetch agent: CLF PDF (returned compressed streams, unreadable; the harness kept the bytes, `pdftotext` read them) | 36,946 |
+| Session context after the answer, the page rewrite, the dossier and methodology edits | ~142,000 |
+| Plan limit, 5-hour window, at the point of writing this section | 6% (start not taken — again) |
+
+The two supplied PDFs cost nothing beyond reading their text (~700 lines). The iTeh catalogue page had no
+standard text; the downloaded preview held all of §4–5 and Annex A, which was enough.
+
+### 14.3 What produced the value
+
+- **The user's own copy of the document.** It was the only source that carried the update date. Neither the
+  research agent nor the orchestrator in §13 looked for a later version, and the EPD Hub registry was never opened.
+- **The supplied standard.** Two pages of EN 16449 settled the "is it the tree?" question outright.
+- **Not the vendor article.** One Click LCA's help page explains the formula for wood and says "manufacturing
+  waste is excluded", but says nothing about cork, the −1/+1 balance, or co-products.
+
+### 14.4 What to do differently
+
+1. **Read the cover date before calling a number wrong**, and on a third-party mirror assume a later version may
+   exist. Now §6 step 7a.
+2. **Run both EPD checks, not one**: biogenic content against EN 16449 *and* the biogenic modules against a zero
+   balance. §13 ran only the first, so when the content was fixed, the remaining inconsistency had not been written down.
+3. **When the web-fetch agent returns compressed PDF streams, read the harness-saved file with `pdftotext`**
+   rather than re-fetching. It took one command.
+
+### 14.5 What this run could not reach
+
+- EN 15804+A2 itself (not opened). The page says the balancing rule is the author's reading of it.
+- The EPD Hub registry record for HUB-0281 (not tried), so it is unknown whether a third version exists, or
+  what the December 2023 update's change log says.
+- Why −2,040 survived the correction. A single email to Amorim (§13.10, reworded).

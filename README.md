@@ -77,7 +77,7 @@ What actually comes out, and whether you can specify it in a project.
 - [[Kelsun]] — a kelp-alginate fibre whose maker has never said which kelp, and went into Chapter 11 in June 2026
 - [[Plant-waste leathers]] — apple and grape "leather": a minority of dried fruit waste in a polyurethane matrix
 - **[[Hempcrete]]** — a hemp-and-lime block that is on sale, approved and carries a verified EPD: −11 kg CO₂e per m² while the wall stands, +64 cradle to grave, and nothing measured on the farms
-- **[[Cork]]** — bark taken from a tree that stays, in a woodland that depends on the harvest; and an insulation EPD that declares forty times more carbon than the board can hold
+- **[[Cork]]** — bark taken from a tree that stays, in a woodland that depends on the harvest; and an insulation EPD whose production credit is eleven times the carbon it says the board holds
 - **[[Nabasco facade panels]]** — a reed cladding that is 11.5% reed and 31.4% polyester resin by mass, with a reviewed EPD and an accredited fire test, and no claim about the reedbed
 - [[Lupine fibreboard]] — an invasive legume Iceland planted on purpose, now 299 km², and a prototype board whose "30,000 t a year" works out to about 1 t per hectare
 - [[BESE elements]] — a starch-polymer reef scaffold: independently measured to degrade over years, not months, and not yet shown to host more life than rock or shell

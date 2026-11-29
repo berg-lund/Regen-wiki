@@ -5,6 +5,18 @@ Research question: which of these catalogue materials are on the market, what ha
 Scope researched: CORK = cork-polymer-compounds-cpcs (Amorim Cork Composites), expanded-cork-isolation (Kurkfabriek van Avermaet), gencork-cork-surfaces (Sofalca), seacork. BAMBOO = moso-bamboo-x-treme-cladding, moso-bamboo-n-durance-cladding, moso-bamboo-solid-beam (Moso International, NL). Not researched beyond the catalogue text: rusticork / tradition (Granorte), qualycork-park-slope.
 Downloaded PDFs: `...\md\work\cork\` and `...\md\work\bamboo\` (pdftotext run in both modes; every PDF cited had a real text layer unless stated).
 
+> **Correction, 2026-11-29 (later session; see RESEARCH-METHODOLOGY.md §14).** The "4,554 kg C" below is real but
+> **superseded**. The CLF copy this dossier read is the *original* HUB-0281 ("last updated date 13 February 2023").
+> The EPD was **updated on 20 December 2023**, and that version prints **51.29 kg C** biogenic carbon in product —
+> exactly EN 16449 with defaults (0.5 × 115 kg ÷ 1.12 = 51.3 kg C ≈ 188 kg CO2 per m3). Every GWP figure is
+> unchanged between the versions (A1 −4,720 biogenic, A3 +2,590, A1–A3 −2,040). So the finding moves: the
+> carbon *content* was corrected; the production *credit* was not, and it is now about 11 times the content the
+> same EPD declares. The biogenic modules A1–C4 sum to about −2,160 instead of ~0. The A3 output of 2,080 kg
+> "components for re-use" plus biomass burned for steam (A1 renewable energy as energy 42,800 MJ) is the likely
+> route, as an inference. EN 16449 §5 counts only the product's own volume, density and moisture; it has no
+> term for the standing tree. Statements below that rest on 4,554 (§1, the ICB entry, §8.1, the open question)
+> are kept as the record of what this run read, not as findings.
+
 ## 0. Corrections to the brief
 1. **"Stripped roughly every nine years"** – nearly right: the interval is **9–12 years** (Bugalho et al. 2011) or **9–14** (Visick et al. 2025); first stripping at 18–25 years of age / DBH about 20 cm (Oliveira & Costa 2012, as cited in Visick). New bark about 30 mm thick. Tree not felled. [PRIMARY: both papers opened].
 2. **"Montado is a biodiversity hotspot"** – the paper most cited says the *Mediterranean Basin* is the hotspot (Myers et al. 2000) and that cork oak savannas "support high levels of biodiversity"; its figure is **more than 135 vascular plant species per 0.1 ha** (Diaz-Villa 2003, as cited). It does not call the montado itself a hotspot. Treat "hotspot" as a loose paraphrase.
