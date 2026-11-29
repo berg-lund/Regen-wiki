@@ -1,12 +1,12 @@
 # Deep-dive brief — building an evidence dossier from the open web
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
-Do not create, edit or touch any file under `D:\wiki\Regen\`. Do not run git commands. Your only
+Do not create, edit or touch any file under `<wiki>\`. Do not run git commands. Your only
 output is one dossier file in the scratchpad, plus a short summary message.
 
 ## The wiki you are feeding
 
-Read `D:\wiki\Regen\README.md` first. It states the wiki's test, its folder conventions, its
+Read `<wiki>\README.md` first. It states the wiki's test, its folder conventions, its
 verification taxonomy (practice-based / plan-based / threshold-based / measured-and-modelled /
 outcome-based, and first-party vs independent), and its five modes of regenerative end of life.
 

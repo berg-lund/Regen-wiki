@@ -1,7 +1,9 @@
 # `.claude/` — working material, not wiki content
 
 Tracked by git so it travels between devices; a dot-folder, so Obsidian does not
-show it in the vault.
+show it in the vault. The repository is public, so nothing here holds machine-specific
+paths: prompts write `<wiki>` for the vault root and `<scratchpad>` for the session
+scratchpad — substitute both when briefing an agent.
 
 | | |
 | --- | --- |
@@ -13,7 +15,7 @@ show it in the vault.
 | `prompts/OPENWEB.md` | The deep-dive contract adapted for **open-web research with no corpus** — the case where the answer has to be found rather than mined. Adds four standing questions asked of every case (harvested? where did it go? specifiable today? still running, with a date?), a mandatory "could not reach" section, and the instruction to multiply out published tables and contradict the brief. Used for the five-way phytoremediation fan-out; see §10. Reusable as-is. |
 | `prompts/BRAND-MATERIALS.md` | `OPENWEB.md` adapted for **a brand's list of "innovative materials"**: the standing questions become *composition by mass from three sources*, where the biological input comes from, crop-or-by-product, still on sale (dated), who verifies and the scope of each logo, and quantity shipped; adds a verdict table (PAGE / TABLE-ONLY / NO) and permission to say a material does not fit. Used for the five-way Stella McCartney fan-out; see §12. Reusable as-is. |
 | `prompts/SWEEP.md` | The same contract adapted for **an organisation's own website**: adds the `[FIRST-PARTY]` claim grade, a "watch for numbers that move" instruction, a "can a designer specify this?" section, and a ban on re-crawling a corpus already on disk. Reusable as-is. |
-| `scripts/harvest.ps1` | Paginates a Squarespace collection JSON endpoint and writes every item's body to disk. |
+| `scripts/harvest.ps1` | Paginates a Squarespace collection JSON endpoint and writes every item's body to disk. `harvest.ps1 -root <out-dir>`. |
 | `scripts/harvest-site.js` | **Generic sitemap harvester — start here for any site that is not WordPress.** Takes a `sitemap.xml`, fetches every URL, prefers `<main>`, strips to text, and emits a per-page index (`index.json`, `index.md`) plus `links.tsv`, `external.tsv` and `pdfs.tsv`. `node harvest-site.js <sitemap.xml> <out-dir> <base-url>`. Used for thegreatgreenwall.org; 61 pages, zero model tokens. |
 | `scripts/strip-boilerplate.js` | Removes lines repeated across ≥15% of the files in a directory of text pages. Use after any harvest of pages without a `<main>` element; on the Stella McCartney pages it cut 2,300 words per page to 240–900. `node strip-boilerplate.js <in-dir> <out-dir>`. |
 | `scripts/convert.js` | HTML → text; splits notes from transcript, extracts links, emits the triage and deep-dive views. |

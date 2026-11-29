@@ -288,4 +288,4 @@ Opened in full unless stated.
 18. Project Drawdown, "Deploy Silvopasture", https://drawdown.org/explorer/deploy-silvopasture (first 100,000 characters read; accessed 2026-11-18).
 19. Feliciano et al. 2018, *Agric. Ecosyst. Environ.* 254: 117-129: **not opened**; figure taken from secondary search snippets only.
 20. Archived Drawdown silvopasture page, http://archive.drawdown.covive.com/solutions/food/silvopasture: **not opened**; 4.8 t C/ha/yr and 1.95 per acre taken from a search summary.
-21. D:\wiki\Regen pages read: `Concepts/Climate Beneficial Agriculture.md` (full), `Materials/Climate Beneficial wool.md` (full), `Concepts/Soil carbon verification.md` and `Concepts/Rangeland soil carbon.md` (targeted grep), `README.md` (verification table).
+21. Wiki pages read: `Concepts/Climate Beneficial Agriculture.md` (full), `Materials/Climate Beneficial wool.md` (full), `Concepts/Soil carbon verification.md` and `Concepts/Rangeland soil carbon.md` (targeted grep), `README.md` (verification table).

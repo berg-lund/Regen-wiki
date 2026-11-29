@@ -6,14 +6,14 @@ belong in this wiki. The brand's page is marketing; the evidence is with the mak
 independent catalogues, the certifiers and the land.
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
-Do not create, edit or touch any file under `D:\wiki\Regen\`. Do not run git commands. Your only
+Do not create, edit or touch any file under `<wiki>\`. Do not run git commands. Your only
 output is one dossier file in the scratchpad, plus a short summary message. **Write the dossier
 skeleton to disk before you do anything you might not finish, and fill it as you go** — a
 hand-back can fail; a file survives.
 
 ## The wiki you are feeding
 
-Read `D:\wiki\Regen\README.md` first (conventions, verification taxonomy, end-of-life modes), then
+Read `<wiki>\README.md` first (conventions, verification taxonomy, end-of-life modes), then
 the existing pages named in your assignment — they are what your findings will be tested against.
 
 The wiki's standing test: *does this give something back to the ecosystem it came from?* If the
@@ -26,7 +26,7 @@ than stretch.
 
 The brand's own pages are already harvested to text. Read, do not crawl:
 
-- `C:\Users\jonat\AppData\Local\Temp\claude\cf244810175d3f92\9d04bcd7-32a5-4ef6-aa62-84e6065ec882\scratchpad\stella\clean\` — one file per brand page, boilerplate stripped
+- `<scratchpad>\stella\clean\` — one file per brand page, boilerplate stripped
   (the file for each of your materials is named in your assignment)
 - `...\stella\pdf\statement2025.txt` — the brand's Sustainability Statement 2025 (57k words, grep it)
 - `...\stella\pdf\impact2021.txt` — the brand's 2021 impact report

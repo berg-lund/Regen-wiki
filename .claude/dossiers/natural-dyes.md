@@ -236,7 +236,7 @@ Local files, opened in full or the relevant part (corpus: `fb/text/` unless stat
 8. `pages--fibershed-regional-source-book.txt` (Vreseis entries), `pages--learning-center-studio.txt`, `pages--opening-workshops.txt`
 9. `pdftxt/clothing-guide-4ed.txt` (colour section), `pdftxt/annual-2022.txt`, `annual-2024.txt`, `annual-2025.txt` (dye passages)
 10. `dir/producers.tsv`, `dir/producer-tag-counts.tsv`, `dir/affiliate.tsv`, `scholarly-links.md`
-11. `D:\wiki\Regen\README.md`, `Materials\Climate Beneficial cotton.md`, `Concepts\Regenerative end of life.md`
+11. `README.md`, `Materials\Climate Beneficial cotton.md`, `Concepts\Regenerative end of life.md`
 
 External (accessed 2026-11-18):
 12. Alwala W. et al., The Compostability of Denim Fabrics Dyed with Various Indigos, BioResources 19(2): 2685–2700, 2024, DOI 10.15376/biores.19.2.2685-2700. Opened (first 100k characters of a very long page, abstract and main results). https://bioresources.cnr.ncsu.edu/resources/the-compostability-of-denim-fabrics-dyed-with-various-indigos

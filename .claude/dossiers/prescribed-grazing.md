@@ -191,7 +191,7 @@ Opened in full (local):
 7. `pdftxt/isvs-sheep-vineyard.txt`; `pdftxt/qg-silvopasture.txt`; `pdftxt/practice-list.txt`.
 8. Wool posts: Hoff/Full Circle, Pozzi/Sonoma Wool, Timeless Shepherding, Woolly Egg Ranch (excerpts), Shearing and Welfare (excerpt). Annual reports 2020, 2021, 2022, 2023 (excerpts); `cbw-guidelines-2018.txt` (excerpt); `cb-designer-brochure.txt` (excerpt).
 9. `dir/producers.tsv`: 28 producers carry "Prescribed Grazing" (Kaos, True Grass, Wild Oat Hollow, Coastal Land and Livestock, Capella, Headwaters Grazing, Stemple Creek, Jensen, etc.), all California; tag implies self-description, not verified practice.
-10. `D:\wiki\Regen\README.md` and the four named wiki pages.
+10. `README.md` and the four named wiki pages.
 
 External:
 11. Launchbaugh K. et al., *Interactions among livestock grazing, vegetation type, and fire behavior in the Murphy Wildland Fire Complex in Idaho and Nevada, July 2007*, USGS OFR 2008-1214, https://doi.org/10.3133/ofr20081214 – USGS landing page read 2026-11-18; full report not opened.

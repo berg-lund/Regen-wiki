@@ -1,7 +1,7 @@
 # Sweep brief — building an evidence dossier from a pre-harvested organisation corpus
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
-Do not create, edit or touch any file under `D:\wiki\Regen\`. Do not run git commands.
+Do not create, edit or touch any file under `<wiki>\`. Do not run git commands.
 Your only output is one dossier file in the scratchpad, plus a short summary message.
 
 ## The corpus is already on disk. Do not re-crawl the site.
@@ -35,7 +35,7 @@ that turns out to be wrong is a finding, not an obstacle.
 
 ## The wiki you are feeding
 
-`D:\wiki\Regen\README.md` — read it first. It states the wiki's test, its folder conventions, its
+`<wiki>\README.md` — read it first. It states the wiki's test, its folder conventions, its
 verification taxonomy (practice-based / plan-based / threshold-based / outcome-based, and first-party
 vs independent), and its five modes of regenerative end of life. Your assignment names existing pages;
 read those too, because a large part of your job is finding where this corpus **supports, complicates

@@ -1,12 +1,12 @@
 # Deep-dive brief — building an evidence dossier from a podcast episode
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
-Do not create, edit or touch any file under `D:\wiki\regen\`. Your only output is one dossier file
+Do not create, edit or touch any file under `<wiki>\`. Your only output is one dossier file
 in the scratchpad, plus a short summary message.
 
 ## The wiki you are feeding
 
-`D:\wiki\regen\README.md` — read it first. It states the wiki's test, its folder conventions, its
+`<wiki>\README.md` — read it first. It states the wiki's test, its folder conventions, its
 verification taxonomy (practice-based / plan-based / threshold-based / outcome-based, and
 first-party vs independent), and its five modes of regenerative end of life. Your assignment names
 specific existing pages; read those too, because a large part of your job is finding where this
@@ -104,7 +104,7 @@ accessed date. Only sources you actually opened.>
   not evidence.
 - If the episode's framing is advocacy, say so. Note where a speaker has an interest in the claim.
 - Do not propose images. Image licensing is handled separately.
-- Do not write to `D:\wiki\regen\`. Do not run git commands.
+- Do not write to `<wiki>\`. Do not run git commands.
 - Your final message back must be **at most 20 lines**: the dossier path, the proposed pages, the
   single strongest finding, the single weakest or most-overstated claim, and anything that
   contradicts an existing wiki page. Everything else stays in the file.
