@@ -77,6 +77,8 @@ Three practical consequences.
 >
 > *Added 2026-11-18:* **[[Textile composting]] is a fourth instance of exactly this gap** — demonstrations measure how fast undyed cotton disappears (90 days managed, 3–6 months static) and never measure what the compost or the soil gained. A controlled study is under way at UC Merced and is unpublished.
 >
+> *Added 2026-11-29:* the [[Stella McCartney]] materials audit found five more. [[Mylo]] was called "completely biodegradable" by its maker c. 2018 and "not yet biodegradable" by its brand in 2023, with no test named by either. [[Kelsun]] is said to compost in "a few days" (maker) or 61 days (brand), with no test. BioCir Flex, a castor-oil sole material, is "industrially compostable" to a European standard — which fits no mode, and is the contrast with [[Mycelium composite]]'s home-compostable certification (see [[Plant-waste leathers]]). Bananatex's 96% marine biodegradation in 112 days is an oxygen-demand test in seawater, which says the fibre is consumed and nothing about what it does to the sea ([[Bananatex]]). All are mode 1 claims asserted from chemistry.
+>
 > **One exception has now been found.** [[Wool pellets]] — waste fleece and mill skirtings pelletised as a soil amendment — have been tested by the University of Vermont against a commercial organic fertiliser and a control, and performed comparably. That is a **nitrogen-supply** result, not a soil-carbon one: the trial notes wool is about 50% carbon and says soil carbon was not measured. So the sentence above should no longer be read as covering every mode 1 claim in this wiki. It still covers all the others.
 
 > [!note] The one material class for which mode 1 is prohibited — added 2026-11-27
