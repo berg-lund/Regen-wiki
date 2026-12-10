@@ -5,8 +5,8 @@ status: draft
 tags: [concept, drylands, rangeland, grassland, encroachment, carbon, brush-management]
 scale: Global drylands; in Texas alone, 64% of 86.5 million acres of native grassland reported invaded by 1995
 origin: Documented since the 19th century; "brush management" as policy dates from the 1940s
-related: ["[[Mesquite hardwood]]", "[[Rangeland soil carbon]]", "[[Conservation grazing]]", "[[Silvopasture]]", "[[Holistic management]]"]
-updated: 2026-11-18
+related: ["[[Mesquite hardwood]]", "[[Cork]]", "[[Rangeland soil carbon]]", "[[Conservation grazing]]", "[[Silvopasture]]", "[[Holistic management]]"]
+updated: 2026-12-10
 ---
 
 # Woody plant encroachment
@@ -65,6 +65,12 @@ The synthesis concludes that "in the absence of disturbance, woody encroachment 
 
 So: encroachment may store carbon, in wetter places, if nothing burns. That is a weak foundation for either a carbon claim or a clearing programme.
 
+## A second case: the cork oak savanna
+
+The Mediterranean version runs the opposite way to mesquite. In Portugal's *montado* and Spain's *dehesa*, the trees are the thing being kept and the encroacher is a native shrub, *Cistus*, which closes over the grassland once grazing and shrub clearing stop (a fenced plot left for 12 years carried a closed canopy 2.5 m tall). Clearing here is not a war on the shrub. It is a rotation, every 4–7 years, paid for by the cork harvest; when cork prices fall, the rotation stops.
+
+A 2011 review of these savannas (Bugalho *et al.*) sets out the trade-off this page describes: abandoned savanna holds **more** carbon above ground than managed savanna, and it loses biodiversity and carries surface fires into the tree crowns. The review's evidence is cited rather than measured, and nobody has followed a defined plot as management lapses. See [[Cork]].
+
 ## Why it is regenerative — and where it is only "less bad"
 
 **It mostly isn't either, and that is the point of the page.** Encroachment is a change of state, not a degradation with an obvious sign. It:
@@ -80,13 +86,14 @@ Indirect but real: encroachment is the reason there is a large, continuously ren
 
 ## Limits, tensions & open questions
 
-- Most of the figures here are from North American drylands, and several are decades old; the Texas estimate is from 1995 and the Forest Service review from 2001.
+- Apart from the cork oak case, the figures here are from North American drylands, and several are decades old; the Texas estimate is from 1995 and the Forest Service review from 2001.
 - Whether harvesting for product performs better than clearing for forage has not been tested in anything located.
 - No study projecting mesquite's future range under climate change was found, despite the claim being widely repeated.
 - The wanted pages [[Silvopasture]] and [[Holistic management]] both bear on this and neither exists yet.
 
 ## Related
 - [[Mesquite hardwood]] — the material at the centre of the argument
+- [[Cork]] — the Mediterranean case, where a harvest pays for the clearing
 - [[Rangeland soil carbon]] · [[Conservation grazing]] — the grazing half
 - [[Coppicing]] — the same resprouting response, wanted rather than fought
 
@@ -95,6 +102,7 @@ Indirect but real: encroachment is the reason there is a large, continuously ren
 1. Archer, S.R., Andersen, E.M., Predick, K.I., Schwinning, S., Steidl, R.J. & Woods, S.R., "Woody plant encroachment: causes and consequences", in *Rangeland Systems: Processes, Management and Challenges*, Springer, 2017, pp. 25–84. https://doi.org/10.1007/978-3-319-46709-2_2 — accessed 2026-11-18
 2. Barger, N.N., Archer, S.R., Campbell, J.L., Huang, C.-Y., Morton, J.A. & Knapp, A.K., "Woody plant proliferation in North American drylands: a synthesis of impacts on ecosystem carbon balance", *Journal of Geophysical Research: Biogeosciences* 116, 2011. https://doi.org/10.1029/2010JG001506 — accessed 2026-11-18
 3. Steinberg, P.D., "*Prosopis glandulosa*", Fire Effects Information System, USDA Forest Service, 2001. https://www.fs.usda.gov/database/feis/plants/tree/progla/all.html — accessed 2026-11-18
+4. Bugalho M.N., Caldeira M.C., Pereira J.S., Aronson J., Pausas J.G., "Mediterranean cork oak savannas require human use to sustain biodiversity and ecosystem services", *Frontiers in Ecology and the Environment* 9(5):278–286, 2011, doi 10.1890/100084 — full text — accessed 2026-12-10
 
 ---
 *Images: see `attachments/images/`. Record licence and attribution for every image used.*

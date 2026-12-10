@@ -229,6 +229,10 @@ they confirmed.** That asymmetry is the method working, not failing.
 0. **First, is this a corpus at all?** A handful of supplied sources is not, and none
    of the steps below apply to one. Then ask how *wide* the question is.
    - Narrow question, two to five sources → **§9**. No subagents.
+   - **A supplied source the wiki may already cite → §15.** Grep the wiki for its title
+     first. If a page cites it "as read by a research agent", the job is to find what
+     that summary dropped: evidence grades in table notes and captions, and the
+     review's own trade-offs. (Added 2026-12-10.)
    - **Wide question, few or no sources → §10.** Cluster the question by where in the
      chain it bites, fan out one agent per cluster with `prompts/OPENWEB.md`, and
      re-fetch the two or three load-bearing numbers yourself before writing.
@@ -269,6 +273,10 @@ they confirmed.** That asymmetry is the method working, not failing.
 7b. **Open the dashboard.** If the subject publishes a live portal, read it in a
    browser and pull its tables from the DOM, however empty a plain fetch came back.
    On the GGW run this took fifteen minutes and beat 80,000 words of PDFs. (§11.10.)
+7c. **Trace a review's load-bearing numbers to the paper it cites.** Paraphrase drifts:
+   in §15 a review turned a mixed holm/cork oak site at 21% cover, best of four years,
+   into "a cork oak savanna at 30% cover may sequester up to 140". One citation, one
+   `pdftotext`, and the run's only correction. (Added 2026-12-10 from §15.)
 8. Write the pages yourself. One cluster at a time.
 8a. **A warning box telling the reader which paragraphs apply to which thing is a
    split signal, not a fix.** If a page needs to say "figures below are X unless
@@ -1475,3 +1483,67 @@ standard text; the downloaded preview held all of §4–5 and Annex A, which was
 - The EPD Hub registry record for HUB-0281 (not tried), so it is unknown whether a third version exists, or
   what the December 2023 update's change log says.
 - Why −2,040 survived the correction. A single email to Amorim (§13.10, reworded).
+
+---
+
+## 15. Ninth run: one supplied paper the wiki already cited (cork oak savanna, 2026-12-10)
+
+**Corpus and shape.** No corpus. The user supplied one PDF from their own library: Bugalho *et al.* 2011,
+"Mediterranean cork oak savannas require human use to sustain biodiversity and ecosystem services" (9 pages),
+and asked whether anything in it should be added. §9 shape: the orchestrator reads it; one web-fetch agent for
+one cited paper. **Result:** 0 new pages, 2 pages extended (Cork, Woody plant encroachment), 1 correction on
+Cork, 1 stale README line fixed, 1 dossier (`cork-savanna.md`), 1 addendum (`md-cork-bamboo.md`).
+
+### 15.1 What happened
+
+- **The paper was already source 1 on `Materials/Cork.md`.** The MaterialDistrict run (§13) had used it through
+  a research agent, with only the title and abstract re-opened by the orchestrator. A grep of the wiki for the
+  title found this in one command, and it changed the job from "what is new here" to "what did the agent's
+  summary miss".
+- **The agent's summary had been accurate and thin.** It carried the headline claims and the figures. It dropped
+  three things that matter for this wiki: the five-site table is sourced to "personal knowledge of the authors";
+  the review's own Figure 5 says abandoned savanna holds *more* carbon (the case for use is biodiversity and fire,
+  not carbon stock); and the review's argument is about use *intensity* (overuse in North Africa and under per-head
+  livestock subsidies in Europe), not use as such.
+- **Tracing one citation found a drift.** Bugalho cites Pereira *et al.* 2007 for "a cork oak savanna with an
+  average tree cover of 30% may sequester up to 140 g C m⁻² yr⁻¹", which it puts close to old-growth forest. The
+  cited site is mixed holm oak and cork oak, 35 trees/ha, 21% crown cover; 140 is the best of four years (range
+  −28 to −140), and the authors call it *less* productive than comparable savannas. The same paper also
+  contradicted the page's "one eddy-covariance record": it is a second, peer-reviewed one.
+
+### 15.2 Costs (measured)
+
+| Item | Tokens |
+| --- | --- |
+| Supplied PDF → `pdftotext -layout` (782 lines) | 0 model tokens to extract; read in full in context |
+| Web-fetch agent: Pereira 2007 abstract page + PDF (PDF came back as compressed streams; abstract only) | 62,194 |
+| Harness-saved PDF of Pereira 2007 → `pdftotext` and grep | 0 model tokens to extract; ~90 lines read |
+| Session context at the time of writing this section (all reading, page edits, dossier) | 167,660 |
+| Plan limit, 5-hour window, at the time of writing | 5% (the window opened during this session) |
+
+### 15.3 What produced the value
+
+- **Opening the cited paper behind the review's one load-bearing number.** It cost one agent call and one
+  `pdftotext` and produced the run's only correction and its most useful sentence on the page.
+- **Reading a review in full rather than its abstract.** The evidence grade of a review lives in its table
+  footnotes and figure captions ("personal knowledge of the authors", "Pereira unpublished"), which no abstract
+  and no summarising agent carried forward.
+- **Not the supplied paper's novelty.** Nearly every figure in it was already on the page.
+
+### 15.4 What to do differently
+
+1. **Grep the wiki for a supplied source's title before reading it.** If it is already cited, read the page's
+   source line first: "as read by a research agent" means the job is to find what the summary dropped. Now §6 step 0.
+2. **Trace a review's load-bearing numbers one level down.** A number in a review is a citation, and paraphrase
+   drifts — here in species mix, tree cover, and "up to" doing the work of "the best of four years". Now §6 step 7c.
+3. **For an open-access PDF, skip the web-fetch agent.** It spent 62,000 tokens to return an abstract, because
+   Copernicus PDFs came back as compressed streams; the harness-saved bytes plus `pdftotext` read it fully for
+   nothing (the same fix as §14.4.3). Where downloading is allowed, `curl` + `pdftotext` is cheaper still.
+4. `pdftotext` on the supplied PDF wrote Latin-1 (mojibake on "João", "–"). Pass `-enc UTF-8`.
+
+### 15.5 What this run could not reach
+
+- Where Bugalho's "30% tree cover" comes from, if not Pereira 2007. Not traced.
+- The primary biodiversity sources (Diaz *et al.* 1997; Díaz-Villa *et al.* 2003). The page says the figures are cited.
+- Any measurement following a montado plot through abandonment: still the missing counterfactual on the Cork page.
+- The current FSC-certified cork area. The page still carries 2011's 71,000 ha.
