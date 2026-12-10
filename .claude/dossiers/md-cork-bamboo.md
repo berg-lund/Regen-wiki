@@ -17,6 +17,11 @@ Downloaded PDFs: `...\md\work\cork\` and `...\md\work\bamboo\` (pdftotext run in
 > term for the standing tree. Statements below that rest on 4,554 (§1, the ICB entry, §8.1, the open question)
 > are kept as the record of what this run read, not as findings.
 
+> **Addendum, 2026-12-10 (RESEARCH-METHODOLOGY.md §15; `cork-savanna.md`).** Bugalho 2011 has now been read in full.
+> The author list, volume and pages in §7 below are confirmed (9(5):278–286). Pereira 2007, cited here as
+> "Pereira's upper 140", is a mixed holm-oak and cork-oak site at 21% crown cover, with NEE −28 to −140 over four
+> years; Bugalho's "cork oak savanna … 30% tree cover" overstates it. It is a second eddy-covariance record.
+
 ## 0. Corrections to the brief
 1. **"Stripped roughly every nine years"** – nearly right: the interval is **9–12 years** (Bugalho et al. 2011) or **9–14** (Visick et al. 2025); first stripping at 18–25 years of age / DBH about 20 cm (Oliveira & Costa 2012, as cited in Visick). New bark about 30 mm thick. Tree not felled. [PRIMARY: both papers opened].
 2. **"Montado is a biodiversity hotspot"** – the paper most cited says the *Mediterranean Basin* is the hotspot (Myers et al. 2000) and that cork oak savannas "support high levels of biodiversity"; its figure is **more than 135 vascular plant species per 0.1 ha** (Diaz-Villa 2003, as cited). It does not call the montado itself a hotspot. Treat "hotspot" as a loose paraphrase.
