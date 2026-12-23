@@ -8,7 +8,7 @@ produced-by: ["Elementerre (Gandigal, Senegal)", "Habidem (Mauritania)"]
 availability: Project-by-project only; no catalogue, no price, no declared performance value, no annual output figure published
 end-of-life: Biodegradable in the loose and clay-bound forms; the resin- and cement-bound composites are not
 related: ["[[Reed - Phragmites]]", "[[Reed - Arundo donax]]", "[[Great Green Wall]]", "[[Thatch]]", "[[Cob]]", "[[Regenerative end of life]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Typha
@@ -71,7 +71,9 @@ At board level the two are indistinguishable on the figures available. The headl
 
 ## Availability
 
-This is where it stops. Elementerre sells on a project basis; no catalogue, no price per square metre, no annual tonnage. Nothing is on sale in Europe. **A specifier cannot buy this material today**, and the project record does not say how much of it has ever been made.
+This is where it stops. Elementerre sells on a project basis; no catalogue, no price per square metre, no annual tonnage. **A specifier cannot buy this material off the shelf today**, and the project record does not say how much of it has ever been made.
+
+Europe has a different typha product: a magnesite-bound board from typha technik with the Fraunhofer Institute for Building Physics, made in Schönau, Germany. Its January 2022 data sheet gives 0.048–0.060 W/mK and about €310/m³, and says it is made to order, not in series, for want of raw material. Its status since then was not checked. *(Corrected 2026-12-23: this said "Nothing is on sale in Europe".)*
 
 The scale figures published for the resource do not survive arithmetic:
 
@@ -113,7 +115,7 @@ Named concretely, so the next reader does not repeat the search:
 
 ## Related
 - [[Reed - Phragmites]] — the material this is always compared to, and a different plant
-- [[Reed - Arundo donax]] — the other reed, recorded in detail with nothing measured; this page is in the same register
+- [[Reed - Arundo donax]] — the other reed, recorded in detail with no measurements of the building practice found; this page is in the same register
 - [[Great Green Wall]] — the Sahelian restoration programme this material is *not* part of, despite both being about the same region
 - [[Thatch]] · [[Cob]] — the vernacular forms it appears in
 - [[Regenerative end of life]] — the loose and clay-bound forms return to soil; the cement and resin composites do not
@@ -129,3 +131,4 @@ Named concretely, so the next reader does not repeat the search:
 7. CRAterre, "Typha" project case, 2014–2016. https://craterre.org/en/case/typha/ — accessed 2026-11-27.
 8. Construction21, "The use of typha in Senegal — interview with Ernest Dione", undated. https://www.construction21.org/articles/h/8-the-use-of-typha-in-senegal-interview-with-ernest-dione.html — accessed 2026-11-27.
 9. Global Environment Facility, "TT-Pilot (GEF-4) Typha-based Thermal Insulation Material Production in Senegal", project 4055, closed 22 June 2022. https://www.thegef.org/projects-operations/projects/4055 — accessed 2026-11-27.
+10. Typha Technik / EUKI Carbon Farming in the Baltics, "Insulation board by Typha Technik", product sheet, status January 2022. https://www.succow-stiftung.de/fileadmin/Ablage/Dokumente/EUKI_Kohlenstoffarming_Baltikum/Typhatechnik_Daemmplatte_en_layout_EUKI.pdf — accessed 2026-12-23.

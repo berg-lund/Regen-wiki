@@ -6,7 +6,7 @@ tags: [concept, sahel, remote-sensing, verification, drylands, attribution, afri
 scale: 2.4 million km² of Sahelian cropland in the largest study; 9.2 Mha gaining significant tree cover against 7.5 Mha losing it
 origin: The dispute dates from Herrmann, Anyamba and Tucker (2005), who found the greening largely rainfall-driven with a possible human signal on top
 related: ["[[Farmer-managed natural regeneration]]", "[[Great Green Wall]]", "[[Soil carbon verification]]", "[[Rangeland soil carbon]]", "[[Woody plant encroachment]]", "[[Harmonized Results Management Framework]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Sahel regreening attribution
@@ -73,7 +73,7 @@ Three things generalise, and all three apply to pages elsewhere in this wiki.
 
 1. **A trend is not a cause.** Twenty years of a rising index is compatible with recovery from a drought, with a management change, and with both. Adding years of data does not fix this; only a design with a counterfactual does, and there isn't one.
 2. **The index can be blind to the thing claimed.** NDVI tracks grass. The programme's own reviewers found that reported vegetation area across the Sahel jumped from 402 to 420 million hectares between 2011 and 2012 — a wet year reading as 18 million hectares of new vegetation. Compare the finding in [[Soil carbon verification]] that sampling to 30 cm can reverse the sign of a soil-carbon result. Both are cases where the measurement is real and the inference is not available.
-3. **The measurers are the advocates.** Not dishonestly — the work is published, methods stated, concessions made in the text. But the hectare figures, the time series and the newest attribution study share authors, and nobody outside that network has re-run the analysis. This is the same structure as the "independent researcher, funded by the industry" row in the wiki's verification table: honesty inside the loop is not independence of the loop.
+3. **The measurers are the advocates.** Not dishonestly — the work is published, methods stated, concessions made in the text. But the hectare figures, the time series and the newest attribution study share authors, and no re-run of the analysis from outside that network was found. This is the same structure as the "independent researcher, funded by the industry" row in the wiki's verification table: honesty inside the loop is not independence of the loop.
 
 ## What would settle it
 

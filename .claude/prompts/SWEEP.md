@@ -1,3 +1,6 @@
+<!-- Template. Before giving this to an agent, fill in the paths, the question and today's date.
+     Other angle brackets in the dossier skeleton are for the agent to fill. -->
+
 # Sweep brief — building an evidence dossier from a pre-harvested organisation corpus
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
@@ -12,22 +15,20 @@ that are already in the local corpus is wasted money and is forbidden except for
 named under "Research you may do".
 
 ```
-<FB>/index.tsv      564 items: type, date, words, link counts, slug, title, excerpt
+<FB>/index.tsv      one row per item: type, date, words, link counts, slug, title, excerpt
 <FB>/text/          one .txt per item: TITLE/URL/TYPE/DATE header, body, then OUTBOUND LINKS
-                    named <type>--<slug>.txt   (types: posts, pages, podcast)
-<FB>/pdftxt/        35 of the organisation's own PDFs, pdftotext -layout, verbatim
+                    named <type>--<slug>.txt   (types vary by site)
+<FB>/pdftxt/        the organisation's own PDFs, pdftotext -layout, verbatim
 <FB>/pdf/           the PDFs themselves
-<FB>/dir/affiliate.tsv   70 affiliate fibersheds: name, location, contacts, description
-<FB>/dir/producers.tsv   205 producers: name, location, taxonomy tags, contacts, description
-<FB>/dir/producer-tag-counts.tsv   the directory's own taxonomy, with counts
-<FB>/scholarly-links.md  281 scholarly / .gov / .edu links indexed per item
-<FB>/pdfs.tsv       199 distinct PDF links found across the site, with anchor text
+<FB>/dir/*.tsv      any structured directories on the site, one row per record
+<FB>/scholarly-links.md  scholarly / .gov / .edu links indexed per item
+<FB>/pdfs.tsv       distinct PDF links found across the site, with anchor text
 <FB>/domains.tsv    outbound link domains by frequency
 ```
 
 **Work by grepping.** `grep -ril "<term>" text/ pdftxt/` then read only the files that matter.
 Your assignment names seed files; they are a starting point, not the boundary. Find the rest yourself.
-Read whole files when they are short. Do not read all 564.
+Read whole files when they are short. Do not read the whole corpus.
 
 **Correct my premise in writing.** If your assignment asserts the corpus contains something and your
 greps show it does not, say so plainly in the dossier and rebuild from what is actually there. A brief
@@ -44,8 +45,11 @@ or contradicts** what those pages already say.
 The wiki is about regenerative practices for **materials**, and how those materials can be used in
 **architecture and industrial design**. Its standing test: *does this give something back to the
 ecosystem it came from?* If the honest answer is "it's just less bad", that must be said plainly.
-The wiki prizes honest accounting of weak evidence over enthusiasm. A finding that an often-repeated
-claim has no evidence behind it is **more** valuable here than a finding that confirms it.
+
+**Calibration is the goal, not debunking.** A claim confirmed, refuted or left open is an equally
+good result, and each needs the same standard of proof. Before calling a number wrong, check that
+you have the current edition. Write a negative as "not found", with what you searched, in which
+languages, and when.
 
 Keep asking: *could an architect or designer actually specify this?* Volumes, formats, grades,
 suppliers, lead times and standards matter as much as ecology. "A community exists around it" is not
@@ -75,18 +79,18 @@ Classify every claim you record:
 Never upgrade a claim's status because it sounds plausible. Never write a reference you did not open.
 If a link is dead or paywalled past the abstract, say exactly that.
 
-**Watch for numbers that move.** This corpus spans sixteen years and the same metric is often restated
-across annual reports. Where you can compare the same figure across two documents, do, and report any
+**Watch for numbers that move.** The same metric is often restated across annual reports. Where you can compare the same figure across two documents, do, and report any
 drift. A cumulative total that falls between editions is a finding.
 
 ## Research you may do
 
 - Read anything in the local corpus. Grep freely.
 - Follow the substantive links recorded in each item's OUTBOUND LINKS block and in `scholarly-links.md`.
-- **Targeted external fetches only**, and at most about eight: to confirm a specific fact, find a DOI,
+- **Targeted external fetches only**, about eight as a budget (exceed it for a
+  primary document a page would rest on): to confirm a specific fact, find a DOI,
   read a paper the corpus cites, check whether a project or company still exists, or find later work
   that revises an earlier claim. Every fetch chases a named claim. No aimless browsing, and no
-  re-fetching fibershed.org pages that are already in `text/`.
+  re-fetching the organisation's pages that are already in `text/`.
 - **Check for contradicting evidence.** If the corpus makes a strong claim, spend at least one search
   looking for work that disputes it. Record what you find either way.
 
@@ -96,8 +100,8 @@ Write to `<FB>/findings/<name>.md` (the name is in your assignment):
 
 ```markdown
 # Dossier: <topic>
-Corpus: fibershed.org local harvest, <n> items read
-Compiled: 2026-11-18
+Corpus: <site> local harvest, <n> items read
+Compiled: <today's date>
 
 ## 1. Summary
 <Five to ten lines: what is actually here for this wiki, and how strong it is.>
@@ -113,7 +117,7 @@ written and why. Recommending against a page is a valid and valuable outcome.>
 - status: [PRIMARY] / [FIRST-PARTY] / [ATTRIBUTED] / [UNSUPPORTED]
 - what the evidence says: <specific. numbers, place, date, sample, method.>
 - limits: <what the source itself does not establish>
-- source: <author, title, publication, year, URL, DOI, accessed 2026-11-18; or local file + document>
+- source: <author, title, publication, year, URL, DOI, accessed <date you opened it>; or local file + document>
 
 ## 4. Can a designer specify this?
 <Material formats, volumes, grades, suppliers, prices, standards, lead times — or the honest absence

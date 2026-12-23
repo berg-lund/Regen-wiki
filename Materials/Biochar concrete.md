@@ -4,17 +4,17 @@ type: material
 status: draft
 tags: [material, biochar, concrete, cement, carbon-storage, construction, research-stage]
 feedstock: Biochar (usually wood-derived), used as partial cement replacement, filler or aggregate
-produced-by: ["University research groups — Saskatchewan, Mississippi State, and others", "no established commercial supplier identified"]
-availability: Research stage. Many 2025–2026 studies, no product standard, no identified commercial mix design
+produced-by: ["University research groups — Saskatchewan, Mississippi State, and others", "ecoLocked (admixture)", "KLARK AG (ready-mix, Switzerland)"]
+availability: Early commercial in Germany and Switzerland, on first-party evidence; no dedicated product standard found
 end-of-life: Bound in the cement matrix. Carbon is as durable as the structure; demolition is an open question
 related: ["[[Biochar]]", "[[Biochar clay plaster]]", "[[Durable carbon removal]]", "[[Regenerative end of life]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Biochar concrete
 
 > [!abstract] In one sentence
-> Replacing a few per cent of the cement in concrete with [[Biochar]] — which, counter-intuitively, often makes the concrete *stronger* while cutting its embodied carbon, and which after fifteen years of research still has no standard, no commercial mix and no long-term durability data.
+> Replacing a few per cent of the cement in concrete with [[Biochar]] — which, counter-intuitively, often makes the concrete *stronger* while cutting its embodied carbon, and which after fifteen years of research has reached a first few commercial suppliers without a dedicated standard or any long-term field durability data that could be found.
 
 ## Origin
 
@@ -56,9 +56,13 @@ The literature is dominated by small laboratory studies with inconsistent protoc
 
 **What is claimed but not shown.**
 
-- **Long-term durability is the open question, and it is the one that matters.** A 2025 state-of-the-art review in the *Journal of Asian Concrete Federation* names long-term durability and structural behaviour as the research gaps. Concrete is specified on 50- to 100-year performance. Nothing published covers freeze–thaw cycling, carbonation depth, chloride ingress or reinforcement corrosion in biochar mixes over meaningful timescales — and biochar's defining property is that it is porous and holds water, which is precisely the property that drives every durability failure mode in reinforced concrete.
-- **No standard, no product, no supplier.** No field-scale deployment, product launch or standards adoption was found. This is laboratory work.
+- **Long-term durability is the open question, and it is the one that matters.** A 2025 state-of-the-art review in the *Journal of Asian Concrete Federation* names long-term durability and structural behaviour as the research gaps. Concrete is specified on 50- to 100-year performance. Accelerated laboratory tests exist and point both ways (below); no field record over a meaningful part of that life was found, and neither was reinforcement-corrosion data — and biochar's defining property is that it is porous and holds water, which is precisely the property that drives every durability failure mode in reinforced concrete.
+  - *Carbonation and chloride, favourable at low dose:* Ling et al. (2023) found that 1–3 wt% biochar reduced accelerated carbonation depth and the chloride diffusion coefficient.
+  - *Freeze–thaw, unfavourable:* a 2025 Colorado School of Mines thesis, replacing part of the sand, found that biochar concrete without entrained air failed in under 15 cycles against 97 for the control. Air-entrained mixes failed at 165–185 cycles and needed 970–2,800% more air-entraining admixture. For a Nordic exterior this is the result to ask a supplier about.
+  - *Correction, 2026-12-23:* this bullet previously said that nothing published covers freeze–thaw, carbonation or chloride ingress "over meaningful timescales", and the summary said there was "no commercial mix". Laboratory data exists on all three, and commercial suppliers exist (next bullet).
+- **Suppliers exist; a dedicated standard was not found.** This page first said "no standard, no product, no supplier". Two suppliers have since been found:
   - *Correction, 2026-11-29:* this was too strong. ecoLocked (Berlin) sells a biochar admixture, eLM Zero, commercially and says it is CE-marked under EN 12878 and carries an EPD (GWP A1–A3 −2.96 kg CO₂e per kg, stated on its site, EPD not opened). A foundation slab at a German precast plant used 7.15 t in 135 m³ (53 kg/m³, about 2% of mass; the maker says 15 t CO₂ stored, 71% of what the EPD figure would give). **EN 12878 is the European standard for pigments for colouring cement and lime materials**, so whether it supports use as an admix replacing cement or aggregate is not clear (scope from search summaries; the standard was not opened). All of it is first-party; no durability data was found. See the [[Enhanced weathering]] page for the same "permanence assumed, not measured" structure.
+  - *Added 2026-12-23:* **KLARK AG** (Landquart, Switzerland) was founded on 25 August 2025 by four construction companies to sell a biochar concrete nationally, at 50, 75 or 100% "sink rate", with three named licence holders. It says its life-cycle assessment is verified and on the Swiss public builders' KBOB list. This is from its press release; the KBOB list was not checked, and the release gives no durability data.
 - **The carbon storage is only as permanent as the building.** Biochar in soil is permanent regardless. Biochar in a concrete frame is permanent until demolition, and what happens then is unstudied.
 - **Variability.** See the machine-learning finding above. Without an input specification tighter than "biochar", mix design is not transferable between suppliers.
 
@@ -70,7 +74,7 @@ Honestly assessed, today:
 - **Screeds and non-structural toppings.**
 - **Research and demonstration projects**, with a structural engineer who has read the durability literature.
 
-**Not yet:** anything structural, anything reinforced, anything exposed to freeze–thaw or chlorides, anything that needs a declaration of performance.
+**Not on the evidence here:** anything structural, reinforced, or exposed to freeze–thaw or chlorides, unless the supplier can show test results and a declaration of performance for that mix.
 
 For a practice wanting to use biochar in a building now, [[Biochar clay plaster]] is further along in built practice and [[Made of Air]] is further along commercially, though both have their own evidence problems.
 
@@ -78,8 +82,8 @@ For a practice wanting to use biochar in a building now, [[Biochar clay plaster]
 
 | | |
 | --- | --- |
-| Commercial mix design | None identified |
-| Standard | None |
+| Commercial supply | ecoLocked (admixture, Berlin); KLARK AG (concrete, Switzerland) — both on first-party evidence |
+| Standard | No dedicated standard found |
 | Biochar input spec | Undefined; studies disagree on which properties matter — see above |
 | Research centres | University of Saskatchewan; Mississippi State; numerous groups publishing 2024–2026 |
 | Cost | Material cost above control; potentially net-negative where carbon is priced |
@@ -116,3 +120,6 @@ Whether the stored carbon can be *credited* depends on the EU methodology for ca
 6. "Experimental investigation of low-carbon concrete", Mississippi State University, 2025 — pre-saturation and 7% replacement results. https://biochartoday.com/wp-content/uploads/2026/06/Experimental_Investigation_of_Low-Carbon_Concrete_.pdf — accessed 2026-11-05
 7. "Toward predictive design of lignocellulosic mycelium-bound and biochar composites: a process–structure–property framework", *Polymers*, 2026, DOI 10.3390/polym18131652 — on testing-protocol variability. https://www.citedrive.com/en/discovery/toward-predictive-design-of-lignocellulosic-mycelium-bound-composites-a-processstructureproperty-framework-quantitative-synthesis-and-standardization-roadmap/ — accessed 2026-11-05
 8. "Engineering and scaling cement-based carbon storage systems", Mountain Scholar. https://mountainscholar.org/items/3c2c9bca-2ce7-4c3f-a66d-eb666dc4181a/full — accessed 2026-11-05
+9. Ling, Y., Wu, X., Tan, K. & Zou, Z., "Effect of Biochar Dosage and Fineness on the Mechanical Properties and Durability of Concrete", *Materials* 16(7): 2809, 2023. https://doi.org/10.3390/ma16072809 — *abstract read* — accessed 2026-12-23.
+10. Dunne, A.B., *Investigating the effect of biochar on the frost durability and durability assessment of concrete*, thesis, Colorado School of Mines, 2025. https://hdl.handle.net/11124/181165 — *abstract read* — accessed 2026-12-23.
+11. immo!nvest, report of the KLARK AG press release, 10 September 2025. https://www.immo-invest.ch/en/pflanzenkohle-beton-eroeffnet-perspektiven-fuer-klimaneutrale-bauwirtschaft *(first-party claims)* — accessed 2026-12-23.

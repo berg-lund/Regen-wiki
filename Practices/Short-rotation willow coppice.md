@@ -6,13 +6,13 @@ tags: [practice, willow, salix, bioenergy, phytoremediation, cadmium, sweden, wa
 scale: Sweden 6,664 ha (2025), down from 16,236 ha (1996); the largest phytoremediation-adjacent cropping system in Europe
 origin: Introduced in Sweden after the 1970s oil crisis; subsidised from 1991
 related: ["[[Coppicing]]", "[[Phytoremediation]]", "[[Phytoextraction timescales]]", "[[Contaminated biomass as material]]", "[[Enköping willow irrigation]]", "[[Willow]]", "[[Swedish municipal biochar plants]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Short-rotation willow coppice
 
 > [!abstract] In one sentence
-> *Salix* grown on Swedish farmland on a three-to-five-year cutting cycle, irrigated in places with sewage reject water and landfill leachate, sold as district-heating chips — the only phytoremediation-adjacent system anywhere that reached real agricultural scale, and it has lost 59% of its area since 1996.
+> *Salix* grown on Swedish farmland on a three-to-five-year cutting cycle, irrigated in places with sewage reject water and landfill leachate, sold as district-heating chips — the only phytoremediation-adjacent system found that reached real agricultural scale, and it has lost 59% of its area since 1996.
 
 ## What it is
 
@@ -112,7 +112,7 @@ Nor is any Swedish biochar made from phytoremediation biomass: the feedstock for
 
 Honestly: **it is a good less-bad.** It takes waste streams a food crop cannot touch and turns them into heat; it holds soil over winter on land that would otherwise be bare; it removes a real if tiny amount of cadmium; and the nitrogen retention reported by SLU researchers — over 200 kg N/ha/yr, against the 50 kg/ha a simple uptake calculation predicts — is a genuine water-quality benefit achieved through denitrification and soil nitrogen build-up.
 
-Against that: the yields were oversold by a factor of two, the area has more than halved, the cadmium accounting ends in a landfill, and in twenty-five years nobody made anything out of it but heat.
+Against that: the yields were oversold by a factor of two, the area has more than halved, the cadmium accounting ends in a landfill, and no use for it other than heat was found in twenty-five years.
 
 ## Related
 - [[Enköping willow irrigation]] — the best-documented single scheme, and its unconfirmed status

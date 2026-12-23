@@ -8,13 +8,13 @@ produced-by: []
 availability: None. No product has been made and sold from phytoremediation hemp anywhere located
 end-of-life: Unresolved — see [[Contaminated biomass as material]]
 related: ["[[Phytoremediation]]", "[[Contaminated biomass as material]]", "[[Phytoextraction timescales]]", "[[Hempcrete]]", "[[Reed harvesting]]", "[[Metaleurop agricultural zone]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Hemp from contaminated land
 
 > [!abstract] In one sentence
-> The metal in a hemp plant concentrates in the leaves, flowers and seed and largely spares the stem — which makes the fibre the clean fraction and the whole idea plausible — and in thirty years nobody has made and sold a single building material, insulation or board from hemp grown to clean a contaminated site.
+> The metal in a hemp plant concentrates in the leaves, flowers and seed and largely spares the stem — which makes the fibre the clean fraction and the whole idea plausible — and after thirty years no building material, insulation or board made and sold from hemp grown to clean a contaminated site could be found.
 
 ## Why this page exists
 
@@ -93,7 +93,7 @@ Two reasons, and the second is the binding one.
 
 **The arithmetic.** Hemp removes almost nothing. On the Slovenian worst plot, clearing the lead would take about 78,000 years and the zinc about 14,300; the authors state outright that hemp is "not an efficient phytomanagement crop" and is feasible "mainly for fibre and multipurpose use". See [[Phytoextraction timescales]]. That is not fatal to the material — it just means the material is the point and the cleaning is not.
 
-**The law.** As of 29 August 2025, the French regulator INERIS states that whether phytomass from polluted soil is *biomass* or *waste* remains open at national and European level. There is no product standard anywhere that sets a metal limit for hemp going into a building product; the nearest numbers govern recycled wood, textiles or compostability, and none of them asks where the plant grew. A manufacturer would be testing against a limit that does not exist, for a legal status nobody has assigned. See [[Contaminated biomass as material]].
+**The law.** As of 29 August 2025, the French regulator INERIS states that whether phytomass from polluted soil is *biomass* or *waste* remains open at national and European level. No product standard was found that sets a metal limit for hemp going into a building product; the nearest numbers govern recycled wood, textiles or compostability, and none of them asks where the plant grew. A manufacturer would be testing without a limit to test against, for a legal status that is unsettled. See [[Contaminated biomass as material]].
 
 ## Could a designer specify it today?
 

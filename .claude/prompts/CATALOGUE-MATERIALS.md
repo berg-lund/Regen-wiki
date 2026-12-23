@@ -1,3 +1,6 @@
+<!-- Template. Before giving this to an agent, fill in the paths, the question and today's date.
+     Other angle brackets in the dossier skeleton are for the agent to fill. -->
+
 # Deep-dive brief — materials from a catalogue, checked against the makers
 
 Adapted from `BRAND-MATERIALS.md` (2026-11-29, Material District run). Use when **a trade catalogue
@@ -20,9 +23,14 @@ existing pages named in your assignment. The wiki's standing test: *does this gi
 the ecosystem it came from?* "It's just less bad" is a legitimate finding. **"Does not fit the wiki"
 and "no numbers published" are legitimate verdicts** — say so rather than stretch.
 
+**Calibration is the goal, not debunking.** A claim confirmed, refuted or left open is an equally
+good result, and each needs the same standard of proof. Before calling a number wrong, check that
+you have the current edition. Write a negative as "not found", with what you searched, in which
+languages, and when.
+
 ## The local corpus — do not re-fetch it
 
-For each material in your assignment there is a harvested page: `<scratchpad>/md/pages/<slug>.txt`
+For each material in your assignment there is a harvested page: `<corpus>/pages/<slug>.txt`
 (catalogue description, properties, maker, country, listing date). Read it, do not crawl the catalogue.
 The catalogue has **no link to the maker and gates its contact form behind a login**, so the maker's
 own site must be found by search. The orchestrator's market card (if present in your assignment) gives
@@ -81,6 +89,9 @@ matches what the overrun actually was.) Every fetch chases a named claim; no aim
 ## Method rules carried over
 
 - **Mine bibliographies and certificate records before the open web.**
+- **Follow citations forwards as well as back.** Look for newer work that cites your key sources;
+  `api.openalex.org/works/doi:<doi>` lists citing papers and open copies without an account.
+- **Search in the language of the place**, and with species, trade and practitioners' terms.
 - **Multiply out every figure you intend to cite.** Percentages that must sum; U-value against
   thickness and conductivity; kg CO2e per kg against per m²; density against volume. Check within a
   document as well as between documents. Say which tables survive as well as which fail.
@@ -93,7 +104,7 @@ matches what the overrun actually was.) Every fetch chases a named claim; no aim
 
 ```markdown
 # Dossier: <cluster>
-Compiled: 2026-11-29
+Compiled: <today's date>
 Research question: which of these catalogue materials are on the market, what has been published about
 each with numbers, and do they belong in a wiki on regenerative materials?
 
@@ -113,7 +124,7 @@ should NOT be written.>
 - status: [PRIMARY] / [FIRST-PARTY] / [ATTRIBUTED] / [UNSUPPORTED]
 - what the evidence says: <numbers, units, place, date, method>
 - limits: <what the source does not establish>
-- source: <author, title, publication, year, URL, accessed 2026-11-29>
+- source: <author, title, publication, year, URL, accessed <date you opened it>>
 ## 8. Arithmetic (yours, labelled, working shown)
 ## 9. Verification analysis
 ## 10. People, organizations, projects (still operating as of a stated date?)

@@ -9,7 +9,7 @@ started: 2007 (African Union); Pan-African Agency founded 2010; Accelerator laun
 actors: ["[[Pan-African Agency for the Great Green Wall]]", "UNCCD", "African Union", "World Bank", "AFD", "AfDB", "Green Climate Fund"]
 materials: []
 related: ["[[Harmonized Results Management Framework]]", "[[Farmer-managed natural regeneration]]", "[[Sahel regreening attribution]]", "[[Soil carbon verification]]", "[[Climate Beneficial Agriculture]]", "[[Typha]]", "[[Agroforestry]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Great Green Wall
@@ -77,7 +77,7 @@ Read directly, 27 November 2026, at `ggwobservatory.org/en/results-and-impact/`.
 
 The coverage is narrower than eleven countries. **Eight member states have panels; Ethiopia, Eritrea and Djibouti have none** — the words "Ethiopia" and "Eritrea" do not appear on the page at all. Ethiopia is the country that supplied 12 of the 17.8 Mha in 2020. Of the eight that do report, Sudan and Mauritania return zero on every land indicator, and Senegal returns 8,391 ha.
 
-**And the tables have not been checked by anyone.** A sample of what the public dashboard served on the day it was read:
+**And no outside check of the tables was found.** A sample of what the public dashboard served on the day it was read:
 
 | Country | Indicator, as the dashboard labels it | Base | Target | Actual |
 | --- | --- | --- | --- | --- |
@@ -192,7 +192,7 @@ The strongest thing that can be said for the Great Green Wall is that it moved f
 
 The August 2026 review opens by saying the initiative has "achieved about a third of its 2030 targets in terms of land restoration, job creation, and global carbon absorption". Its own table, three pages later, gives 1.66% of the land target, 46% of the jobs target, and 9.6% of the carbon target — or 2.6% in the unit the target is written in. The mean of those is 19%, or 17%. Neither is a third.
 
-That sentence is the programme in miniature, and it is not fraud. It is what happens when the body that collects the numbers, the body that is funded on the strength of them, and the body that would have to check them are the same body, and nobody outside ever goes to look.
+That sentence is the programme in miniature, and it is not fraud. It is what happens when the body that collects the numbers, the body that is funded on the strength of them, and the body that would have to check them are the same body. Outsiders have looked at a few dozen plots in Senegal — Zhu et al. and Fassinou et al., above — and no outside check of the programme's totals was found. *(Corrected 2026-12-23: this said "nobody outside ever goes to look", which the page's own sources contradict.)*
 
 The dashboard settles it. The headline charts are pictures of the targets; the real submissions sit two clicks down with percentages in the tens of thousands and a restored-forest figure printed to thirteen decimal places; and the page that would explain how any of it was produced has never been written. The Great Green Wall's problem is not that its numbers are wrong. It is that nothing in the system is capable of noticing when they are.
 

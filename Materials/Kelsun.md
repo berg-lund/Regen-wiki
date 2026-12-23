@@ -8,13 +8,13 @@ produced-by: ["Keel Labs (formerly AlgiKnit), North Carolina — in Chapter 11 s
 availability: Treat as unavailable. No volume published; the one retail run on record is "a hundred+ units"; the maker filed for bankruptcy protection in June 2026
 end-of-life: Claimed to biodegrade "within a few days" (maker) and in 61 days (brand and press); no test named
 related: ["[[Stella McCartney]]", "[[Havskoloni Helsingborg]]", "[[Regenerative end of life]]", "[[Seaweed]]", "[[Extractive aquaculture]]"]
-updated: 2026-11-29
+updated: 2026-12-23
 ---
 
 # Kelsun
 
 > [!abstract] In one sentence
-> The only seaweed fibre that reached a retail garment — a kelp-alginate yarn blended at about one-third into cotton shirts — whose maker has never said which kelp, from where, grown or wild-caught, in what proportion, and went into Chapter 11 in June 2026; the best evidence on what seaweed farming does to the sea is real, and none of it can be attached to this product.
+> A seaweed fibre that reached a retail garment — a kelp-alginate yarn blended at about one-third into cotton shirts — whose maker has never said which kelp, from where, grown or wild-caught, in what proportion, and went into Chapter 11 in June 2026; the best evidence on what seaweed farming does to the sea is real, and none of it can be attached to this product.
 
 ## What it is
 
@@ -58,7 +58,9 @@ FashionUnited reported on 10 June 2026 that Keel Labs filed for Chapter 11 on 5 
 
 ## Why it is in the wiki
 
-[[Havskoloni Helsingborg]] farms mussels and seaweed in a Swedish harbour and treats seaweed as a deeper material precedent. Kelsun is the one commercial attempt to turn that precedent into a textile, and the record shows what the claim looked like in practice: a regeneration story about the sea told by a brand, a maker silent on the species, no measurement of any water, and a bankruptcy filing. The pages this one points at — [[Seaweed]] and [[Extractive aquaculture]] — are still unwritten and would hold the real evidence.
+[[Havskoloni Helsingborg]] farms mussels and seaweed in a Swedish harbour and treats seaweed as a deeper material precedent. Kelsun is one commercial attempt to turn that precedent into a textile, and the record shows what the claim looked like in practice: a regeneration story about the sea told by a brand, a maker silent on the species, no measurement of any water, and a bankruptcy filing. The pages this one points at — [[Seaweed]] and [[Extractive aquaculture]] — are still unwritten and would hold the real evidence.
+
+> *Correction, 2026-12-23:* this page previously called Kelsun "the only seaweed fibre that reached a retail garment" and "the one commercial attempt". Neither is right. **SeaCell**, a wood-cellulose (lyocell) fibre with a small seaweed content, is used by clothing brands including Calida, PANGAIA and Thought. The two differ in kind: in SeaCell the seaweed is an additive in a cellulose fibre, in Kelsun the alginate is the fibre. Whether Kelsun is the only *alginate* yarn to have reached a shop was not checked.
 
 ## Caveats
 
@@ -81,3 +83,4 @@ FashionUnited reported on 10 June 2026 that Keel Labs filed for Chapter 11 on 5 
 6. Swanlund, H., Burrows, M.T., Fedenko, J., O'Dell, A. & Hughes, A.D., "A review and meta-analysis of the ecosystem service enhancement from seaweed aquaculture: limited evidence to support climate and biodiversity gains", *Reviews in Fisheries Science & Aquaculture*, 2026. doi:10.1080/23308249.2026.2647211 — Crossref metadata and a search-level abstract only.
 7. Stella McCartney, "Kelsun" page and *Sustainability Statement 2025* (marine-resource impact entry, read by me). https://www.stellamccartney.com/gb/en/keel-labs-kelsun-seaweed-fabric.html — accessed 2026-11-29.
 8. Research dossier: `.claude/dossiers/stella-marine-microbial.md`.
+9. Fabriclore, "SeaCell fabric" — *textile retailer's reference page, names the brands*. https://fabriclore.com/resources/fabric-wiki/seacell-fabric — accessed 2026-12-23.

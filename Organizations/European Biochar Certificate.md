@@ -9,7 +9,7 @@ founded: Standard effective 1 January 2012; transferred to Carbon Standards Inte
 website: https://www.european-biochar.org/
 materials: ["[[Biochar]]"]
 related: ["[[Biochar]]", "[[Ithaka Institute]]", "[[Durable carbon removal]]", "[[Cascading biochar use]]", "[[Pyrolysis]]", "[[Fibershed]]", "[[Savory Institute]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # European Biochar Certificate
@@ -21,7 +21,11 @@ updated: 2026-11-05
 
 The **EBC** was written by the [[Ithaka Institute]] and has been effective since 1 January 2012. On **25 October 2021** the standard and its day-to-day operation passed to **Carbon Standards International AG** (CSI), a private company based in Frick, Switzerland, which also operates the related C-Sink certifications used to issue carbon removal credits.
 
-In the absence of a public biochar standard in most of Europe, EBC has become the thing everybody means when they say "certified biochar". It is **voluntary** across the EU — but in **Switzerland it is obligatory for all biochar sold for agricultural use**, which makes it the only place where biochar quality is a matter of law rather than contract.
+EBC has become the thing everybody means when they say "certified biochar". It is **voluntary** across the EU — but in **Switzerland it is obligatory for all biochar sold for agricultural use**, which makes a private certificate a legal requirement there.
+
+The EU also has binding limits of its own, for one route. Under the Fertilising Products Regulation (EU) 2019/1009, biochar can go into a CE-marked fertilising product only if it meets component category CMC 14, "Pyrolysis and gasification materials", added by Delegated Regulation (EU) 2021/2088: an H/C-org ratio below 0.7, PAH16 of at most 6 mg/kg, and limits on PCBs and chlorine, among others. CE marking is optional, so biochar can still be sold under national rules instead.
+
+> *Correction, 2026-12-23:* this page previously called Switzerland "the only place where biochar quality is a matter of law rather than contract", and below called the CRCF "the first public framework in the space". CMC 14 is earlier than the CRCF and is law. The limits were read in the draft annex, not in the Official Journal text.
 
 The scheme does two things:
 
@@ -94,7 +98,7 @@ The core quality thresholds — **H/C<sub>org</sub> < 0.7**, O/C<sub>org</sub> <
 - **It certifies composition, not performance.** Nothing in an EBC class tells you how the material will behave in a planting bed, a filter or a plaster. Surface area, pH, particle size distribution and water-holding capacity — the properties a specifier actually needs — vary enormously within every class. The class answers *is it safe and legitimate?*, not *will it work?*
 - **The class system is about feedstock purity, not about quality in any ordinary sense.** EBC-AgroOrganic is not a better soil amendment than EBC-Urban; it is a more restricted feedstock. This is routinely misread in marketing.
 - **Certified-producer numbers are not published in an accessible form.** One 2025 study, in passing, referred to 27 EBC-certified biochars, mostly from Germany and Sweden; that figure is uncorroborated and likely out of date, and neither CSI's nor EBC's public pages state a current count.
-- **No public accreditation.** EBC is not an accredited standard under a national or European standards body. The EU's CRCF, in force from May 2026, is the first public framework in the space — and its biochar methodology, as of late 2026, had recognised no certification scheme at all.
+- **No public accreditation.** EBC is not an accredited standard under a national or European standards body. The EU's CRCF, in force from May 2026, is the first EU framework for certifying the *carbon removal* — and its biochar methodology, as of late 2026, had recognised no certification scheme at all.
 
 > [!warning] The conflict of interest is structural and should be named
 > Carbon Standards International owns the quality standard **and** operates the C-Sink certification that converts compliance into saleable carbon credits. A stricter standard means fewer certifiable tonnes; a looser one means more credits. The auditing separation described above is a real mitigation, and it is not the same thing as independence of the standard itself.
@@ -125,3 +129,4 @@ The core quality thresholds — **H/C<sub>org</sub> < 0.7**, O/C<sub>org</sub> <
 6. European Biochar Certificate, "Biochar for use as animal feed additive", EBC-Feed 9.3. https://www.european-biochar.org/media/doc/2/ebc-feed_9-3.pdf — accessed 2026-11-05
 7. Renova AB, "Biokol – nuläge Sverige, tekniska förutsättningar och efterfrågan", February 2025 — the EBC class assessment and PAH failure. https://goteborg.se/wps/PA_Pabolagshandlingar/file?id=53686 — accessed 2026-11-05
 8. Encyclopedia.pub entry on biochar contaminant standards — EBC and IBI thresholds, and the absence of US standards. https://encyclopedia.pub/16186 — accessed 2026-11-05
+9. European Commission, draft annex on pyrolysis and gasification materials (CMC 14), adopted as Delegated Regulation (EU) 2021/2088 amending Regulation (EU) 2019/1009. https://www.parlament.gv.at/dokument/XXVII/EU/68992/imfname_11082620.pdf — *draft text; check the Official Journal before relying on a limit* — accessed 2026-12-23.

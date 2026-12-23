@@ -3,16 +3,16 @@ title: Agromining
 type: practice
 status: draft
 tags: [practice, phytoremediation, phytomining, nickel, hyperaccumulator, metals, mining]
-scale: Field plots of 18 m² to 0.3 ha in Albania, Greece, Austria, Spain, Malaysia; no commercial hectare exists
+scale: Field plots of 18 m² to 0.3 ha in Albania, Greece, Austria, Spain, Malaysia; one company reports a 10 ha commercial field in Albania, unaudited
 origin: US patents of the 1990s (Chaney, Angle, Baker, Li); European field work from about 2005
 related: ["[[Phytoremediation]]", "[[Phytoextraction timescales]]", "[[Contaminated biomass as material]]", "[[LIFE-AGROMINE]]", "[[Regenerative end of life]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Agromining
 
 > [!abstract] In one sentence
-> Growing nickel-hyperaccumulating plants on serpentine ground, burning them and leaching the ash for a saleable nickel salt — the only route in the whole of phytoremediation where the yield is a metal, and which in thirty years and three continents has produced, in the best-documented case, about thirteen kilograms.
+> Growing nickel-hyperaccumulating plants on serpentine ground, burning them and leaching the ash for a saleable nickel salt — the only route in the whole of phytoremediation where the yield is a metal, and which in thirty years and three continents has produced about thirteen kilograms in its best-documented case, against an unaudited company report of more than three tonnes from ten hectares in Albania.
 
 ## What it is
 
@@ -35,7 +35,7 @@ Every figure below is a field result. Plot sizes are given because they matter.
 | **Galicia, Spain** (Kidd 2018) | 50 m² | 4.2 kg/ha year 1; 13.6 kg/ha year 2 | 2 years |
 | Phy2SUDOE, Bandeira, Spain | plot | **~1 kg Ni/ha** | 2022 |
 
-Two things stand out. The temperate European sites yield six to ten times less than the Albanian and Greek ones. And **the largest plot anywhere with a published yield is 400 square metres.** There is no farm-scale multi-year yield in the literature read for this page.
+Two things stand out. The temperate European sites yield six to ten times less than the Albanian and Greek ones. And **the largest plot with a published, measured yield found for this page is 400 square metres.** No farm-scale multi-year yield was found in the scientific literature; the farm-scale figure below is a company's own.
 
 > [!warning] Claimed yields run far ahead of measured ones
 > Chaney et al. (2007) is widely cited for "20 t/ha dry biomass and 400 kg Ni/ha"; Chaney's own 2023 slides present that as a *scenario* table, labelled an estimate. ARPA-E's 2024 PHYTOMINES programme sets a target of 250 kg/ha and its own materials note that the best known hyperaccumulators "might produce 50 to 100 kg Ni/ha/yr".
@@ -48,11 +48,14 @@ Two things stand out. The temperate European sites yield six to ten times less t
 | --- | --- |
 | **Viridian LLC** (US patent licensee, CRADA 1998–2002) | 500 kg of ash from Albania smelter-tested at Sudbury in 2000. Chaney, a named inventor: Viridian "was not able to commercialize". *Alyssum* was then declared a **noxious weed in Oregon** and the state terminated the project. Patents expired 2015–2018. |
 | **LIFE-AGROMINE** (EU, €2.66M, 2016–2021) | 0.5–2 t of biomass a year burned in a university lab boiler; about **100 kg of ash**, from which **12–15 kg of nickel** was extracted. See [[LIFE-AGROMINE]]. |
+| **Metalplant** (Tropojë, Albania) | Company says it harvested **more than 3 t of nickel** from a 10 ha field in its third season (Deutsche Welle, September 2025) — about 300 kg/ha, twice the best measured plot. No published method, assay or audit found. |
 | **Econick** (Lorraine, France) | Offers "custom metal compounds". Appears as an author affiliation on 2024 and 2025 papers. No production figure found; website undated, footer 2022. |
 | **BioInspir** (Montpellier) | Sells plant-derived "ecocatalysts" to chemical and cosmetic industries. €1.0M seed round, September 2020. No price, customer, tonnage or revenue found anywhere readable, and no independent check of its ecological claims. |
 | **Gold, cobalt, rare earths, thallium** | **Nothing.** The gold literature is pot, hydroponic and a few small field trials; a 2025 review states most trials were not field trials. No quantity of phytomined gold recovered anywhere was located. |
 
-**Measured: up to 151 kg/ha on plots. Produced: about 13 kg of nickel, ever, in the sources opened. Sold: nothing found.**
+**Measured: up to 151 kg/ha on plots. Produced: about 13 kg of nickel in the best-documented case; more than 3 t by one company's own account. Sold: a trade article says Metalplant now sells nickel; no buyer, quantity or price was found.**
+
+> *Correction, 2026-12-23:* this page previously said "no commercial hectare exists", that about 13 kg had been produced "ever, in the sources opened", and "Sold: nothing found". Metalplant had been seen in search results during the original research and noted in the dossier as not opened. Its figures are first-party: 300 kg/ha sits inside the company's own 200–400 kg/ha estimate and near its stated target of a third of a tonne. In the same report BloombergNEF is cited as finding phytomining too expensive for buyers.
 
 ## The arithmetic
 
@@ -87,7 +90,7 @@ So: is it regenerative by this wiki's test? **No — and it does not really clai
 
 ## Verification
 
-**None.** No scheme, certificate, credit or threshold appears anywhere in this cluster. Every yield is measured by the people who grew the crop; every techno-economic figure is a model using assumed processing costs; no independent party has measured a commercial hectare because none exists.
+**None.** No scheme, certificate, credit or threshold appears anywhere in this cluster. Every yield is measured by the people who grew the crop; every techno-economic figure is a model using assumed processing costs; no independent measurement of a commercial hectare was found, including Metalplant's.
 
 The interests should be stated plainly, not because they make the numbers wrong but because they make them first-party: Chaney held the Viridian patents; Echevarria is affiliated with Econick; Grison is scientific director of BioInspir. Echevarria declares the Econick affiliation on his 2024 and 2025 papers.
 
@@ -116,3 +119,6 @@ The only regulatory event in the cluster's history was the Oregon noxious-weed l
 14. Escande, V., Olszewski, T.K., Grison, C., "From biodiversity to catalytic diversity", *Environmental Science and Pollution Research* 22(8):5653–5666, 2015 — abstract, accessed 2026-11-27.
 15. Trading Economics, nickel spot price, 27 November 2026. https://tradingeconomics.com/commodity/nickel — accessed 2026-11-27.
 16. Phy2SUDOE, Product 2.2 report (Bandeira nickel phytomining plot). https://www.phytosudoe.eu/wp-content/uploads/2023/08/phy2SUDOE-product-2-2.pdf — accessed 2026-11-27.
+17. Mayer, J., "Here's how flowers can harvest vital metals", Deutsche Welle, 23 September 2025. https://www.dw.com/en/phytomining-harvesting-green-mining-business-solution-global-ev-demand/a-74095924 — *the harvest figure is the company's* — accessed 2026-12-23.
+18. Kruzman, D., "Metalplant Farms Chemicals for the Clean Energy Transition", *ACS Central Science* 11(2): 170–172, 2025. https://doi.org/10.1021/acscentsci.5c00049 — *news feature; 200–400 kg/ha is Metalplant's estimate* — accessed 2026-12-23.
+19. AVEVA, "Commercial farm extracts battery-grade nickel—and sequesters more CO2 than it produces". https://www.aveva.com/en/our-industrial-life/type/article/commercial-farm-extracts-battery-grade-nickel/ *(software supplier's customer story)* — accessed 2026-12-23.

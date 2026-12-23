@@ -25,9 +25,9 @@ Broad frameworks and worldviews. The "why".
 - [[Indigenous forest gardens]] — diversity still measurable 150 years after the gardeners were removed; the most durable result in this wiki
 - [[Food forest]] — the modern design practice, kept deliberately separate from the above
 - [[Woody plant encroachment]] — trees spreading into grassland, fought since the 1940s, and why clearing buys under seven years
-- **[[Phytoremediation]]** — cleaning land with plants: the hub page, and the distinction nobody draws between the techniques that remove the contaminant and the ones that remove nothing
+- **[[Phytoremediation]]** — cleaning land with plants: the hub page, and the distinction that is rarely drawn between the techniques that remove the contaminant and the ones that remove nothing
 - [[Phytoremediation field record]] — of 79 US field-scale projects, 31 reported any change in contaminant concentration, and EPA could not describe what was achieved for any contaminant class
-- [[Phytoextraction timescales]] — the mass balance nobody puts in one place: decades for moderate cadmium, centuries for zinc and lead, millennia for the fibre crops
+- [[Phytoextraction timescales]] — the mass balance rarely set out in one place: decades for moderate cadmium, centuries for zinc and lead, millennia for the fibre crops
 - **[[Contaminated biomass as material]]** — the page for a specifier: where the metals go when you burn or char the harvest, and the EU's open question of whether that harvest is biomass or waste
 - **[[Harmonized Results Management Framework]]** — the Great Green Wall's indicator set: a reporting system with the furniture of a verification scheme, whose headline land indicator is defined as one quantity, collected as another and labelled as a third
 - **[[Enhanced weathering]]** — crushed olivine spread to take up CO₂: a 1.25 t/t chemical ceiling, one field trial that could not use its alkalinity data, and one seller whose own documents give 94 to about 940 kg per tonne
@@ -46,8 +46,8 @@ Specific, describable techniques. The "how".
 - [[Restoration thinning]] — thinning a plantation toward old-growth structure, where the trees removed are deliberately not taken away
 - [[Conservation grazing]] — cattle run to save a butterfly, where the mechanism is nitrogen pollution and the butterfly is still disappearing
 - [[Targeted grazing for fuel reduction]] — sheep and goats eating what a wildfire would burn; a funding statute, almost no measurement, and a wool clip sold at fifteen cents a pound
-- **[[Textile composting]]** — the cloth demonstrably disappears; nobody has measured whether the soil gained anything
-- [[Agromining]] — farming nickel from serpentine ground; the only route in phytoremediation where the yield is a metal, and thirty years have produced about thirteen kilograms
+- **[[Textile composting]]** — the cloth demonstrably disappears and does not harm the compost; no trial was found of whether the soil gains
+- [[Agromining]] — farming nickel from serpentine ground; the only route in phytoremediation where the yield is a metal, with thirteen kilograms in the best-documented case and an unaudited company claim of three tonnes
 - **[[Short-rotation willow coppice]]** — Swedish *Salix* on sewage water and landfill leachate; the one phytoremediation-adjacent crop at real agricultural scale, down 59% since 1996
 - **[[Reed harvesting]]** — cutting *Phragmites* off a eutrophic Baltic shore; the harvest that removes the most nutrients and the harvest that yields a building material are six months apart
 - **[[Farmer-managed natural regeneration]]** — Sahelian farmers pruning the stumps already in their fields into trees; the cheapest practice in this wiki, and the one whose headline numbers least survive being followed to their sources
@@ -58,17 +58,17 @@ What actually comes out, and whether you can specify it in a project.
 - [[Climate Beneficial wool]] — US wool from ranches implementing a Carbon Farm Plan; concrete mechanism, modelled carbon, no soil sampling required
 - [[Climate Beneficial cotton]] — the same mark on cropland: glyphosate gone, soil sampled annually, externally assured — and a soil-carbon percentage that cannot be true
 - [[Haitian regenerative cotton]] — smallholder agroforestry cotton; strong social record, verification in name only
-- [[Mycelium composite]] — grown agricultural waste; genuinely certified home-compostable, soil-improvement claim never tested
+- [[Mycelium composite]] — grown agricultural waste; genuinely certified home-compostable; no controlled trial found for the soil-improvement claim
 - **[[Wool pellets]]** — the waste grades of a fleece as a slow-release nitrogen amendment; the one soil claim here that a university actually tested
 - [[Climatex Lifecycle]] — the 1990s compostable upholstery that started all of this, and what happened to it afterwards
 - **[[Biochar]]** — hub page: what it is, where it came from, what it does, and the gap between its gigatonne potential and its half-million-tonne reality
-- [[Biochar concrete]] — small doses make concrete *stronger*; fifteen years in, still no durability data and no standard
+- [[Biochar concrete]] — small doses make concrete *stronger*; now sold by a couple of firms, with mixed laboratory durability results, no long-term field data and no dedicated standard found
 - [[Biochar clay plaster]] — a render that is half charcoal, stores carbon in the wall, washes off again, and fails in a damp cellar
 - **[[Peat]]** — dead Sphagnum, millennia to accumulate, oxidised within years of use; the clearest anti-case in this wiki, with the most interesting argument attached
 - [[Mesquite hardwood]] — a dense desert hardwood in short crooked pieces, bulldozed across millions of acres, where the trees worth clearing and the trees worth milling are not the same trees
-- **[[Hemp from contaminated land]]** — the metal goes to the leaves and flowers and spares the stem, which makes the fibre the clean fraction; in thirty years nobody has made and sold anything from it
+- **[[Hemp from contaminated land]]** — the metal goes to the leaves and flowers and spares the stem, which makes the fibre the clean fraction; after thirty years no product sold from it could be found
 - **[[Reed - Phragmites]]** — thatch, panels and boards from winter-cut common reed; the nutrient-removal case that sells it belongs to the summer cut, which cannot be built with
-- [[Reed - Arundo donax]] — the other plant called "reed": the Egyptian and Mediterranean building species, recorded in enough detail to build from and with nothing measured
+- [[Reed - Arundo donax]] — the other plant called "reed": the Egyptian and Mediterranean building species, recorded in enough detail to build from, with no measurements of the buildings found
 - [[Typha]] — the invasive cattail of the Senegal River as board, block and thatch; the only Sahelian restoration material with a measured property and a named maker, and still nothing you can buy
 - **[[Ponda BioPuff]]** — bulrush seed-head fluff from rewetted English peat, as jacket insulation; 60% bulrush and 40% recycled polyester in the one place the blend is published, and a carbon figure that is mostly the credit for rewetting
 - **[[SÖKTAŞ regenerative cotton]]** — the one published soil dataset behind any regenerative fibre claim here: a single 5 ha plot in Turkey, no control, a topsoil gain only, and a project the brand says ended in 2024
@@ -117,7 +117,7 @@ Built and proposed work.
 - [[Metaleurop agricultural zone]] — 730 hectares of poisoned French farmland, a 2-hectare demonstrator, and the lead researcher saying in the press that the goal is no longer decontamination
 - [[Redbird Reef]] — 714 New York subway cars on the Delaware seabed; the success story, with its caveats restored
 - [[Osborne Reef]] — up to two million tyres off Fort Lauderdale, under removal since 2007; what a good idea costs when the fasteners fail
-- [[Louisiana Christmas tree marsh cribs]] — thirty years of kerbside trees dropped into eroding marsh, and not one published measurement
+- [[Louisiana Christmas tree marsh cribs]] — thirty years of kerbside trees dropped into eroding marsh, and one published evaluation found, from 1997
 - [[Burns Bog]] — the largest raised bog on the west coast of the Americas, rewetted by hand with 479 dams, and still warming the climate on a century horizon because of methane
 - [[Sea Garden Restoration Project]] — Parks Canada and two Nations bringing sea gardens back into cultivation, and an argument about whether half a beach should be left as a control
 - [[Galiano Conservancy DL 63 restoration]] — the forestry cluster's only measured site, where a decade of monitoring found differences "relatively small and in most cases not statistically significant"
@@ -175,11 +175,11 @@ Outcome-based is the standard this wiki cares about. Four things have been added
 | **Independent researcher, funded by the industry** | A university group, peer-reviewed, financed in partnership with the producers | [[Peatland Ecology Research Group]] |
 | **Independent accredited auditor, against the audited party's own rulebook** | A genuinely external certifier — applying a standard that was written from the certified party's concept | [[Lübeck Model]] — FSC and Naturland |
 
-The third is the most interesting and the easiest to misjudge. That group publishes findings that hurt its funders, states its funding openly, and reports modest success rates — yet no one outside the relationship has ever checked its central claim. **Honesty inside the loop is not independence of the loop.**
+The third is the most interesting and the easiest to misjudge. That group publishes findings that hurt its funders, states its funding openly, and reports modest success rates — yet no check of its Canadian results from outside that relationship was found. **Honesty inside the loop is not independence of the loop.**
 
 The fourth is the closest thing in this wiki to real external certification, and it still has a twist. Lübeck was the first German forest certified by Naturland (1997) and among the first by FSC (1998) — but both standards were *written from Lübeck's own concept*. The auditor is independent; the rulebook it audits against started life as the audited party's. Better than self-certification, and still not an outside body setting the bar.
 
-**Sometimes there is no scheme at all, and that is worth saying out loud.** Added 2026-11-27, from the phytoremediation cluster. Every other topic in this wiki has *something* — a mark, a standard, a protocol to criticise. [[Phytoremediation]] has none: no certificate, no credit, no threshold for an outcome, anywhere. Sites are judged against regulatory soil or water limits, and the measuring is done by the project team, the responsible party's consultants, or the researchers whose grant depends on the answer. **No independent re-measurement of any phytoremediation site was found.** A field with forty years of literature and no verification infrastructure is a different problem from a field with bad verification, and the questions below do not catch it — so ask a prior one: *is there a scheme here at all?*
+**Sometimes there is no scheme at all, and that is worth saying out loud.** Added 2026-11-27, from the phytoremediation cluster. Every other topic in this wiki has *something* — a mark, a standard, a protocol to criticise. [[Phytoremediation]] has none: no certificate, no credit and no threshold for an outcome was found. Sites are judged against regulatory soil or water limits, and the measuring is done by the project team, the responsible party's consultants, or the researchers whose grant depends on the answer. **No independent re-measurement of any phytoremediation site was found.** A field with forty years of literature and no verification infrastructure is a different problem from a field with bad verification, and the questions below do not catch it — so ask a prior one: *is there a scheme here at all?*
 
 **Apparatus is not verification, and the sixth row is what that looks like.** Added 2026-11-27, from the Great Green Wall. The opposite error to the one above: a programme with no certificate and no credit, but with a published indicator set, agreed definitions, a public dashboard, partner sign-off and the word *validated* on the cover of its central document. None of the five original rows fitted, because all five describe someone checking something. Here nobody does. Projects report to governments, governments report to the agency, the donors funding the work sign off on the aggregate, and the dashboard acquires authority from being a dashboard. **"Validated" means the definitions were agreed and the funders accepted the totals.** The failure differs from first-party certification in a way worth holding onto: a first-party scheme at least has one body you can name and hold responsible, whereas a report-based system distributes the reporting across everyone with an interest in the answer and leaves no one accountable for it. The UNCCD's own 2023 reviewer named the missing piece in two words — "standardised and verified". See [[Harmonized Results Management Framework]].
 

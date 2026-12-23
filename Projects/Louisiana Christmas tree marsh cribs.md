@@ -10,7 +10,7 @@ completed: Ongoing, annually
 actors: [Jefferson Parish Coastal Management, Louisiana National Guard, Louisiana Coastal Protection and Restoration Authority, NOAA, Southeastern Louisiana University Turtle Cove, local volunteers]
 materials: [discarded Christmas trees, timber cribbing, stakes]
 related: ["[[Regenerative end of life]]", "[[Living shorelines]]", "[[Deadwood retention]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Louisiana Christmas tree marsh cribs
@@ -60,18 +60,22 @@ Reported outputs across programmes:
 
 ## Outcomes / measured performance
 
-**This is the weak point, and it should be stated plainly: no measured outcome data was found.**
+**This is the weak point: for a programme this old, one published evaluation was found, from 1997, and nothing from the thirty years since.**
 
-Every figure above is an *output* — trees collected, miles of fence built, acres within a project boundary. Searching the literature and the programme reporting for subsidence measurements, accretion rates, vegetation survival or sediment trapping efficiency returned nothing. The National Guard reports describe the goals — stabilise shorelines, reduce erosion, trap sediment, encourage native marsh vegetation — as goals, with no monitoring attached.
+Boumans, Day, Kemp and Kilgen (*Ecological Engineering*, 1997) measured intertidal sediment fences in two Louisiana marshes: surface elevation, wave energy and vegetation establishment. A 2020 conference abstract, proposing a new study, calls it the only one done since the programme began and summarises it: the Christmas-tree fences **reduced wave energy and raised the marsh surface**, but plants had not colonised either site after three years. A search summary of the 1997 abstract says instead that one site did revegetate. The paper itself could not be opened here, so that disagreement is unresolved and no figures are quoted.
+
+> *Correction, 2026-12-23:* this section previously said that no measured outcome data was found, and that searching the literature "returned nothing". That was wrong. The 1997 study is in a mainstream journal and names its subject "intertidal sediment fences", not Christmas trees, which is probably why the first search missed it.
+
+Every figure in the sections above is an *output* — trees collected, miles of fence built, acres within a project boundary. The National Guard reports describe the goals — stabilise shorelines, reduce erosion, trap sediment, encourage native marsh vegetation — as goals, with no monitoring attached.
 
 The "250–300 acres restored" figure comes from promotional and secondary sources, not from a peer-reviewed evaluation or a Coastal Protection and Restoration Authority monitoring report.
 
-> [!warning] Thirty years and no published evaluation
-> This is the longest-running project in this wiki's end-of-life group and the one with the least evidence behind it. It is entirely plausible that it works — brushwood sediment trapping is well-established hydraulic engineering — but "plausible mechanism plus long duration" is exactly the combination that produced [[Osborne Reef]]. Somebody should have surveyed these sites.
+> [!warning] Thirty years and one early evaluation
+> This is the longest-running project in this wiki's end-of-life group and it is thinly evidenced for its age. The one study found supports the mechanism over three years at two sites. Whether the cribs hold marsh over decades, or across the parishes, is not shown by anything found — and "plausible mechanism plus long duration" is the combination that produced [[Osborne Reef]].
 
 ## Why it matters for this wiki
 
-**It is the cleanest example of mode 3 anywhere**, and mode 3 is the mode most useful to architects and landscape architects, because it is the one that uses the waste streams a construction site actually produces. A site clearance generates brash. A felled street tree generates brash. The same hydraulic logic applies to river banks, lake edges, dune toes and swales as to a Louisiana marsh, and the European tradition of fascine and brushwood bank protection is the same technique without the Christmas.
+**It is the cleanest example of mode 3 in this wiki**, and mode 3 is the mode most useful to architects and landscape architects, because it is the one that uses the waste streams a construction site actually produces. A site clearance generates brash. A felled street tree generates brash. The same hydraulic logic applies to river banks, lake edges, dune toes and swales as to a Louisiana marsh, and the European tradition of fascine and brushwood bank protection is the same technique without the Christmas.
 
 **It shows what a free waste stream buys.** The material arrives at the kerb at no cost, in enormous volume, on a predictable date, having already been paid for by somebody else for an entirely different reason. Almost no restoration project has that. When the state cut its funding, the parishes kept going — because the expensive input was never the trees.
 
@@ -80,7 +84,7 @@ The "250–300 acres restored" figure comes from promotional and secondary sourc
 ## Critique
 
 - **Output metrics standing in for outcome metrics**, for three decades. See above.
-- **State funding was withdrawn** — reported around 2010 — and the programmes now run on parish budgets, volunteers and National Guard training hours. That is a sign of fragility, and it is also a sign that nobody has produced the evidence that would justify funding it.
+- **State funding was withdrawn** — reported around 2010 — and the programmes now run on parish budgets, volunteers and National Guard training hours. That is a sign of fragility, and no recent evaluation was found that would make the case for funding it.
 - **Scale mismatch is extreme.** Louisiana loses land at a rate measured in tens of square kilometres a year. 5,000 trees a parish is not a response to that; river sediment diversions are. The programme's defenders generally accept this and argue for it on edge-stabilisation and civic-engagement grounds, which is the honest position.
 - **Contamination risk from the material.** Flocked, tinselled and decorated trees are explicitly excluded, which means the programme's integrity depends on public compliance at the kerb. Plastic in a marsh crib is marine debris.
 - **Species and provenance.** Dropping large volumes of non-native conifer biomass into a wetland is a nutrient and chemistry input as well as a structural one. No assessment of this was found.
@@ -104,3 +108,5 @@ The "250–300 acres restored" figure comes from promotional and secondary sourc
 9. *HuffPost*, "Louisiana's Holiday Tree Recycling Outlives State Budget Cut". https://www.huffpost.com/entry/louisianas-holiday-tree-r_b_798886 — accessed 2026-11-05
 10. E&E News, "One state's 'magical' tool to fight erosion: Christmas trees". https://www.eenews.net/articles/one-states-magical-tool-to-fight-erosion-christmas-trees/ — accessed 2026-11-05
 11. Verite News, "Organizations team up for marsh restoration project in Pointe-au-Chien tribal land", 19 January 2024. https://veritenews.org/2024/01/19/organizations-team-up-for-marsh-restoration-project-in-pointe-au-chien-tribal-land/ — accessed 2026-11-05
+12. Boumans, R.M.J., Day, J.W., Kemp, G.P. & Kilgen, K., "The effect of intertidal sediment fences on wetland surface elevation, wave energy and vegetation establishment in two Louisiana coastal marshes", *Ecological Engineering* 9: 37–50, 1997. https://doi.org/10.1016/S0925-8574(97)00028-1 — *not opened (HTTP 403); bibliographic record confirmed, findings taken from source 13 and a search summary* — accessed 2026-12-23.
+13. "The Christmas Tree Project – Friend or Foe of Louisiana's Salt Marshes", Geological Society of America 2020 Connects Online, abstract 13-4. https://gsa.confex.com/gsa/2020AM/webprogram/Paper358752.html — *a proposal for a study; no results from it were found* — accessed 2026-12-23.

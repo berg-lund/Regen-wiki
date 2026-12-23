@@ -6,7 +6,7 @@ tags: [concept, phytoremediation, biomass, waste-law, biochar, verification, end
 scale: EU and national; the question is formally open at both levels as of August 2025
 origin: Became urgent once phytoextraction projects started producing harvests nobody could place
 related: ["[[Phytoremediation]]", "[[Phytoextraction timescales]]", "[[Biochar]]", "[[European Biochar Certificate]]", "[[Regenerative end of life]]", "[[Hemp from contaminated land]]", "[[Short-rotation willow coppice]]", "[[Freiberg SRC phytoextraction]]", "[[Agromining]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Contaminated biomass as material
@@ -18,7 +18,7 @@ updated: 2026-11-27
 
 This is the page an architect or product designer needs, and the one the enthusiasm around [[Phytoremediation]] skips. Every scheme in that field ends at the same unanswered question, and this wiki's own [[Regenerative end of life]] framing makes it sharp: the five modes describe how an artefact's disposal can give something back, and **phytoextraction biomass is the one material class for which Mode 1 — return to soil — is not a virtue but a prohibition.** Putting it back would undo the work.
 
-So where does it go? The short answer, after a full sweep of the European projects that promised to answer this: **nowhere yet, anywhere, at any scale.**
+So where does it go? The short answer, after a full sweep of the European projects that promised to answer this: **nowhere yet, at any scale, that this research could find.**
 
 ## The legal gate
 
@@ -139,7 +139,7 @@ Against the README's table:
 
 - **EBC** is **threshold-based** on total content, owned by Carbon Standards International AG which also sells the C-sink credits, with an independent auditor. It cannot speak to leachability or performance, and its Basic class imposes no metal threshold at all.
 - **Emission and ash limits** are threshold-based and regulator-set, with operator self-monitoring — but the decisive act is the *classification*, made per site by operator and competent authority, and no European ruling exists.
-- **Outcome-based verification: none.** Nobody independent has returned to measure the soil, the char or the ash fate at any site in this research. "Verified" is not a word that applies to anything in this cluster.
+- **Outcome-based verification: none.** No independent return visit to measure the soil, the char or the ash fate was found for any site in this research. "Verified" is not a word that applies to anything found in this cluster.
 
 ## Limits & open questions
 

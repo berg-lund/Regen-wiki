@@ -9,13 +9,13 @@ founded: 2016
 website: https://www.madeofair.com/
 materials: ["biochar-filled thermoplastic", "Sequoia facade panels", "biocarbon functional fillers"]
 related: ["[[Biochar]]", "[[Biochar concrete]]", "[[Biochar clay plaster]]", "[[Durable carbon removal]]", "[[Regenerative end of life]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Made of Air
 
 > [!abstract] In one sentence
-> The Berlin company that turned [[Biochar]] into a mouldable thermoplastic and clad an Audi dealership in Munich with seven tonnes of it — the only built, publicly documented, architectural-scale use of biochar as a visible building material, and still, five years on, essentially the only one.
+> The Berlin company that turned [[Biochar]] into a mouldable thermoplastic and clad an Audi dealership in Munich with seven tonnes of it — the only built, publicly documented, architectural-scale use of biochar as a visible building material that this wiki has found, five years on.
 
 ## What they do
 
@@ -63,7 +63,7 @@ The reference project, and the reason the company is in this wiki.
 
 **What is genuinely established.**
 
-- **It was built, and it is standing.** That alone separates this from almost every other biochar building material. [[Biochar concrete]] has no commercial product; [[Biochar clay plaster]] has a handful of Swiss prototypes. This is a real façade on a commercial building, in the weather, since 2021.
+- **It was built, and it is standing.** That alone separates this from almost every other biochar building material. [[Biochar concrete]] has only recently reached the market, and no visible façade in it was found *(corrected 2026-12-23; this said it "has no commercial product")*; [[Biochar clay plaster]] has a handful of Swiss prototypes. This is a real façade on a commercial building, in the weather, since 2021.
 - **The underlying carbon physics is sound.** Pyrolytic carbon is stable, and its durability in a polymer matrix is at least that of the panel.
 - **Near price-parity**, if it holds, removes the usual objection to novel low-carbon materials.
 - **The company is still operating and still being funded.** In September 2025 it received close to **€1 million** in ProFIT grants from Berlin's investment bank IBB, to develop a fully circular façade panel. That last detail matters — see End of life.
