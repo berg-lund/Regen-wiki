@@ -47,6 +47,7 @@ Specific, describable techniques. The "how".
 - [[Restoration thinning]] — thinning a plantation toward old-growth structure, where the trees removed are deliberately not taken away
 - [[Conservation grazing]] — cattle run to save a butterfly, where the mechanism is nitrogen pollution and the butterfly is still disappearing
 - [[Targeted grazing for fuel reduction]] — sheep and goats eating what a wildfire would burn; a funding statute, almost no measurement, and a wool clip sold at fifteen cents a pound
+- **[[Silvopasture]]** — trees over grazed pasture: more life than open pasture in the tropics, not shown in temperate climates; the carbon goes into the trees, with no soil gain shown on temperate pasture; and the one large felling trial found gave big, weak, knotty logs
 - **[[Textile composting]]** — the cloth demonstrably disappears and does not harm the compost; no trial was found of whether the soil gains
 - [[Agromining]] — farming nickel from serpentine ground; the only route in phytoremediation where the yield is a metal, with thirteen kilograms in the best-documented case and an unaudited company claim of three tonnes
 - **[[Short-rotation willow coppice]]** — Swedish *Salix* on sewage water and landfill leachate; the one phytoremediation-adjacent crop at real agricultural scale, down 59% since 1996
@@ -135,7 +136,7 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Paludiculture]] · [[Roundwood construction]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
+*Front end:* [[Paludiculture]] · [[Roundwood construction]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
 > It is one of the most-linked gaps in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
