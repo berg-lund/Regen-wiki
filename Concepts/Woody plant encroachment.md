@@ -89,7 +89,7 @@ Indirect but real: encroachment is the reason there is a large, continuously ren
 - Apart from the cork oak case, the figures here are from North American drylands, and several are decades old; the Texas estimate is from 1995 and the Forest Service review from 2001.
 - Whether harvesting for product performs better than clearing for forage has not been tested in anything located.
 - No study projecting mesquite's future range under climate change was found, despite the claim being widely repeated.
-- The wanted pages [[Silvopasture]] and [[Holistic management]] both bear on this and neither exists yet.
+- [[Silvopasture]] is the deliberate version of trees on grassland. The wanted page [[Holistic management]] also bears on this and does not exist yet.
 
 ## Related
 - [[Mesquite hardwood]] — the material at the centre of the argument

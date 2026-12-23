@@ -12,7 +12,7 @@ updated: 2026-12-23
 # Agroforestry
 
 > [!abstract] In one sentence
-> Trees grown deliberately on the same land as crops or livestock — a gain over bare cropland on several measures, no shown gain in species over open pasture, and a source of timber that has performed well in the very few tests anyone has run on it.
+> Trees grown deliberately on the same land as crops or livestock — a gain over bare cropland on several measures, no shown gain in species over open pasture in Europe, and a source of timber with mixed results in the few tests found: promising for poplar, poor for pine on grazed land.
 
 ## What it is
 
@@ -48,7 +48,7 @@ Two European meta-analyses reach different headlines, and the detail conflicts m
 | **forest?** | **Yes** | Not significant; if anything, forest is richer |
 | *Which systems show the gain?* | Silvopastoral only | Silvoarable only |
 
-Pasture is the one comparison where they agree. For cropland this page leans on Mupepele, which is newer and tests that contrast directly, but on only 12 effect sizes. For forest there is no settled answer, partly because "forest" can mean a plantation or old woodland.
+Pasture is the one comparison where they agree. Two global reviews from 2026 do find more life in silvopasture than in open pasture, but one of them locates the gain in the tropics and subtropics and sees little or none in temperate and Mediterranean regions, which fits the European result; see [[Silvopasture]]. For cropland this page leans on Mupepele, which is newer and tests that contrast directly, but on only 12 effect sizes. For forest there is no settled answer, partly because "forest" can mean a plantation or old woodland.
 
 > [!note] Check what the headline number measures
 > Torralba's often-quoted effect of **0.454** is not a biodiversity result. It pools erosion, soil fertility, food, timber, biomass and biodiversity. The strongest effect by far is erosion control (2.23); biodiversity is 0.30, and biomass production is significantly *negative* (−0.53). About a dozen of the 52 studies it lists are, by title, set in orchards, mostly olive, and several compare cover crops with bare tillage. Those are real gains, but they come from covering the soil between trees that were already there, not from adding trees to a field. The abstract also says both system types increase biodiversity, while the results section finds that only for silvopasture.
@@ -106,7 +106,7 @@ Torralba found no significant difference in food or timber output, comparing one
 
 ### Is the timber any good?
 
-The worry is reasonable. Widely spaced trees grow fast, branch heavily and bend in the wind, all of which can lower wood quality. Two direct comparisons were found, and they do not fully agree.
+The worry is reasonable. Widely spaced trees grow fast, branch heavily and bend in the wind, all of which can lower wood quality. Two direct comparisons with plantation trees were found, and they do not fully agree. A third trial, of pine over pasture in New Zealand, gave poor timber; see [[Silvopasture]].
 
 **France: agroforestry poplar was stronger.** Lucie Heim's 2023 thesis peeled poplars of mainly one cultivar from an agroforestry plot (50 trees/ha) and a plantation (200 trees/ha) into laminated veneer lumber, then broke it:
 
@@ -132,7 +132,7 @@ These can both be true: strength and surface quality are different things. For a
 
 ## Is it regenerative?
 
-**Trees added to conventional cropland: yes, on current evidence**, for soil life and erosion, and for species number in the newer of two reviews, with soil carbon plausible and small. **Trees added to pasture: not shown** for species in either review, and soil carbon averages slightly negative. **Forest converted to agroforestry: unresolved**; the two reviews point in opposite directions. Keeping an old system such as the montado going is a different claim again — *maintained by use*, as [[Cork]] puts it.
+**Trees added to conventional cropland: yes, on current evidence**, for soil life and erosion, and for species number in the newer of two reviews, with soil carbon plausible and small. **Trees added to pasture: not shown** for species in either European review (the tropics look better, see [[Silvopasture]]), and soil carbon averages slightly negative. **Forest converted to agroforestry: unresolved**; the two reviews point in opposite directions. Keeping an old system such as the montado going is a different claim again — *maintained by use*, as [[Cork]] puts it.
 
 No outcome-based verification scheme specific to agroforestry was found. Counting hectares or trees planted is a practice measure.
 
@@ -145,7 +145,7 @@ No outcome-based verification scheme specific to agroforestry was found. Countin
 - Older farms may lose what they have: several sources describe traditional systems declining while research attention goes to new alley cropping.
 
 ## Related
-- [[Silvopasture]] — most of Europe's agroforestry by area, and still unwritten
+- [[Silvopasture]] — most of Europe's agroforestry by area; the timber trial, the soil-carbon record and the tropical biodiversity evidence
 - [[Farmer-managed natural regeneration]] — parkland trees in the Sahel, where yield also falls above a certain density
 - [[Food forest]] and [[Indigenous forest gardens]] — related, and separate evidence
 - [[Permaculture]] — a design method that draws on this field
