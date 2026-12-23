@@ -6,7 +6,7 @@ tags: [concept, forestry, timber, carbon, silviculture, continuous-cover]
 scale: Temperate forestry worldwide; a minority practice almost everywhere
 origin: Long-standing in central European selection forestry; revived in Britain, Scandinavia and North America from the 1990s
 related: ["[[Plockhugget]]", "[[Restoration thinning]]", "[[Galiano Conservancy DL 63 restoration]]", "[[Coppicing]]", "[[Deadwood retention]]", "[[Soil organic carbon]]"]
-updated: 2026-11-18
+updated: 2026-12-23
 ---
 
 # Continuous cover forestry
@@ -66,7 +66,7 @@ That single anecdote is the entire economic evidence base located for this conce
 ## Relevance to architecture & industrial design
 
 - **This is where clear-cut-free timber would come from**, and the reason the wiki has one supplier page and not ten.
-- **A specifier cannot currently distinguish** continuous-cover timber from conventional timber on performance grounds, because nobody has published the comparison.
+- **A specifier cannot currently distinguish** continuous-cover timber from conventional timber on performance grounds: no grade, mark or test found separates them. The effect on timber has been studied, mostly by inference. Forest Research's review for the UK found little literature on the question itself, concluded that continuous cover has the potential to produce high-quality timber if the original stand is good enough, and expected more variable logs. *(Corrected 2026-12-23: this said "nobody has published the comparison".)*
 - **Beware the slide between rows of the table above.** Promotional material frequently illustrates a timber claim with photographs of restoration work that produces no timber.
 
 ## Limits, tensions & open questions
@@ -90,6 +90,8 @@ That single anecdote is the entire economic evidence base located for this conce
 3. Scholz, O., Erickson, K. & Azevedo, J., "Restoring the Forest in a Young Coastal Douglas-fir Plantation", 16th International Conference, Society for Ecological Restoration, 2004. https://galianoconservancy.ca/wp-content/uploads/2022/09/restoration_paper_1.pdf — accessed 2026-11-18
 4. Hohendorf, Q.V., "Monitoring Forest Restoration Effectiveness on Galiano Island, British Columbia", MSc thesis, University of Victoria, 2018. https://galianoconservancy.ca/wp-content/uploads/2022/09/Monitoring-Forest-Restoration-Effectiveness-on-Galiano-Island-British-Columbia_2015_Hohendorf.pdf — accessed 2026-11-18
 5. Northwest Natural Resource Group, *A Forest of Your Own*, chapter 4, 2024. *(practitioner guide; the revenue figure is a projection, and the guide acknowledges its own bias)* https://www.nnrg.org/a-forest-of-your-own/ — accessed 2026-11-18
+6. Macdonald, E. & Gardiner, B., *The implications of transformation to continuous cover forestry systems for conifer timber quality and log supply in the UK*, final report to the Scottish Forestry Trust, Forest Research, 30 November 2005. https://cdn.forestresearch.gov.uk/2005/11/implications_of_transformation_to_ccf_conifer_timber_quality.pdf — *conclusions read* — accessed 2026-12-23.
+7. Macdonald, E., Gardiner, B. & Mason, W., "The effects of transformation of even-aged stands to continuous cover forestry on conifer log quality and wood properties in the UK", *Forestry* 83(1): 1–16, 2010. https://doi.org/10.1093/forestry/cpp023 — *the journal version; full text not opened* — accessed 2026-12-23.
 
 ---
 *Images: see `attachments/images/`. Record licence and attribution for every image used.*

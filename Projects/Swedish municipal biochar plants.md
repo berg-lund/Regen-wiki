@@ -10,7 +10,7 @@ completed: Ongoing
 actors: [Stockholm Vatten och Avfall, Telge Återvinning, NSR, Sysav, Renova, VAFAB, Biokol Sverige]
 materials: ["[[Biochar]] from park and garden waste", "recovered district heat"]
 related: ["[[Biochar]]", "[[Pyrolysis]]", "[[Stockholm Biochar Project]]", "[[European Biochar Certificate]]", "[[Durable carbon removal]]", "[[Regenerative end of life]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Swedish municipal biochar plants
@@ -108,7 +108,7 @@ The buyer that did materialise was commercial: the soil manufacturer **Hasselfor
 
 ## Why it matters for this wiki
 
-**It is the clearest evidence anywhere that mode 1 end-of-life infrastructure is a logistics problem, not a chemistry problem.** The same lesson appears in [[Billion Oyster Project]] — collection, transfer, curing, reprocessing, deployment — and here it appears in the negative. Every Swedish operator could pyrolyse. Few could feed the reactor.
+**It is the clearest evidence in this wiki that mode 1 end-of-life infrastructure is a logistics problem, not a chemistry problem.** The same lesson appears in [[Billion Oyster Project]] — collection, transfer, curing, reprocessing, deployment — and here it appears in the negative. Every Swedish operator could pyrolyse. Few could feed the reactor.
 
 **It corrects an international success story with local evidence.** The [[Stockholm Biochar Project]] is cited worldwide as a model. The Swedish record shows its pilot ran for six years, made about a hundred tonnes, and was shut down. That does not make the idea wrong; it makes the published version of it incomplete.
 

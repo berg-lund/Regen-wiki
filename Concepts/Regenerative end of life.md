@@ -6,7 +6,7 @@ tags: [concept, end-of-life, circularity, biodiversity, soil, habitat, verificat
 scale: From a single product to a decommissioned industrial structure
 origin: Converges from several unrelated traditions — Cradle to Cradle "biological nutrients" (1990s), artificial reef programmes (1950s onward), forest deadwood retention (1990s onward), and the green burial movement (2000s onward)
 related: ["[[Permaculture]]", "[[Deadwood retention]]", "[[Mycelium composite]]", "[[Climatex Lifecycle]]", "[[Billion Oyster Project]]", "[[Recompose]]", "[[Redbird Reef]]", "[[Osborne Reef]]", "[[Stockholm Biochar Project]]", "[[Louisiana Christmas tree marsh cribs]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Regenerative end of life
@@ -75,7 +75,7 @@ Three practical consequences.
 > [!warning] "Biodegradable" is not a mode
 > It is the absence of one. Biodegradation says the object will stop existing; it says nothing about whether anything benefits. Every project in this group that makes a soil-benefit claim — [[Mycelium composite]], [[Recompose]], Loop Biotech's mycelium coffin — asserts it from the material's chemistry rather than from a trial on the receiving soil. No controlled soil study from any of them was found in researching these pages.
 >
-> *Added 2026-11-18:* **[[Textile composting]] is a fourth instance of exactly this gap** — demonstrations measure how fast undyed cotton disappears (90 days managed, 3–6 months static) and never measure what the compost or the soil gained. A controlled study is under way at UC Merced and is unpublished.
+> *Added 2026-11-18:* **[[Textile composting]] is a fourth instance of exactly this gap** — demonstrations measure how fast undyed cotton disappears (90 days managed, 3–6 months static) and do not measure what the soil gained. A controlled study is under way at UC Merced and is unpublished. *(Corrected 2026-12-23: this said the compost had never been measured either. A 2024 Cornell study did measure it and found no harm; no soil trial was found.)*
 >
 > *Added 2026-11-29:* the [[Stella McCartney]] materials audit found five more. [[Mylo]] was called "completely biodegradable" by its maker c. 2018 and "not yet biodegradable" by its brand in 2023, with no test named by either. [[Kelsun]] is said to compost in "a few days" (maker) or 61 days (brand), with no test. BioCir Flex, a castor-oil sole material, is "industrially compostable" to a European standard — which fits no mode, and is the contrast with [[Mycelium composite]]'s home-compostable certification (see [[Plant-waste leathers]]). Bananatex's 96% marine biodegradation in 112 days is an oxygen-demand test in seawater, which says the fibre is consumed and nothing about what it does to the sea ([[Bananatex]]). All are mode 1 claims asserted from chemistry.
 >

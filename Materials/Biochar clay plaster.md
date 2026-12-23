@@ -8,7 +8,7 @@ produced-by: ["[[Ithaka Institute]]", "small specialist plasterers", "ThreeC (EU
 availability: Not an industrial product. Site-mixed from published ratios, with a handful of built examples, mostly Swiss
 end-of-life: "Clay-bound: fully reversible, re-wettable and separable. Lime- or cement-bound: not"
 related: ["[[Biochar]]", "[[Ithaka Institute]]", "[[Biochar concrete]]", "[[Regenerative end of life]]", "[[Durable carbon removal]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Biochar clay plaster
@@ -22,7 +22,7 @@ Developed and published by the [[Ithaka Institute]], principally in Hans-Peter S
 
 Japanese building practice has used charcoal for humidity control for a long time, which Schmidt's article notes as precedent.
 
-The idea has since appeared in the EU **ThreeC** project, which exhibits clay plaster with biochar as a construction product, but it has not reached industrial production anywhere.
+The idea has since appeared in the EU **ThreeC** project, which exhibits clay plaster with biochar as a construction product, but no industrial production was found. An Austrian company, natürlich bauen LM OG, and the University of Innsbruck ran a publicly funded project, **CarbonClay** (April 2023 – September 2024), to develop biochar–clay plasters, bricks and boards; its results were not found.
 
 ## Properties
 
@@ -90,7 +90,7 @@ The genuinely good news, and the reason this material belongs in this wiki rathe
 - **Unbound, dusty biochar — for example loose-filled in a roof build-up — can oxidise in humid air and poses a fire risk.** A binder is advised. This is a real hazard and it is easy to miss when the material is being discussed as "insulation".
 - **Exterior clay plaster needs oiling and polishing against rain**, which is a maintenance commitment, not a detail.
 - **No fire classification, no EN standard, no emissions testing.** In most European jurisdictions that alone rules it out of a specification for anything other than a private client's own project.
-- **One developer, one evidence base.** Everything here traces to the [[Ithaka Institute]], and has for more than a decade. That is a long time for a promising material to attract no independent testing, and the absence is informative.
+- **One developer behind the evidence on this page.** Every figure here traces to the [[Ithaka Institute]]. *(Corrected 2026-12-23: this said the material had attracted "no independent testing". The CarbonClay project above set out to do some; whether it published is not known.)*
 - **Compare the competition honestly.** Lime and clay plasters already buffer humidity and are standardised, tested and available. The incremental claim for biochar is better buffering plus carbon storage, and only the second is well supported.
 
 ## Related
@@ -108,3 +108,4 @@ The genuinely good news, and the reason this material belongs in this wiki rathe
 4. ThreeC, "Using biochar in internal and external wall finishes". https://threec.one.p2n.de/?p=4733 — accessed 2026-11-05
 5. Envirotec Magazine, "Is biochar suitable as a construction material?" https://envirotecmagazine.com/?p=466688 — accessed 2026-11-05
 6. European Commission, "Certification methodologies" — carbon storage in building products methodology planned for end-2026. https://climate.ec.europa.eu/areas-action/carbon-removals-and-carbon-farming/certification-methodologies_en — accessed 2026-11-05
+7. FFG (Austrian Research Promotion Agency), project database, "CarbonClay", project 4646450. https://projekte.ffg.at/projekt/4646450/pdf — *project description, not results; in German* — accessed 2026-12-23.

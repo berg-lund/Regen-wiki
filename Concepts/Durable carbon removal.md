@@ -6,7 +6,7 @@ tags: [concept, carbon-removal, cdr, carbon-markets, verification, biochar, perm
 scale: Global voluntary and, from 2026, EU-regulated carbon markets
 origin: Emerged as a distinct market category around 2020, separating "permanent" removals from forestry and soil offsets
 related: ["[[Biochar]]", "[[European Biochar Certificate]]", "[[Pyrolysis]]", "[[Regenerative end of life]]", "[[Savory Institute]]", "[[Climate Beneficial wool]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Durable carbon removal
@@ -58,7 +58,7 @@ So the state of play is: everyone agrees the metric is crude; nobody agrees in w
 
 ## Regulation: the EU CRCF
 
-The **Carbon Removals and Carbon Farming Regulation (EU) 2024/3012** created the first public certification framework for carbon removal anywhere. Its permanent-removals methodology — covering biochar carbon removal (BCR) alongside DACCS and BioCCS — was adopted by the Commission on **3 February 2026** as Delegated Regulation (EU) 2026/285, published in the Official Journal on 17 April and in force from **7 May 2026**.
+The **Carbon Removals and Carbon Farming Regulation (EU) 2024/3012** created the EU's first public certification framework for carbon removal. Its permanent-removals methodology — covering biochar carbon removal (BCR) alongside DACCS and BioCCS — was adopted by the Commission on **3 February 2026** as Delegated Regulation (EU) 2026/285, published in the Official Journal on 17 April and in force from **7 May 2026**.
 
 What it changes:
 

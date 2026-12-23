@@ -8,13 +8,13 @@ produced-by: []
 availability: Vernacular and local; no commercial supply chain, no standard, no specification located
 end-of-life: Biodegradable; mud-mortared walls return to soil, less the plastic sheeting now used as the waterproof layer
 related: ["[[Reed - Phragmites]]", "[[Thatch]]", "[[Wattle and daub]]", "[[Cob]]", "[[Bamboo]]", "[[Regenerative end of life]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Reed — *Arundo donax*
 
 > [!abstract] In one sentence
-> The tall Mediterranean and North African building reed — a different plant from the thatching reed of the Baltic — recorded in enough detail in Egypt's northern lakes to build a house from, and with almost nothing measured about it.
+> The tall Mediterranean and North African building reed — a different plant from the thatching reed of the Baltic — recorded in enough detail in Egypt's northern lakes to build a house from, though nothing measured about those houses was found; the engineering literature on the species is about particleboard.
 
 > [!warning] This page exists because two plants share one name
 > **Giant reed, *Arundo donax*** — this page. 6–8 m tall, up to 10 m in the tropics, stems 1–5 cm across. The building reed of the Mediterranean, North Africa and the Middle East.
@@ -93,6 +93,7 @@ What can be said is narrower and still worth something: a locally cut grass, bui
 Named here so the next session does not pay to rediscover that they are open:
 
 - **Harvest ecology.** When the culms are cut, what cutting does to the stand, and whether the stands used are wild, managed or planted — none of it located.
+- **Particleboard literature, not yet used here.** *Added 2026-12-23; the page summary previously said "almost nothing measured about it", which is true of the Egyptian building practice but not of the plant.* García-Ortuño et al. (2011) tested particleboard made from giant reed, and Ferrandez-García et al. (2020) measured mechanical and acoustic properties of urea-formaldehyde-bonded boards and rated the coarser ones Class D sound absorbers. Neither says anything about whole culms in a wall.
 - **Real strength data.** Esteves *et al.* (2003) and Soliman (2009) were not read and are the obvious first stop. Published bamboo-culm test methods are the likely comparison.
 - **Invasiveness.** *Arundo donax* is widely treated as a serious invasive species outside its native range, and is also grown as a bioenergy crop. Neither was researched for this page, and both bear directly on whether harvesting it is a benefit or a control measure. This is the largest gap.
 - **Zámolyi & Herbig**, "Reed as building material — renaissance of vernacular techniques" (Illmitz symposium proceedings) returned HTTP 403 on every attempt in the original research and may cover either species.
@@ -108,6 +109,8 @@ Named here so the next session does not pay to rediscover that they are open:
 1. Dabaieh, M. & Sakr, M., *Building with Reeds: Revitalizing a building tradition for low carbon building practice*, CIAV-ICTC 2015 ICOMOS Thailand International Conference, Lund University, 2015. *(the Egyptian vernacular record, construction methods, the workshop, and the Arundo donax property table — the source for everything on this page)* https://portal.research.lu.se/files/6135559/8408751.pdf — read in full — accessed 2026-11-18
 2. Esteves, B. *et al.* (2003) and Soliman, M. (2009), cited by Dabaieh & Sakr as the origin of the strength figures above. **Not read; not located.** Listed so the next attempt starts here.
 3. Zámolyi, F. & Herbig, U., "Reed as building material — renaissance of vernacular techniques", in Csaplovics, E. & Schmidt, J. (eds.), proceedings of the International Symposium on Advanced Methods of Monitoring Reed Habitats, Illmitz; Rhombos Verlag, Berlin, 2010/2011. **Could not be opened — HTTP 403.** Species coverage unknown. — accessed 2026-11-18
+4. García-Ortuño, T. et al., "Evaluation of the physical and mechanical properties of particleboard made from giant reed (*Arundo donax* L.)", *BioResources* 6(1): 477–486, 2011. https://doi.org/10.15376/biores.6.1.477-486 — *not opened; bibliographic record confirmed* — accessed 2026-12-23.
+5. Ferrandez-García, M.T. et al., "Assessment of the Physical, Mechanical and Acoustic Properties of *Arundo donax* L. Biomass in Low Pressure and Temperature Particleboards", *Polymers* 12(6): 1361, 2020. https://doi.org/10.3390/polym12061361 — *abstract read* — accessed 2026-12-23.
 
 ---
 *Images: see `attachments/images/`. Record licence and attribution for every image used.*

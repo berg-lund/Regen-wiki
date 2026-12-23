@@ -6,7 +6,7 @@ tags: [concept, phytoremediation, contaminated-land, soil, remediation, biomass]
 scale: Global; several thousand documented sites, almost all experimental or pilot
 origin: Named in the 1980s; the modern field dates from Chaney's 1983 proposal and the hyperaccumulator work of the 1990s
 related: ["[[Phytoremediation field record]]", "[[Phytoextraction timescales]]", "[[Contaminated biomass as material]]", "[[Agromining]]", "[[Short-rotation willow coppice]]", "[[Hemp from contaminated land]]", "[[GREENLAND]]", "[[Regenerative end of life]]", "[[Mycoremediation]]", "[[Willow]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Phytoremediation
@@ -69,8 +69,8 @@ This wiki's question is whether a practice yields a material. Across every clust
 
 | Tier | What exists | Example |
 | --- | --- | --- |
-| **A metal, recovered** | Nickel, on naturally nickel-rich ground. Real kilograms, no buyer yet | [[Agromining]] |
-| **A fuel** | Willow and poplar chips to district heating; the only thing harvested at scale anywhere | [[Short-rotation willow coppice]] |
+| **A metal, recovered** | Nickel, on naturally nickel-rich ground. Kilograms on record; one company reports tonnes, unaudited | [[Agromining]] |
+| **A fuel** | Willow and poplar chips to district heating; the only thing found to be harvested at scale | [[Short-rotation willow coppice]] |
 | **A fibre, in principle** | Hemp stems are the cleanest part of the plant. Nothing has been built | [[Hemp from contaminated land]] |
 | **Nothing** | Most sites. The crop is cut for sampling, or left standing | Most of [[Phytoremediation field record]] |
 

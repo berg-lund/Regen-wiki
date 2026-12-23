@@ -7,7 +7,7 @@ parent-concept: "[[Agroforestry]]"
 region: Sahel — Niger (Maradi and Zinder), Mali, Burkina Faso, Senegal; spreading into northern Nigeria
 cycle-time: Stems selected at clearing; usable size claimed within four to five years; stump turnover in the original model about five years
 related: ["[[Great Green Wall]]", "[[Sahel regreening attribution]]", "[[Coppicing]]", "[[Agroforestry]]", "[[Silvopasture]]", "[[Soil carbon verification]]", "[[Indigenous forest gardens]]", "[[Woody plant encroachment]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Farmer-managed natural regeneration
@@ -41,8 +41,8 @@ Typical densities: projects advised at least 40 trees per hectare; surveys in Zi
 | Poles and "construction materials" | **no dimensions published** | local building, sold in village wood markets, exported south to Nigeria |
 | Baobab leaves, fruit, gum | — | food, sale |
 
-> [!warning] Nobody has quantified the wood
-> This is the finding of the materials search, and it is a strong one. The claim that mature parkland trees are "cut down and sold in local wood markets for poles and construction materials" traces to a single general sentence in one 2009 report. **No stems per hectare per year, no cubic metres, no pole diameter or length, no species-by-use table and no pole price was found in anything opened, in English or French.** A practice covering somewhere between 5 and 21 million hectares has no published wood yield.
+> [!warning] The wood is almost unquantified
+> This is the finding of the materials search, and it is a strong one. The claim that mature parkland trees are "cut down and sold in local wood markets for poles and construction materials" traces to a single general sentence in one 2009 report. **No stems per hectare per year, no cubic metres, no pole diameter or length, no species-by-use table and no pole price was found in anything opened, in English or French.** A practice covering somewhere between 5 and 21 million hectares has no published yield of poles or building wood that could be found.
 >
 > The one measured fuelwood figure is **0.043 t/ha/yr**, from a CIRAD inventory of the Zinder supply basin — 122 one-hectare plots over 5.1 million hectares, a sampling rate of 0.0024%, with productivity computed as crown biomass divided by a theoretical ten-year pollard rotation and halved for losses. The same author gives northern Cameroon parklands at 1.07 and 3 t/ha/yr: 25 to 70 times higher. The author says precise production figures "remain elusive".
 

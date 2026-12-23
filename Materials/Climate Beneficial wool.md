@@ -8,7 +8,7 @@ produced-by: ["[[Fibershed]]", "Carbon Cycle Institute", "NCAT Climate Beneficia
 availability: Commercial but small; yarn, fabric and finished garments from a short list of US suppliers
 end-of-life: Biodegradable protein fibre; compostable if undyed and unblended
 related: ["[[Climate Beneficial Agriculture]]", "[[Climate Beneficial cotton]]", "[[Fibershed]]", "[[Savory Institute]]", "[[Regenerative natural rubber]]", "[[Carbon farming]]", "[[Silvopasture]]", "[[Permaculture]]"]
-updated: 2026-11-18
+updated: 2026-12-23
 ---
 
 # Climate Beneficial wool
@@ -85,7 +85,7 @@ For an interior or furniture specification, the practical route is Imperial Yarn
 
 Untreated wool is a biodegradable protein fibre and will compost. This holds only if it is undyed or naturally dyed, unblended with synthetics, and not superwash-treated (which coats the fibre in polymer resin). A wool-polyester blend is not compostable, whatever the wool's origin.
 
-**The verification says nothing about any of this** — the mark has no end-of-life component. And "unblended" is not a safe assumption: the 2025 annual report records a project blending Climate Beneficial wool with a PHA biopolymer. That it decomposes is a chemical property of untreated wool, asserted from chemistry — [[Textile composting]] records that **nobody has measured what a composted textile returns to the soil.**
+**The verification says nothing about any of this** — the mark has no end-of-life component. And "unblended" is not a safe assumption: the 2025 annual report records a project blending Climate Beneficial wool with a PHA biopolymer. That it decomposes is a chemical property of untreated wool, asserted from chemistry — [[Textile composting]] records that **no trial was found of what a composted textile returns to the soil.**
 
 The low grades of the same fleece — bellies, necks, skirtings — mostly never reach a mill at all. Where they are used, the documented route is [[Wool pellets]]: a slow-release nitrogen amendment at roughly 9-0-4, and the one fibre-to-soil claim in this wiki with an independent agronomic trial behind it.
 

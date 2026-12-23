@@ -8,13 +8,13 @@ produced-by: ["Ecovative / Mushroom® Packaging", "Grown bio", "Magical Mushroom
 availability: Commercial for packaging; commercial but niche for acoustic and interior panels; not a structural material
 end-of-life: Home-compostable, certified to ASTM D6400 with BPI soil toxicology; the soil-improvement claim beyond that is unverified
 related: ["[[Regenerative end of life]]", "[[Recompose]]", "[[Hempcrete]]", "[[Climatex Lifecycle]]"]
-updated: 2026-11-05
+updated: 2026-12-23
 ---
 
 # Mycelium composite
 
 > [!abstract] In one sentence
-> Agricultural waste glued together by a living fungus, grown to shape in days, then heat-killed — genuinely certified home-compostable, and the manufacturers' further claim that it *improves* the soil it composts into has, as far as this wiki can establish, never been tested against a control.
+> Agricultural waste glued together by a living fungus, grown to shape in days, then heat-killed — genuinely certified home-compostable, and the manufacturers' further claim that it *improves* the soil it composts into has no published controlled trial that this wiki could find.
 
 ![A candle in its mycelium packaging. The material is grown into a mould around the object it will protect.](../attachments/images/mycelium-packaging-candle.jpg)
 *Photo: Commons user Lilylily1407, CC BY-SA 4.0. [Commons file page](https://commons.wikimedia.org/wiki/File:Candle_and_its_mycelium_packaging.jpg)*
@@ -62,7 +62,7 @@ Values vary enormously with substrate, strain, densification and conditioning. A
 - **Where does it actually go?** The company itself notes the packaging can go in the bin or industrial compost, and only *recommends* home composting. Absent a return system, the realistic end-of-life for most of this material is landfill — where, being organic, it decomposes anaerobically and produces methane. A mode 1 material without a route to the soil is worse than inert.
 
 > [!note] What it would take to settle this
-> A pot trial: identical growing medium, with and without composted mycelium composite at a stated rate, measuring biomass and soil organic matter over a season. This is an undergraduate experiment. That nobody has published it after nearly twenty years of commercial production is itself informative.
+> A pot trial: identical growing medium, with and without composted mycelium composite at a stated rate, measuring biomass and soil organic matter over a season. This is an undergraduate experiment. None was found after nearly twenty years of commercial production, which is itself informative.
 
 ## Applications in architecture & industrial design
 

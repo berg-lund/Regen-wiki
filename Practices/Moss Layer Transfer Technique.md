@@ -7,7 +7,7 @@ parent-concept: "[[Peatland carbon and reversal]]"
 region: Developed in Quebec; applied across Canada, trialled elsewhere
 cycle-time: Plant cover in 3–5 years; peat-accumulating function unproven beyond one site
 related: ["[[Peat]]", "[[Peatland Ecology Research Group]]", "[[Burns Bog]]", "[[Soil carbon verification]]", "[[Durable carbon removal]]"]
-updated: 2026-11-18
+updated: 2026-12-23
 ---
 
 # Moss Layer Transfer Technique
@@ -48,7 +48,7 @@ The 2025 long-term assessment — 147 restored sectors against 227 natural refer
 
 ## Carbon: one site does most of the work
 
-All the detailed carbon evidence comes from **Bois-des-Bel**, near Rivière-du-Loup, Quebec: 8.1 ha restored by this method in autumn 1999, within an 11 ha sector vacuum-harvested from 1972 to 1980.
+Almost all the detailed carbon evidence found comes from **Bois-des-Bel**, near Rivière-du-Loup, Quebec: 8.1 ha restored by this method in autumn 1999, within an 11 ha sector vacuum-harvested from 1972 to 1980. The exception found is a 0.24 ha Estonian trial of a slightly modified version of the method: three years after restoration it was still a net source, at 3.8–4.1 t CO₂e/ha/yr against 10.2 for bare peat alongside (Järveoja et al., 2016). *(Added 2026-12-23; this previously said "all the detailed carbon evidence".)*
 
 | Finding | Value |
 | --- | --- |
@@ -98,6 +98,7 @@ A restoration that depends on a water table is a restoration with a climate depe
 3. Breton, G., Guêné-Nanchen, M. & Rochefort, L., "Long-term assessment of the Moss Layer Transfer Technique for the restoration of Sphagnum-dominated peatlands", *Restoration Ecology* 34(1), e70212, 2025. *(funded by NSERC CRDPJ517951-17 and the Canadian Sphagnum Peat Moss Association)* https://doi.org/10.1111/rec.70212 — *abstract and funding statement only; full text returned 403* — accessed 2026-11-18
 4. Nugent, K.A., Strachan, I.B., Roulet, N.T., Strack, M., Frolking, S. & Helbig, M., "Prompt active restoration of peatlands substantially reduces climate impact", *Environmental Research Letters* 14: 124030, 2019. https://doi.org/10.1088/1748-9326/ab56e6 — *full text read* — accessed 2026-11-18
 5. He, H., Strachan, I.B. & Roulet, N.T., "Simulating ecosystem carbon dioxide fluxes and their associated influencing factors for a restored peatland", *Biogeosciences* 22: 1355–1368, 2025. https://bg.copernicus.org/articles/22/1355/2025/ — accessed 2026-11-18
+6. Järveoja, J. et al., "Impact of water table level on annual carbon and greenhouse gas balances of a restored peat extraction area", *Biogeosciences* 13: 2637–2651, 2016. https://doi.org/10.5194/bg-13-2637-2016 — accessed 2026-12-23.
 
 ---
 *Images: see `attachments/images/`. Record licence and attribution for every image used.*

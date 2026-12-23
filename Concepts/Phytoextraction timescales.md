@@ -6,13 +6,13 @@ tags: [concept, phytoremediation, phytoextraction, metals, arithmetic, soil]
 scale: Applies to every metal phytoextraction claim; worked here for Cd, Zn, Pb, Ni and PFAS
 origin: The mass balance has been published since the 1990s and is routinely omitted from the summaries
 related: ["[[Phytoremediation]]", "[[Phytoremediation field record]]", "[[Short-rotation willow coppice]]", "[[Agromining]]", "[[Contaminated biomass as material]]", "[[Freiberg SRC phytoextraction]]"]
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Phytoextraction timescales
 
 > [!abstract] In one sentence
-> A hectare of soil 30 cm deep weighs about 4,000 tonnes; a good crop takes a few tonnes of dry matter off it carrying a few milligrams of metal per kilogram — so the arithmetic that nobody puts in one place gives decades for moderate cadmium, centuries for zinc and lead, and millennia for the fibre crops.
+> A hectare of soil 30 cm deep weighs about 4,000 tonnes; a good crop takes a few tonnes of dry matter off it carrying a few milligrams of metal per kilogram — so the arithmetic, which is rarely set out in one place, gives decades for moderate cadmium, centuries for zinc and lead, and millennia for the fibre crops.
 
 ## Why this page exists
 

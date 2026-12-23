@@ -68,7 +68,10 @@ are equally good results, and each needs the same standard of proof.
   this as much as a claim does.
 - **Write a negative as a search result, not a fact:** "not found", with what was searched,
   in which languages, and when. Several agents failing to find something is weak
-  corroboration, because they share a search engine, a brief and a question.
+  corroboration, because they share a search engine, a brief and a question. Carry the
+  same hedge into the page summary and the README line, and before writing "never" or
+  "the only", search once in the other field's words: the 1997 study of Louisiana's
+  Christmas-tree cribs is about "intertidal sediment fences".
 - **A reported contradiction is a lead.** Both figures may be right (§8.4).
 - **Note what one email would settle**, and say in the PR that nobody sent it.
 

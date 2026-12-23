@@ -9,7 +9,7 @@ founded: 1992 (Université Laval)
 website: https://gret-perg.ulaval.ca
 materials: ["[[Peat]]"]
 related: ["[[Moss Layer Transfer Technique]]", "[[Peat]]", "[[Soil carbon verification]]", "[[Savory Institute]]", "[[European Biochar Certificate]]"]
-updated: 2026-11-18
+updated: 2026-12-23
 ---
 
 # Peatland Ecology Research Group
@@ -53,8 +53,12 @@ This matters, and the honest answer runs against the cynical reading.
 
 The nearest thing to an independent measurement found is a 2022 carbon-balance study at [[Burns Bog]] — and that is a government conservancy, not an industry site, and was not restored by the group's own method.
 
+**Outside Canada the method has been measured by others.** Järveoja and colleagues (*Biogeosciences*, 2016) used a slightly modified version of the group's moss layer transfer technique on 0.24 ha of an Estonian extraction site, with European and Estonian public funding. Three years on, the restored plots were still net greenhouse-gas sources, at 3.8–4.1 t CO₂e/ha/yr, against 10.2 for the unrestored bare peat beside them: a real improvement, not yet a sink. One co-author has also published with [[Line Rochefort]], so this is independent of the Canadian producers rather than of every contact with the group.
+
+> *Correction, 2026-12-23:* this page previously said the proposition "has never been tested by anyone without a relationship to the people who benefit". The search behind that covered Canadian outcomes only.
+
 > [!warning] The distinction this page is for
-> *Honesty inside the loop is not the same as independence of the loop.* The research here appears to be honest, careful and self-critical. It is still the case that the proposition "restoration works" has never been tested by anyone without a relationship to the people who benefit from it being true.
+> *Honesty inside the loop is not the same as independence of the loop.* The research here appears to be honest, careful and self-critical. For **Canadian** sites, no test of the proposition "restoration works" was found by anyone without a relationship to the people who benefit from it being true.
 >
 > This is a better arrangement than [[Savory Institute]]'s, where the body that designs the verification performs it. It is a different arrangement from [[European Biochar Certificate]]'s, which is threshold-based and owned by a seller of credits. It deserves its own row.
 
@@ -92,6 +96,7 @@ Indirect but real. If you specify a growing medium, this is the organisation who
 4. González, E. & Rochefort, L., "Drivers of success in 53 cutover bogs restored by a moss layer transfer technique", *Ecological Engineering* 68: 279–290, 2014. https://doi.org/10.1016/j.ecoleng.2014.03.051 — accessed 2026-11-18
 5. Rochefort, L., Boismenu, C., Guêné-Nanchen, M. & Boudreau, S., "Management and ecological restoration of peatlands for a sustainable Canadian horticultural peat industry", CSPMA. *(industry-published; Boudreau is CSPMA staff)* https://peatmoss.com/en/sustainability/canadian-peatland-restoration/ — accessed 2026-11-18
 6. Nyberg, M., Black, T.A., Ketler, R., Lee, S.-C., Johnson, M., Merkens, M., Nugent, K.A. & Knox, S.H., "Impacts of active versus passive re-wetting on the carbon balance of a previously drained bog", *Journal of Geophysical Research: Biogeosciences* 127(9), 2022. https://doi.org/10.1029/2022JG006881 — accessed 2026-11-18
+7. Järveoja, J., Peichl, M., Maddison, M., Soosaar, K., Vellak, K., Karofeld, E., Teemusk, A. & Mander, Ü., "Impact of water table level on annual carbon and greenhouse gas balances of a restored peat extraction area", *Biogeosciences* 13: 2637–2651, 2016. https://doi.org/10.5194/bg-13-2637-2016 — *full text opened; one year of chamber measurements, one site* — accessed 2026-12-23.
 
 ---
 *Images: see `attachments/images/`. Record licence and attribution for every image used.*
