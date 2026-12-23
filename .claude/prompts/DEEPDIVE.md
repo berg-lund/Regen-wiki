@@ -1,3 +1,6 @@
+<!-- Template. Before giving this to an agent, fill in the paths, the question and today's date.
+     Other angle brackets in the dossier skeleton are for the agent to fill. -->
+
 # Deep-dive brief — building an evidence dossier from a podcast episode
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
@@ -13,9 +16,12 @@ specific existing pages; read those too, because a large part of your job is fin
 episode **supports, complicates or contradicts** what those pages already say.
 
 The wiki's standing test: *does this give something back to the ecosystem it came from?* If the
-honest answer is "it's just less bad", that must be said plainly. The wiki prizes honest accounting
-of weak evidence over enthusiasm. A finding that an often-repeated claim has no evidence behind it
-is **more** valuable here than a finding that confirms it.
+honest answer is "it's just less bad", that must be said plainly.
+
+**Calibration is the goal, not debunking.** A claim confirmed, refuted or left open is an equally
+good result, and each needs the same standard of proof. Before calling a number wrong, check that
+you have the current edition. Write a negative as "not found", with what you searched, in which
+languages, and when.
 
 ## Source discipline — the most important rule
 

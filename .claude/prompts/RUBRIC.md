@@ -1,3 +1,6 @@
+<!-- Worked example from the 2026-11-18 podcast run, not a template. Before reuse, replace the episode
+     wording, the page clusters and the known gaps (several are now pages) from the current README.md. -->
+
 # Triage rubric — Future Ecologies episodes against the "Regen" wiki
 
 ## What the wiki is

@@ -1,3 +1,6 @@
+<!-- Template. Before giving this to an agent, fill in the paths, the question and today's date.
+     Other angle brackets in the dossier skeleton are for the agent to fill. -->
+
 # Deep-dive brief — building an evidence dossier from the open web
 
 You are producing **raw material for someone else to write from**. You are not writing wiki pages.
@@ -11,13 +14,15 @@ verification taxonomy (practice-based / plan-based / threshold-based / measured-
 outcome-based, and first-party vs independent), and its five modes of regenerative end of life.
 
 The wiki's standing test: *does this give something back to the ecosystem it came from?* If the
-honest answer is "it's just less bad", that must be said plainly. The wiki prizes honest accounting
-of weak evidence over enthusiasm. **A finding that an often-repeated claim has no evidence behind
-it is more valuable here than a finding that confirms it.**
+honest answer is "it's just less bad", that must be said plainly.
 
-This session's specific question, which every cluster serves: **phytoremediation that produces a
-useful yield** — biomass, energy, a recovered metal, or in the best case a material a designer or
-architect could specify. For every case you record, answer explicitly:
+**Calibration is the goal, not debunking.** A claim confirmed, refuted or left open is an equally
+good result, and each needs the same standard of proof. Before calling a number wrong, check that
+you have the current edition. Write a negative as "not found", with what you searched, in which
+languages, and when.
+
+This session's specific question, which every cluster serves: **<the question>**. For every case you
+record, answer explicitly (replace these four if the question is not about a yield):
 
 1. **Was anything actually harvested, at what scale, and over what period?**
 2. **Where did the harvest go?** Landfill, incineration, energy, a recovered metal, a product?
@@ -48,6 +53,9 @@ Never spoof a user agent.
 
 - **Mine bibliographies before searching the open web.** The reference list of a good report or
   review outranks a search engine. Say which sources came from a bibliography.
+- **Follow citations forwards as well as back.** Look for newer work that cites your key sources;
+  `api.openalex.org/works/doi:<doi>` lists citing papers and open copies without an account.
+- **Search in the language of the place**, and with species, trade and practitioners' terms.
 - **Multiply out every published table you intend to cite.** Unit errors in this literature are
   common and have twice changed what this wiki published. If a number does not survive the
   arithmetic, record the discrepancy, not the number.
@@ -66,8 +74,8 @@ Write to the path given in your assignment, in this structure:
 
 ```markdown
 # Dossier: <topic>
-Compiled: 2026-11-27
-Research question: phytoremediation with a useful yield — <this cluster's angle>
+Compiled: <today's date>
+Research question: <the question> — <this cluster's angle>
 
 ## 1. Summary
 <Five to ten lines: what is actually here for this wiki, and how strong it is.>
@@ -77,7 +85,7 @@ Research question: phytoremediation with a useful yield — <this cluster's angl
 People), page type, and in two to four sentences what it would say and what its honest limit is.
 Say plainly if you think a proposed page should NOT be written, and why.>
 
-## 3. The yield question
+## 3. The four questions
 <A table and commentary answering the four numbered questions above for every case in this
 cluster. This is the heart of the dossier.>
 
@@ -87,7 +95,7 @@ cluster. This is the heart of the dossier.>
 - status: [PRIMARY] / [FIRST-PARTY] / [ATTRIBUTED] / [UNSUPPORTED]
 - what the evidence says: <specific. numbers, units, place, date, plot size, method.>
 - limits: <what the source itself does not establish>
-- source: <author, title, publication, year, URL, DOI, accessed 2026-11-27>
+- source: <author, title, publication, year, URL, DOI, accessed <date you opened it>>
 
 ## 5. Arithmetic
 <Every calculation you did yourself, with the working shown, clearly labelled as yours.>
@@ -112,7 +120,7 @@ whether their work recurs across clusters.>
 to try to get round it.>
 
 ## 11. Source list
-<Numbered. Full references: author, title, publication, year, full URL, accessed 2026-11-27.
+<Numbered. Full references: author, title, publication, year, full URL, accessed <date you opened it>.
 Only sources you actually opened.>
 ```
 

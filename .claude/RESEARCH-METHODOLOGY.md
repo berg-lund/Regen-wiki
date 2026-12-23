@@ -1,51 +1,25 @@
-# Large-scale source mining for this wiki — method, costs, and what to do differently
+# Research run log
 
-Written 2026-11-18 after mining all 94 episodes of the *Future Ecologies* podcast.
-**Extended the same day (§8) after sweeping all 564 items of fibershed.org** — an
-organisation's own website rather than a podcast back-catalogue. That run cost
-**~1.9M tokens where a naive application of §2 would have cost ~5.6M**, and the
-difference is almost entirely one change to Phase 1. If you are mining a website
-rather than a transcript corpus, **read §8 before §2.**
+**The current rules are in `METHOD.md`. Start there.** This file is the history behind
+them: nine runs between 2026-11-18 and 2026-12-10, kept because the dossiers cite its
+section numbers and because each section says what that run could not reach. Its "rules",
+"additions to the checklist" and "do differently" lists are what each run concluded at
+the time. Where they differ from `METHOD.md`, `METHOD.md` wins.
 
-**Extended again on 2026-11-18 (§9) after a three-source run with no subagents.**
-If someone handed you a short list of sources rather than a corpus, none of §2
-applies: **read §9 and skip the rest.**
+**Corrections, 2026-12-23,** from a review of the whole file:
 
-**Extended again on 2026-11-27 (§10) after a wide open-web run with two supplied
-sources and five parallel agents.** The missing case: no corpus, but a question too
-broad for one reader. **If the request is wide and the sources are few, read §10** —
-it clusters the question rather than the corpus, and it carries the one rule this
-file had not previously stated: *re-fetch the numbers the pages will be built on
-yourself, before writing.*
-
-**Extended again on 2026-11-27 (§11) after a 61-page advocacy website with a large
-PDF trail.** The small-corpus case: **under about a hundred pages, skip triage
-entirely**, harvest the site for its link index, and mine the linked PDFs instead —
-and audit each document against *itself*, not only against its later editions.
-**§11.10 is the one to read even if you read nothing else here:** the run's best
-evidence came from a dashboard that both the agent and the orchestrator had written
-off as unreachable because a plain fetch returned an empty page.
-
-**Extended again on 2026-11-29 (§12) after a brand's list of thirty "innovative
-materials".** The case where the corpus is a *company's marketing page* and the
-evidence is with the makers. If the request is "go through the materials on this page
-and add the ones that fit", read §12: it carries the one question that changed every
-verdict — *what is it made of, by mass, according to three sources?* — and the
-observation that the brand's own annual report is the cheapest audit instrument in
-the run.
-
-**Extended again on 2026-11-29 (§13) after a 3,000-material trade catalogue.** The case where
-the list is too big to read and its own tags do not measure what you want. If the request is "find the
-products on this marketplace that fit", read §13: **run the census and show the user the counts before
-choosing scope** (the plan's estimate was off by 3×), filter on two separate axes, and read the product's
-own audit instrument — for building products, the EPD's module table, where a verified declaration put
-4,554 kg of carbon in 115 kg of cork. *(That was a superseded version, which the run did not notice; the current
-one says 51.29 kg and keeps a credit eleven times larger — §14, which is why "check the version" is now in §6.)*
-
-Lives in `.claude/` so it travels with the repo and stays out of the Obsidian vault.
-
-This is a working note for future sessions, not a style guide. For how pages should
-read, see `README.md` and `Templates/`.
+- **§8's saving is an estimate, not a measurement.** The 1.85M tokens are mostly measured. The
+  5.6M they are compared with is the podcast run's per-item triage cost multiplied by 564
+  and was never run. "Same coverage" was never tested either. Reading an index yourself is
+  still the sensible default; the size of the saving is unknown.
+- **Agents agreeing is not independent confirmation** (§10.1, §10.4, §10.6). They shared a
+  brief, a search engine and a leading question. "All five found no seller" means none was
+  found.
+- **"Every refusal was correct"** (§4, §8.4, §11.5, §12.5) is the orchestrator's own
+  judgement. The log records no later check of a refused page.
+- **"The supplied sources were the weakest ones used"** (§9.2) describes one run. In §14
+  the supplied documents were the best evidence.
+- **The podcast run cost about 2.9M tokens** (§3), not the 2.6M given in §11.4.
 
 ---
 
@@ -226,66 +200,16 @@ they confirmed.** That asymmetry is the method working, not failing.
 
 ## 6. Reusable checklist
 
-0. **First, is this a corpus at all?** A handful of supplied sources is not, and none
-   of the steps below apply to one. Then ask how *wide* the question is.
-   - Narrow question, two to five sources → **§9**. No subagents.
-   - **A supplied source the wiki may already cite → §15.** Grep the wiki for its title
-     first. If a page cites it "as read by a research agent", the job is to find what
-     that summary dropped: evidence grades in table notes and captions, and the
-     review's own trade-offs. (Added 2026-12-10.)
-   - **Wide question, few or no sources → §10.** Cluster the question by where in the
-     chain it bites, fan out one agent per cluster with `prompts/OPENWEB.md`, and
-     re-fetch the two or three load-bearing numbers yourself before writing.
-   - **A brand or retailer's list of materials, to be filtered for the wiki → §12.**
-     Harvest the list's pages and the brand's annual report, fan out one agent per
-     material family with `prompts/BRAND-MATERIALS.md`, and ask every material for
-     its composition by mass from three sources.
-   - **A catalogue or marketplace of products, too big to read, with the evidence at the makers → §13.**
-     Census and show the counts first; harvest with a resume path and an abort on repeated 429s; filter on
-     product-ness *and* on the wiki's own test; read EPD module tables; size the fan-out to the plan window.
-   - A website → **§8**. A transcript back-catalogue → **§2**.
-   - **A website under about a hundred pages → §11.** Harvest it, strip the
-     boilerplate, read the substantive pages yourself, and spend nothing on triage.
-     Then treat its `pdfs.tsv` as the real corpus.
-0a. **Note which open questions are single-email questions** — is this project still
-   running, did that trial ever publish — and say in the PR that nobody sent them.
-   This method has no step for asking a human being, and some answers have no other
-   source. (Added 2026-11-27 from §10.5.)
-1. Find the bulk endpoint. Harvest everything to disk. **Zero model tokens.**
-2. Convert to text with a script. Emit a cheap triage view, a full view, and a
-   citation index. Run a shape check on the output.
-3. Write `RUBRIC.md` once. Balance batches by size. Haiku. Notes only, no web.
-   Insist on strictness and on writing results to disk.
-4. Merge with a script; verify coverage; check the score distribution.
-5. Cluster by **target page**, not by source item.
-6. Write `DEEPDIVE.md` once. Sonnet, one agent per cluster. Give each the relevant
-   existing pages, specific questions, and a disconfirmation instruction. Dossier
-   to disk, ≤20 lines back.
-7. Verify every flagged source yourself.
-7a. **Make every document's own numbers sum, and convert every unit, before quoting
-   it.** Drift between editions is the obvious audit; contradictions *inside* one
-   report are the cheaper one and nobody else has looked. (Added 2026-11-27 from §11.)
-   **First confirm it is the current edition**: read the cover's "last updated" line and,
-   for a third-party copy, ask whether a later version exists before calling a number
-   wrong. For an EPD, check that biogenic carbon in product matches EN 16449
-   (0.5 × dry mass) *and* that the biogenic GWP modules balance to about zero across
-   A1–C4. (Added 2026-11-29 from §14.)
-7b. **Open the dashboard.** If the subject publishes a live portal, read it in a
-   browser and pull its tables from the DOM, however empty a plain fetch came back.
-   On the GGW run this took fifteen minutes and beat 80,000 words of PDFs. (§11.10.)
-7c. **Trace a review's load-bearing numbers to the paper it cites.** Paraphrase drifts:
-   in §15 a review turned a mixed holm/cork oak site at 21% cover, best of four years,
-   into "a cork oak savanna at 30% cover may sequester up to 140". One citation, one
-   `pdftotext`, and the run's only correction. (Added 2026-12-10 from §15.)
-8. Write the pages yourself. One cluster at a time.
-8a. **A warning box telling the reader which paragraphs apply to which thing is a
-   split signal, not a fix.** If a page needs to say "figures below are X unless
-   marked", it is two pages. Splitting also makes a thin evidence base legible:
-   beside a deep one under shared headings, it reads as a caveat rather than as a
-   stub. (Found on the reed cluster, split 2026-11-27 — see
-   `.claude/dossiers/reed.md` §2.)
-9. `git fetch`; reconcile with the base branch.
-10. Check links, frontmatter and conflict markers with a script before committing.
+Moved to `METHOD.md` on 2026-12-23. Later sections refer to its steps by number:
+
+| Step | Was | Now in `METHOD.md` |
+| --- | --- | --- |
+| 0 | choose a route | §1 |
+| 0a | note single-email questions | §3 |
+| 7a | make the numbers sum; check the edition | §3 |
+| 7b | open the dashboard in a browser | §2 |
+| 7c | trace a review's numbers one citation down | §3 |
+| 8a | a page needing a "which figures apply" warning is two pages | §5 |
 
 ---
 

@@ -1,3 +1,6 @@
+<!-- Template. Before giving this to an agent, fill in the paths, the question and today's date.
+     Other angle brackets in the dossier skeleton are for the agent to fill. -->
+
 # Deep-dive brief — a brand's materials page, checked against the makers
 
 Adapted from `OPENWEB.md` (2026-11-29, Stella McCartney run). Use when a **brand or retailer
@@ -17,20 +20,23 @@ Read `<wiki>\README.md` first (conventions, verification taxonomy, end-of-life m
 the existing pages named in your assignment — they are what your findings will be tested against.
 
 The wiki's standing test: *does this give something back to the ecosystem it came from?* If the
-honest answer is "it's just less bad", say so plainly. A finding that an often-repeated claim has
-no evidence behind it is worth more here than one that confirms it. **"Does not fit the wiki" is a
+honest answer is "it's just less bad", say so plainly. **"Does not fit the wiki" is a
 legitimate verdict** — most materials in a brand list will get it, and you should say so rather
 than stretch.
+
+**Calibration is the goal, not debunking.** A claim confirmed, refuted or left open is an equally
+good result, and each needs the same standard of proof. Before calling a number wrong, check that
+you have the current edition. Write a negative as "not found", with what you searched, in which
+languages, and when.
 
 ## The local corpus — do not re-fetch it
 
 The brand's own pages are already harvested to text. Read, do not crawl:
 
-- `<scratchpad>\stella\clean\` — one file per brand page, boilerplate stripped
+- `<corpus>\clean\` — one file per brand page, boilerplate stripped
   (the file for each of your materials is named in your assignment)
-- `...\stella\pdf\statement2025.txt` — the brand's Sustainability Statement 2025 (57k words, grep it)
-- `...\stella\pdf\impact2021.txt` — the brand's 2021 impact report
-- `...\stella\out\external.tsv` — every outbound link on the brand pages (footnote sources)
+- `<corpus>\pdf\` — the brand's annual and impact reports as text (long; grep them)
+- `<corpus>\out\external.tsv` — every outbound link on the brand pages (footnote sources)
 
 Plain `curl` with no custom user agent works on most maker sites; WebFetch works on most others.
 
@@ -41,7 +47,7 @@ Plain `curl` with no custom user agent works on most maker sites; WebFetch works
    certifier, patent, LCA summary or trade-press interview. **Report every disagreement.** This is
    the question that matters most: a "plant-based" material is routinely a plant fraction in a
    polyurethane, polyester, PLA or rubber matrix, and the percentage is often missing from the
-   brand's page and sometimes from the maker's. (Worked example from this run: the brand calls
+   brand's page and sometimes from the maker's. (Worked example, Stella McCartney run: the brand calls
    BioPuff "bulrush insulation"; the maker's site does not state a blend; an independent catalogue
    gives 60% *Typha* and 40% recycled polyester.) Put the answer in a table, one row per material.
 2. **Where does the biological input come from, and what did growing or harvesting it do to that
@@ -80,6 +86,9 @@ talk, preprint, patent or repository copy. **Never spoof a user agent. Never wor
 
 - **Mine bibliographies before the open web.** The brand page's footnotes, the maker's cited
   papers, an LCA's reference list.
+- **Follow citations forwards as well as back.** Look for newer work that cites your key sources;
+  `api.openalex.org/works/doi:<doi>` lists citing papers and open copies without an account.
+- **Search in the language of the place**, and with species, trade and practitioners' terms.
 - **Multiply out every figure you intend to cite.** Percentages that must sum, kg CO2e per kg
   against per unit, hectares against kg. If a number does not survive the arithmetic, record the
   discrepancy, not the number. Check **within** a document as well as between documents.
@@ -90,14 +99,14 @@ talk, preprint, patent or repository copy. **Never spoof a user agent. Never wor
 - **Contradict the brief.** If your assignment says something your reading shows is wrong, say so
   in writing at the top of the dossier. Past runs have corrected a wrong organisation, a wrong
   species and a wrong project this way.
-- Do not browse aimlessly. Every fetch chases a named claim. Cap yourself at about 25 external
-  fetches in total.
+- Do not browse aimlessly. Every fetch chases a named claim. **Stop after two failed fetches to
+  the same host; do not retry with a different tool.**
 
 ## Dossier format
 
 ```markdown
 # Dossier: <cluster>
-Compiled: 2026-11-29
+Compiled: <today's date>
 Research question: which of these brand-listed materials belong in a wiki on regenerative materials, and what is each actually made of?
 
 ## 0. Corrections to the brief
@@ -114,7 +123,7 @@ sentences on what it would say and its honest limit. Say plainly if a page shoul
 - status: [PRIMARY] / [FIRST-PARTY] / [ATTRIBUTED] / [UNSUPPORTED]
 - what the evidence says: <numbers, units, place, date, method>
 - limits: <what the source does not establish>
-- source: <author, title, publication, year, URL, accessed 2026-11-29>
+- source: <author, title, publication, year, URL, accessed <date you opened it>>
 ## 6. Arithmetic (yours, labelled, working shown)
 ## 7. Verification analysis
 ## 8. People
