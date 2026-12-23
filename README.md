@@ -24,6 +24,7 @@ Broad frameworks and worldviews. The "why".
 - [[Continuous cover forestry]] — taking wood without clearfelling, and the finding that cover is not stock
 - [[Indigenous forest gardens]] — diversity still measurable 150 years after the gardeners were removed; the most durable result in this wiki
 - [[Food forest]] — the modern design practice, kept deliberately separate from the above
+- **[[Agroforestry]]** — trees with crops or livestock: more species than bare cropland, no shown gain over pasture, falling crop yields as the trees grow, and poplar timber that did well in the two small tests found
 - [[Woody plant encroachment]] — trees spreading into grassland, fought since the 1940s, and why clearing buys under seven years
 - **[[Phytoremediation]]** — cleaning land with plants: the hub page, and the distinction that is rarely drawn between the techniques that remove the contaminant and the ones that remove nothing
 - [[Phytoremediation field record]] — of 79 US field-scale projects, 31 reported any change in contaminant concentration, and EPA could not describe what was achieved for any contaminant class
@@ -134,10 +135,10 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Paludiculture]] · [[Agroforestry]] · [[Roundwood construction]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
+*Front end:* [[Paludiculture]] · [[Roundwood construction]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Silvopasture]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
-> It is the most-linked gap in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
+> It is one of the most-linked gaps in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
 
 *Back end:* [[Living shorelines]] · [[Oyster reef restoration]] · [[Artificial reef]] · [[Rigs-to-reefs]] · [[Attraction versus production]] · [[Cradle to Cradle]] · [[Design for disassembly]] · [[Green burial]] · [[Burial forest]] · [[Promession]] · [[Veteranisation]] · [[Dead hedge]] · [[Saproxylic species]] · [[Mycoremediation]] · [[Fascine]]
 

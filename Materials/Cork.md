@@ -7,7 +7,7 @@ feedstock: Bark of living cork oak (*Quercus suber*), stripped every 9–14 year
 produced-by: ["Corticeira Amorim (PT) — stoppers, expanded insulation board, cork-polymer compounds", "Sofalca / Gencork (PT)", "Granorte (PT)", "Kurkfabriek van Avermaet (BE)"]
 availability: On sale at scale; Amorim's insulation datasheet is dated May 2026; no prices or minimum orders published
 end-of-life: Expanded board — Amorim's EPD assumes 60% recycled into granules, 40% landfilled; cork is also home-compostable as a raw material (not tested here)
-related: ["[[Woody plant encroachment]]", "[[Conservation grazing]]", "[[Bananatex]]", "[[Hempcrete]]", "[[Stella McCartney]]", "[[Regenerative end of life]]"]
+related: ["[[Woody plant encroachment]]", "[[Agroforestry]]", "[[Conservation grazing]]", "[[Bananatex]]", "[[Hempcrete]]", "[[Stella McCartney]]", "[[Regenerative end of life]]"]
 updated: 2026-12-23
 ---
 
@@ -94,6 +94,7 @@ The EPD assumes 60% of expanded board is recycled into granules and 40% landfill
 ## Related
 
 - [[Woody plant encroachment]] — what the montado becomes when use stops, and the other direction of the same trade-off
+- [[Agroforestry]] — the montado is one of Europe's large traditional systems; what the wider evidence says about trees with grazing
 - [[Bananatex]] and [[Hempcrete]] — a certificate or declaration on the material, not on the land
 - [[Stella McCartney]] — cork appears only in the MIRUM leather row
 
