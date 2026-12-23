@@ -116,7 +116,7 @@ Do not credit the Niger regreening to the Great Green Wall. Whether to credit it
 - [[Woody plant encroachment]] — the same biology again, fought rather than farmed
 - [[Soil carbon verification]] — the test this practice's soil evidence does not pass
 - [[Indigenous forest gardens]] — the other space-for-time case in this wiki, and an honest one
-- [[Agroforestry]] — still unwritten; this page should be linked *from* it, not merged into it
+- [[Agroforestry]] — the wider field; its European alley-cropping trials show the same fall in crop yield as tree density rises
 
 ## Sources
 
