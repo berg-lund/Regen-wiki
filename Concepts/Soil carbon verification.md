@@ -6,7 +6,7 @@ tags: [concept, verification, soil, carbon-markets, carbon-farming, measurement]
 scale: Global; the voluntary carbon market's agricultural methodologies, and every "builds soil carbon" claim made for a material
 origin: The measurement problem is old; the crediting problem dates from the soil-carbon market's growth after 2018
 related: ["[[Soil organic carbon]]", "[[Durable carbon removal]]", "[[Savory Institute]]", "[[Climate Beneficial wool]]", "[[Fibershed]]", "[[Carbon farming]]", "[[Biochar]]"]
-updated: 2026-11-18
+updated: 2026-12-23
 ---
 
 # Soil carbon verification
@@ -94,6 +94,8 @@ Three things follow that are worth stating plainly.
 **The sampling floor is 30 cm** — the exact depth the California trial shows can invert the result for some systems.
 
 **Grazing is excluded from the CAR protocol.** The one agricultural practice this wiki writes about most — see [[Savory Institute]] and [[Climate Beneficial wool]] — was left out of the approved methodology on the grounds that the animal numbers are too uncertain to model. That is a significant admission, and it comes from the crediting side, not the critics.
+
+**Two public schemes, added 2026-12-23.** The EU's rules for carbon farming, in force since 17 December 2026, also sample to 30 cm, but do allow grazing. In Australia, soil credits issued in 2023 implied gains of about 2–8 t C/ha/yr against roughly 0.1–1.2 in field studies, and Mitchell *et al.* (2024, abstract only) attribute them largely to rainfall. That is this page's third question answered in practice: samples were taken, and they mainly recorded the weather. Details and sources are on [[Carbon farming]].
 
 ## How big could it be anyway?
 

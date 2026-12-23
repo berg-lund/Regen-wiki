@@ -16,6 +16,7 @@ Broad frameworks and worldviews. The "why".
 - [[Durable carbon removal]] — the carbon market biochar now supplies almost single-handedly, and the argument inside it about how to measure permanence
 - **[[Soil carbon verification]]** — the spine page for every soil claim in this wiki: why the change is nearly impossible to detect, and the trial where sampling the top 30 cm reverses the sign of the answer
 - [[Soil organic carbon]] — what is actually being measured, two fractions not one, and how full soils really are
+- **[[Carbon farming]]** — paying farmers to store carbon: good practices, small tonnages, Australian credits that researchers attribute mainly to rain, and EU rules in force since 17 December 2026 whose storage units are designed to expire
 - [[Rangeland soil carbon]] — whether managed grazing stores carbon; small, inconsistent, and smaller than the animals' own emissions
 - **[[Compost on rangeland]]** — the most-cited carbon-farming practice, where the modellers' own numbers put 1.3% of the benefit in the soil and the rest in avoided landfill methane
 - [[US wool processing chokepoint]] — one large scourer, one large comber, both on the wrong coast; why "regional fibre" currently describes the growing and not the making
@@ -136,7 +137,7 @@ Recorded only where someone's work recurs across these topics *and* naming them 
 ### Wanted pages
 Unresolved links already pointing somewhere useful:
 
-*Front end:* [[Paludiculture]] · [[Roundwood construction]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Carbon farming]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
+*Front end:* [[Paludiculture]] · [[Roundwood construction]] · [[Thatch]] *(straw thatching only — reed thatch is covered in [[Reed - Phragmites]])* · [[Cob]] · [[Charcoal]] · [[Wattle and daub]] · [[Ethos ROV]] · [[Holistic management]] · [[Indigenous land management]] · [[Process protection]]
 
 > [!note] [[Holistic management]] is deliberately still empty
 > It is one of the most-linked gaps in this wiki and the one most tempting to fill. Writing it responsibly means reading Briske et al. (2008, 2013) and Hawkins et al. (2022) directly, which has not been done — every account of them so far in this wiki is second-hand. An empty page is better than a page built on other people's summaries of the evidence.
@@ -160,7 +161,7 @@ Several pages here turn on the same distinction, and it is the most useful thing
 | **Practice-based** | That a named practice was followed | Most organic and sustainability certification; [[Lübeck Model]] — FSC and Naturland; [[regenagri]] |
 | **Plan-based** | That a site-specific plan exists and is being implemented | [[Climate Beneficial wool]] — Carbon Farm Plans |
 | **Threshold-based** | That the physical product meets measured limits — composition, not consequence | [[European Biochar Certificate]]; [[Durable carbon removal]] credits |
-| **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]]; [[Climate Beneficial cotton]] |
+| **Measured-and-modelled** | That samples were taken, fed into a model, and the model produced the number | Soil carbon credits — see [[Soil carbon verification]] and [[Carbon farming]]; [[Climate Beneficial cotton]] |
 | **Report-based** | That a number was submitted under an agreed definition, and that the funders accepted the aggregate | [[Harmonized Results Management Framework]] — the [[Great Green Wall]]'s indicator set and dashboard |
 | **Outcome-based** | That someone went back and measured the land | [[Savory Institute]] EOV; [[Ethos ROV]] — in principle |
 
@@ -189,7 +190,7 @@ The fourth is the closest thing in this wiki to real external certification, and
 
 **Measuring is not detecting.** A scheme can send people back to the land with a soil probe and still be incapable of detecting the change it certifies. Detecting a real soil-carbon change can take 11 to 71 years; single-field estimates routinely show gains and losses that are not there; and in one long-term trial, sampling to the 30 cm depth that credit protocols require **reversed the sign** of the result. See [[Soil carbon verification]].
 
-With the partial exception of the fourth row, none of these schemes is accredited by a public standards body — FSC and Naturland are independent but private. The EU's CRCF, in force from May 2026, is the first genuinely public framework in the set, and as of late 2026 it had recognised no scheme at all.
+With the partial exception of the fourth row, none of these schemes is accredited by a public standards body — FSC and Naturland are independent but private. The EU's CRCF, in force from May 2026, is the first EU-wide public framework in the set, and as of 23 December 2026 it had recognised no scheme at all. *(Corrected 2026-12-23: this said "the first genuinely public framework". Australia has run a statutory credit scheme since 2011, and [[Carbon farming]] shows that being public did not make it reliable.)*
 
 So when reading any page here, ask **three** questions separately:
 
