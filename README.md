@@ -24,7 +24,7 @@ Broad frameworks and worldviews. The "why".
 - [[Continuous cover forestry]] — taking wood without clearfelling, and the finding that cover is not stock
 - [[Indigenous forest gardens]] — diversity still measurable 150 years after the gardeners were removed; the most durable result in this wiki
 - [[Food forest]] — the modern design practice, kept deliberately separate from the above
-- **[[Agroforestry]]** — trees with crops or livestock: more species than bare cropland, no shown gain over pasture, falling crop yields as the trees grow, and poplar timber that did well in the two small tests found
+- **[[Agroforestry]]** — trees with crops or livestock: probably more species than bare cropland, no shown gain over pasture, two reviews that contradict each other on where the benefit lies, falling crop yields as the trees grow, and poplar timber that did well in the two small tests found
 - [[Woody plant encroachment]] — trees spreading into grassland, fought since the 1940s, and why clearing buys under seven years
 - **[[Phytoremediation]]** — cleaning land with plants: the hub page, and the distinction that is rarely drawn between the techniques that remove the contaminant and the ones that remove nothing
 - [[Phytoremediation field record]] — of 79 US field-scale projects, 31 reported any change in contaminant concentration, and EPA could not describe what was achieved for any contaminant class

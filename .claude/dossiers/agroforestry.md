@@ -17,7 +17,22 @@ README called Holistic management "the most-linked gap"; no longer true, correct
   Excludes hedgerows. I2 98.9%.
 - Boinot 2022 [PRIMARY]: 11 of 28 studies with inadequate controls; mean age 8.5 +/- 7.9 years. Reply [PRIMARY]: conclusion
   unchanged with those comparisons removed (silvoarable 17 -> 11 effect sizes).
-- Torralba 2016 [UNSUPPORTED, search summary]: effect 0.454, 53 publications, 365 comparisons. Cranfield copy returned 403.
+- Torralba 2016 [PRIMARY; accepted manuscript supplied by the user, read in full; figures not viewed, no PDF renderer]:
+  search August 2014, 53 publications (Annex C lists 52), 365 comparisons (Table 4 sums to 360).
+  Pooled 0.454 (0.393, 0.516) mixes all services. By service: erosion 2.234 (n 57), soil fertility 0.261 (n 171),
+  biodiversity 0.297 (0.187, 0.407; n 65), timber -0.009 n.s., food 0.173 n.s., biomass -0.532 sig.
+  By comparator, all services: forestry 0.636 (n 249), agricultural 0.097 n.s. (n 27), pasture -0.015 n.s. (n 82).
+  Text to Fig. 4: biodiversity significant for silvopasture only, and relative to forestry only.
+  Hedges g 0.874; only birds significant (2.068, n 16). Conifers negative; poplar/willow/ash negative n.s.
+  Mediterranean and Pannonian significant; Continental, Alpine, Boreal not.
+  - exp(0.297) = 1.35 is my conversion.
+  - Annex C by title: 12 orchard studies (nos. 11, 14, 18, 20, 22, 32, 33, 36, 37, 38, 47, 52), several cover crop vs tillage.
+    Hedgerow/riparian: 28, 29, 48 (35 is riparian galleries). The paper says such types were too few to analyse separately.
+  - "Forestry" probably includes tree-crop plantations such as olive groves; the paper does not say. INFERENCE, not on the page.
+  - Table 4J is misaligned in the manuscript: the arthropod interval as printed does not centre on its mean. Not quoted.
+  - Funded by AGFORWARD (grant 613520).
+- **First version of the page was wrong on this**: it said the gain was over cropland and not over forest as if both reviews
+  agreed. Torralba finds the reverse. The search summary had given only the headline.
 ### Soil carbon
 - Mayer 2022 [PRIMARY, abstract]: table on the page is complete. Silvopasture mean is NEGATIVE. **Use on the Silvopasture page.**
 - Veldkamp 2023 [PRIMARY]: 3 cropland + 2 grassland sites, Germany, 12 m tree / 48 m crop rows. SOC stock n.s.; carbon gain is tree
