@@ -64,7 +64,7 @@ What it changes:
 
 - **Only the stable fraction counts.** The methodology certifies only the portion of biochar durable enough to be considered permanent, rather than the whole carbon content.
 - **The activity period was cut from 10 years to 5** during drafting.
-- **Nothing has been certified under it yet.** No certification scheme has been recognised, so no CRCF unit could be issued in 2026; recognition was expected to open during the year, with first certified units late 2026 or 2027.
+- **Nothing has been certified under it yet.** No certification scheme has been recognised, so no CRCF unit could be issued in 2026; recognition was expected to open during the year, with first certified units late 2026 or 2027. *Update, 2026-12-23:* nine schemes have applied, among them Isometric, Puro.earth and Carbon Standards International; none is recognised, and the Commission now expects the first recognitions around the first quarter of 2027 ([Commission list](https://climate.ec.europa.eu/eu-action/carbon-removals-and-carbon-farming/certification-schemes_en)). The separate rules for soil, peat and trees are on [[Carbon farming]].
 - **It is being challenged.** Environmental NGOs filed an internal review request arguing the approach will not deliver permanent removal as the regulation requires, and flagging the absence of monitoring rules for biochar specifically. The Commission's own carbon removal expert group raised concerns before adoption.
 
 A separate methodology for **carbon storage in building products** was planned for the end of 2026 — the one that would matter for [[Biochar concrete]] and [[Biochar clay plaster]].
